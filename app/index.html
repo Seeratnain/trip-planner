@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day planner: your saved places, in an order that works</title>
+<meta name="description" content="Turn a list of saved places into realistic days, with the best way to travel each leg and where you left the car.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23101420'/%3E%3Cpath d='M5 13V3h4a3 3 0 0 1 0 6H5' fill='none' stroke='%23f2b524' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<link href="./app.css" rel="stylesheet">
+</head>
+<body>
+<header class="bar">
+  <div class="container bar__in">
+    <a class="bar__name" href="#plan" id="tripName">Day planner</a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#plan" data-tab="plan">Plan</a>
+      <a href="#places" data-tab="places">Places</a>
+      <a href="#trip" data-tab="trip">Trip</a>
+    </nav>
+  </div>
+</header>
+<main class="container shell" id="shell">
+  <section id="view" aria-live="off"></section>
+  <aside id="mapWrap" class="map" aria-label="Map"><div id="map"></div><p id="mapNote" class="map__note" hidden></p></aside>
+</main>
+<p id="toast" class="toast" role="status" hidden></p>
+<noscript><p class="container">This planner needs JavaScript to run.</p></noscript>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js" defer></script>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

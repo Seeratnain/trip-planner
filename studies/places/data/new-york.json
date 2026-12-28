@@ -1,0 +1,1448 @@
+{
+ "id": "new-york",
+ "name": "New York",
+ "country": "US",
+ "zone": "America/New_York",
+ "lat": 40.7127281,
+ "lng": -74.0060152,
+ "built": "2026-12-25",
+ "places": [
+  {
+   "id": "new-york:the-metropolitan-museum-of-art",
+   "name": "The Metropolitan Museum of Art",
+   "type": "museum",
+   "area": "Upper East Side",
+   "lat": 40.77944,
+   "lng": -73.96338,
+   "address": "1000 5th Avenue",
+   "stay": 150,
+   "tags": [
+    "art",
+    "classic"
+   ],
+   "note": "Go straight to one wing you care about. Nobody sees it all.",
+   "hours": "10:00-17:00; Fr-Sa 10:00-21:00; We off; May Mo[1] off; Nov Th[4] off; Dec 25 off; Jan 01 off",
+   "hoursChecked": "2025-12-20",
+   "website": "https://www.metmuseum.org/",
+   "sources": [
+    "https://www.openstreetmap.org/relation/3698894",
+    "https://www.wikidata.org/wiki/Q160236"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2666,
+    "h": 1488,
+    "by": "Hugo Schneider",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:moma",
+   "name": "MoMA",
+   "type": "museum",
+   "area": "Midtown",
+   "lat": 40.76161,
+   "lng": -73.9775,
+   "address": "11 West 53rd Street",
+   "stay": 120,
+   "tags": [
+    "art",
+    "classic"
+   ],
+   "note": "Start on the top floor and walk down.",
+   "hours": "Mo-Su 10:30-17:30; Sa 10:30-19:00; Dec 25 off; Nov Th[4] off",
+   "hoursChecked": "2024-09-05",
+   "website": "https://www.moma.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/278346578",
+    "https://www.wikidata.org/wiki/Q188740"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "new-york:whitney-museum-of-american-art",
+   "name": "Whitney Museum of American Art",
+   "type": "museum",
+   "area": "Meatpacking District",
+   "lat": 40.73965,
+   "lng": -74.00892,
+   "address": "99 Gansevoort Street",
+   "stay": 90,
+   "tags": [
+    "art",
+    "views"
+   ],
+   "note": "American art, with terraces facing the river.",
+   "hours": "Mo-Su 10:30-18:00; Tu off; Fr 10:30-22:00",
+   "hoursChecked": "2024-09-08",
+   "website": "https://www.whitney.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/288749896",
+    "https://www.wikidata.org/wiki/Q639791"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Whitney_Museum_of_American_Art_%2849051573133%29.jpg/960px-Whitney_Museum_of_American_Art_%2849051573133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2508,
+    "h": 2508,
+    "by": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Whitney_Museum_of_American_Art_(49051573133).jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.whitney.org/"
+  },
+  {
+   "id": "new-york:tenement-museum",
+   "name": "Tenement Museum",
+   "type": "museum",
+   "area": "Lower East Side",
+   "lat": 40.71878,
+   "lng": -73.99003,
+   "address": "103 Orchard Street",
+   "stay": 90,
+   "tags": [
+    "history"
+   ],
+   "note": "Tours of real apartments. Book a time first.",
+   "hours": "Mo-Su 10:00-17:30; Fr,Sa 10:00-18:00",
+   "hoursChecked": "2024-09-08",
+   "website": "https://www.tenement.org/",
+   "sources": [
+    "https://www.openstreetmap.org/node/368061660",
+    "https://www.wikidata.org/wiki/Q901533"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Tenement_Museum_%2851624759160%29.jpg/960px-The_Tenement_Museum_%2851624759160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4608,
+    "h": 3456,
+    "by": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Tenement_Museum_(51624759160).jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:the-morgan-library-and-museum",
+   "name": "The Morgan Library and Museum",
+   "type": "museum",
+   "area": "Murray Hill",
+   "lat": 40.74927,
+   "lng": -73.98147,
+   "address": "225 Madison Avenue",
+   "stay": 75,
+   "tags": [
+    "books",
+    "quiet",
+    "lesser-known"
+   ],
+   "note": "A banker's private library, three storeys of it.",
+   "hours": "Tu-Su 10:30-17:00; Fr 10:30-20:00; Mo off; Nov Th[4]; Jan 01, Dec 25 off",
+   "hoursChecked": "2026-06-12",
+   "website": "https://www.themorgan.org/",
+   "sources": [
+    "https://www.openstreetmap.org/node/4462440249",
+    "https://www.wikidata.org/wiki/Q1478423"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Morgan_Library_%26_Museum%2C_New_York_2017_02.jpg/960px-Morgan_Library_%26_Museum%2C_New_York_2017_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 5184,
+    "h": 3362,
+    "by": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Morgan_Library_%26_Museum,_New_York_2017_02.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:the-met-cloisters",
+   "name": "The Met Cloisters",
+   "type": "museum",
+   "area": "Fort Tryon Park",
+   "lat": 40.86483,
+   "lng": -73.93171,
+   "address": "99 Margaret Corbin Drive",
+   "stay": 105,
+   "tags": [
+    "art",
+    "quiet",
+    "lesser-known"
+   ],
+   "note": "Medieval gardens above the Hudson, far uptown.",
+   "hours": "",
+   "hoursChecked": "2026-04-22",
+   "website": "https://www.metmuseum.org/visit/plan-your-visit/met-cloisters",
+   "sources": [
+    "https://www.openstreetmap.org/relation/6424088",
+    "https://www.wikidata.org/wiki/Q1138030"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Cloisters_Hudson_River_crop.jpg/960px-The_Cloisters_Hudson_River_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2648,
+    "h": 1373,
+    "by": "Paweł Drozd on Wiki Drozdpl cropped by Beyond My Ken (talk) 17:05, 27 December 2",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Cloisters_Hudson_River_crop.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:the-noguchi-museum",
+   "name": "The Noguchi Museum",
+   "type": "museum",
+   "area": "Long Island City",
+   "lat": 40.76699,
+   "lng": -73.93761,
+   "address": "9-01 33rd Road",
+   "stay": 75,
+   "tags": [
+    "art",
+    "quiet",
+    "lesser-known"
+   ],
+   "note": "One sculptor's own museum and garden.",
+   "hours": "Mo,Tu off; We-Su 11:00-18:00; Dec 25 off",
+   "hoursChecked": "",
+   "website": "https://www.noguchi.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/383689939",
+    "https://www.wikidata.org/wiki/Q836080"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wikist_aces_0087.jpg/960px-Wikist_aces_0087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2592,
+    "h": 3888,
+    "by": "This photo was taken by participant/team Wikist_aces as part of the Commons:Wiki",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wikist_aces_0087.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:new-york-transit-museum",
+   "name": "New York Transit Museum",
+   "type": "museum",
+   "area": "Downtown Brooklyn",
+   "lat": 40.69052,
+   "lng": -73.98998,
+   "address": "99 Schermerhorn Street",
+   "stay": 75,
+   "tags": [
+    "history",
+    "family",
+    "lesser-known"
+   ],
+   "note": "Old trains in a disused station. You can sit in them.",
+   "hours": "Th-Su 10:00-16:00",
+   "hoursChecked": "",
+   "website": "https://www.nytransitmuseum.org",
+   "sources": [
+    "https://www.openstreetmap.org/node/368061648",
+    "https://www.wikidata.org/wiki/Q1503777"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/The_Squirrels_0043.jpg/960px-The_Squirrels_0043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3008,
+    "h": 2000,
+    "by": "This photo was taken by participant/team The Squirrels as part of the Commons:Wi",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Squirrels_0043.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:museum-at-eldridge-street",
+   "name": "Museum at Eldridge Street",
+   "type": "museum",
+   "area": "Chinatown",
+   "lat": 40.71473,
+   "lng": -73.99346,
+   "address": "12 Eldridge Street",
+   "stay": 50,
+   "tags": [
+    "history",
+    "design",
+    "lesser-known"
+   ],
+   "note": "A restored 1887 synagogue with a blue glass window.",
+   "hours": "Mo-Su 10:00-17:00; Sa off; Dec 31-Jan 01 off; Nov Th[4] off; Nov Fr[4] off",
+   "hoursChecked": "2024-09-08",
+   "website": "https://www.eldridgestreet.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/250267911",
+    "https://www.wikidata.org/wiki/Q1113721"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Eldridge_Street_Synagogue_Front.JPG/960px-Eldridge_Street_Synagogue_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4608,
+    "h": 3456,
+    "by": "Alexisrael",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eldridge_Street_Synagogue_Front.JPG"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.eldridgestreet.org/"
+  },
+  {
+   "id": "new-york:grand-central-terminal",
+   "name": "Grand Central Terminal",
+   "type": "sight",
+   "area": "Midtown",
+   "lat": 40.75269,
+   "lng": -73.97725,
+   "address": "89 East 42nd Street",
+   "stay": 30,
+   "tags": [
+    "design",
+    "classic",
+    "free"
+   ],
+   "note": "Look up at the ceiling, then go down for food.",
+   "hours": "Mo-Su 05:30-02:00",
+   "hoursChecked": "",
+   "website": "https://www.grandcentralterminal.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/265947358",
+    "https://www.wikidata.org/wiki/Q11290"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Image-Grand_central_Station_Outside_Night_2.jpg/960px-Image-Grand_central_Station_Outside_Night_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4726,
+    "h": 3805,
+    "by": "Fcb981 ; Eric Baetscher (attribution required)",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:new-york-public-library",
+   "name": "New York Public Library",
+   "type": "sight",
+   "area": "Midtown",
+   "lat": 40.72416,
+   "lng": -73.9956,
+   "address": "10 Jersey Street",
+   "stay": 40,
+   "tags": [
+    "books",
+    "design",
+    "free"
+   ],
+   "note": "The reading room is the reason to go in.",
+   "hours": "Mo 11:00-19:00, Tu 10:00-19:00, We 11:00-19:00, Th 10:00-19:00, Fr-Sa 10:00-17:00",
+   "hoursChecked": "",
+   "website": "https://www.nypl.org/locations/mulberry-street",
+   "sources": [
+    "https://www.openstreetmap.org/node/2622533198"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.nypl.org/locations/mulberry-street"
+  },
+  {
+   "id": "new-york:empire-state-building",
+   "name": "Empire State Building",
+   "type": "view",
+   "area": "Midtown",
+   "lat": 40.74844,
+   "lng": -73.98566,
+   "address": "350 5th Avenue",
+   "stay": 75,
+   "tags": [
+    "views",
+    "classic"
+   ],
+   "note": "The view everyone knows. Late evening is quieter.",
+   "hours": "Mo-Su 09:00-24:00",
+   "hoursChecked": "2026-05-21",
+   "website": "https://www.esbnyc.com/explore",
+   "sources": [
+    "https://www.openstreetmap.org/way/34633854",
+    "https://www.wikidata.org/wiki/Q9188"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 846,
+    "h": 1270,
+    "by": "Sam Valadi",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.esbnyc.com/explore"
+  },
+  {
+   "id": "new-york:statue-of-liberty",
+   "name": "Statue of Liberty",
+   "type": "sight",
+   "area": "Liberty Island",
+   "lat": 40.68925,
+   "lng": -74.04455,
+   "address": "Flagpole Plaza",
+   "stay": 180,
+   "tags": [
+    "history",
+    "classic"
+   ],
+   "note": "Half a day with the ferry and Ellis Island.",
+   "hours": "",
+   "hoursChecked": "2024-02-17",
+   "website": "https://www.nps.gov/stli/index.htm",
+   "sources": [
+    "https://www.openstreetmap.org/way/32965412",
+    "https://www.wikidata.org/wiki/Q9202"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg/960px-Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 7728,
+    "h": 5152,
+    "by": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_and_a_sightseeing_boat,_Liberty_Island,_New_York.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.nps.gov/stli/index.htm"
+  },
+  {
+   "id": "new-york:9-11-memorial",
+   "name": "9/11 Memorial",
+   "type": "sight",
+   "area": "Lower Manhattan",
+   "lat": 40.71137,
+   "lng": -74.01327,
+   "address": "180 Greenwich Street",
+   "stay": 45,
+   "tags": [
+    "history",
+    "free"
+   ],
+   "note": "Two pools where the towers stood.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.911memorial.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/129835611",
+    "https://www.wikidata.org/wiki/Q1136137"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/9-11_Memorial_and_Museum_%2828815276064%29.jpg/960px-9-11_Memorial_and_Museum_%2828815276064%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4896,
+    "h": 3264,
+    "by": "Paul Sableman",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:9-11_Memorial_and_Museum_(28815276064).jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:brooklyn-bridge",
+   "name": "Brooklyn Bridge",
+   "type": "sight",
+   "area": "Lower Manhattan",
+   "lat": 40.70565,
+   "lng": -73.99642,
+   "address": "Brooklyn Bridge",
+   "stay": 45,
+   "tags": [
+    "views",
+    "classic",
+    "free"
+   ],
+   "note": "Walk from the Brooklyn side, with the skyline ahead of you.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/46177152",
+    "https://www.wikidata.org/wiki/Q125006"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NYCBrooklynBridge.jpg/960px-NYCBrooklynBridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3264,
+    "h": 2448,
+    "by": "Taken by Jeffrey Bary, uploaded by CPacker",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NYCBrooklynBridge.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:flatiron-building",
+   "name": "Flatiron Building",
+   "type": "sight",
+   "area": "Flatiron District",
+   "lat": 40.74106,
+   "lng": -73.98964,
+   "address": "175 5th Avenue",
+   "stay": 15,
+   "tags": [
+    "design",
+    "free"
+   ],
+   "note": "A thin wedge of a building. Best from the north.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/264768896",
+    "https://www.wikidata.org/wiki/Q220728"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg/960px-Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1489,
+    "h": 2818,
+    "by": "Imelenchon (original work)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:central-park",
+   "name": "Central Park",
+   "type": "park",
+   "area": "Uptown",
+   "lat": 40.78277,
+   "lng": -73.96536,
+   "address": "",
+   "stay": 120,
+   "tags": [
+    "outdoors",
+    "classic",
+    "free"
+   ],
+   "note": "Enter at 72nd Street for the lake and the terrace.",
+   "hours": "06:00-01:00",
+   "hoursChecked": "2025-05-06",
+   "website": "https://www.centralparknyc.org",
+   "sources": [
+    "https://www.openstreetmap.org/way/427818536",
+    "https://www.wikidata.org/wiki/Q160409"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Southwest_corner_of_Central_Park%2C_looking_east%2C_NYC.jpg/960px-Southwest_corner_of_Central_Park%2C_looking_east%2C_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4226,
+    "h": 2798,
+    "by": "Ed Yourdon from New York City, USA",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Southwest_corner_of_Central_Park,_looking_east,_NYC.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.centralparknyc.org"
+  },
+  {
+   "id": "new-york:the-high-line",
+   "name": "The High Line",
+   "type": "park",
+   "area": "Chelsea",
+   "lat": 40.74115,
+   "lng": -74.00795,
+   "address": "High Line",
+   "stay": 60,
+   "tags": [
+    "outdoors",
+    "design",
+    "free"
+   ],
+   "note": "A garden on an old railway, a mile and a half long.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/277885758"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "new-york:brooklyn-bridge-park",
+   "name": "Brooklyn Bridge Park",
+   "type": "park",
+   "area": "Brooklyn Heights",
+   "lat": 40.69829,
+   "lng": -73.99993,
+   "address": "334",
+   "stay": 60,
+   "tags": [
+    "outdoors",
+    "views",
+    "free"
+   ],
+   "note": "Piers with the whole of lower Manhattan opposite.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.brooklynbridgepark.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/56469108",
+    "https://www.wikidata.org/wiki/Q929440"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Brooklyn_Bridge_Park_and_Manhattan.jpg/960px-Brooklyn_Bridge_Park_and_Manhattan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3264,
+    "h": 2448,
+    "by": "Wusel007",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Park_and_Manhattan.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:governors-island",
+   "name": "Governors Island",
+   "type": "park",
+   "area": "New York Harbor",
+   "lat": 40.68865,
+   "lng": -74.01828,
+   "address": "",
+   "stay": 150,
+   "tags": [
+    "outdoors",
+    "lesser-known"
+   ],
+   "note": "A short ferry to bikes, hills and hammocks.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.nps.gov/gois/index.htm",
+   "sources": [
+    "https://www.openstreetmap.org/relation/2389631",
+    "https://www.wikidata.org/wiki/Q1190547"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/USGS_Governors_Island.png/960px-USGS_Governors_Island.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2392,
+    "h": 2240,
+    "by": "U.S. Geological Survey, conversion to PNG by uploader (Herr Satz).",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Governors_Island.png"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.nps.gov/gois/index.htm"
+  },
+  {
+   "id": "new-york:domino-park",
+   "name": "Domino Park",
+   "type": "park",
+   "area": "Williamsburg",
+   "lat": 40.71411,
+   "lng": -73.96827,
+   "address": "",
+   "stay": 40,
+   "tags": [
+    "outdoors",
+    "views",
+    "free"
+   ],
+   "note": "A riverside park beside an old sugar refinery.",
+   "hours": "Mo-Su 06:00-23:00",
+   "hoursChecked": "",
+   "website": "https://www.dominopark.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/608663280",
+    "https://www.wikidata.org/wiki/Q55609822"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Domino_Park%2C_Brooklyn%2C_New_York_City_%28June_2018%29.jpg/960px-Domino_Park%2C_Brooklyn%2C_New_York_City_%28June_2018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2048,
+    "h": 1536,
+    "by": "MusikAnimal",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Domino_Park,_Brooklyn,_New_York_City_(June_2018).jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.dominopark.com/"
+  },
+  {
+   "id": "new-york:little-island",
+   "name": "Little Island",
+   "type": "park",
+   "area": "Meatpacking District",
+   "lat": 40.742,
+   "lng": -74.01061,
+   "address": "",
+   "stay": 40,
+   "tags": [
+    "outdoors",
+    "design",
+    "free"
+   ],
+   "note": "A small park on concrete tulips in the river.",
+   "hours": "Mo-Su 06:00-23:00",
+   "hoursChecked": "",
+   "website": "https://littleisland.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/833335529",
+    "https://www.wikidata.org/wiki/Q106910658"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Little_Island_Panorama_%2850236511951%29.jpg/960px-Little_Island_Panorama_%2850236511951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 7181,
+    "h": 2228,
+    "by": "Eden, Janine and Jim from New York City",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Little_Island_Panorama_(50236511951).jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:green-wood-cemetery",
+   "name": "Green-Wood Cemetery",
+   "type": "park",
+   "area": "Greenwood Heights",
+   "lat": 40.6522,
+   "lng": -73.99108,
+   "address": "",
+   "stay": 90,
+   "tags": [
+    "outdoors",
+    "quiet",
+    "lesser-known"
+   ],
+   "note": "Hills, ponds and wild green parakeets.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.green-wood.com/",
+   "sources": [
+    "https://www.openstreetmap.org/relation/10213172",
+    "https://www.wikidata.org/wiki/Q239043"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Green-Wood_Cemetery_by_David_Shankbone.jpg/960px-Green-Wood_Cemetery_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2048,
+    "h": 1536,
+    "by": "The original uploader was David Shankbone at English Wikipedia.",
+    "license": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Green-Wood_Cemetery_by_David_Shankbone.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.green-wood.com/"
+  },
+  {
+   "id": "new-york:roosevelt-island-tramway",
+   "name": "Roosevelt Island Tramway",
+   "type": "view",
+   "area": "Upper East Side",
+   "lat": 40.75922,
+   "lng": -73.9592,
+   "address": "FDR Drive",
+   "stay": 30,
+   "tags": [
+    "views",
+    "lesser-known"
+   ],
+   "note": "A cable car over the river for the price of a subway ride.",
+   "hours": "Su-Th 06:00-02:00; Fr,Sa 06:00-03:00",
+   "hoursChecked": "2025-06-09",
+   "website": "https://rioc.ny.gov/302/Tram",
+   "sources": [
+    "https://www.openstreetmap.org/way/22886820",
+    "https://www.wikidata.org/wiki/Q641980"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Roosevelt_Island_Tramway_vc.jpg/960px-Roosevelt_Island_Tramway_vc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1080,
+    "h": 1080,
+    "by": "https://www.flickr.com/photos/36749444@N06/",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roosevelt_Island_Tramway_vc.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:dumbo",
+   "name": "Dumbo",
+   "type": "area",
+   "area": "Dumbo",
+   "lat": 40.70291,
+   "lng": -73.99012,
+   "address": "",
+   "stay": 75,
+   "tags": [
+    "views",
+    "design",
+    "free"
+   ],
+   "note": "Cobbles, warehouses and that bridge photograph.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/2019020144",
+    "https://www.wikidata.org/wiki/Q1264951"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Fulton_FerryDUMBO_Pictures014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 640,
+    "h": 480,
+    "by": "I.M. Rich at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fulton_FerryDUMBO_Pictures014.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:chinatown",
+   "name": "Chinatown",
+   "type": "area",
+   "area": "Chinatown",
+   "lat": 40.71649,
+   "lng": -73.99625,
+   "address": "",
+   "stay": 90,
+   "tags": [
+    "food",
+    "free"
+   ],
+   "note": "Dumplings, tea and Doyers Street.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "http://www.explorechinatown.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/158856492",
+    "https://www.wikidata.org/wiki/Q866332"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nycctown.jpg/960px-Nycctown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1600,
+    "h": 1200,
+    "by": "Chensiyuan",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nycctown.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "http://www.explorechinatown.com"
+  },
+  {
+   "id": "new-york:greenwich-village",
+   "name": "Greenwich Village",
+   "type": "area",
+   "area": "Greenwich Village",
+   "lat": 40.73198,
+   "lng": -73.99657,
+   "address": "",
+   "stay": 90,
+   "tags": [
+    "history",
+    "free"
+   ],
+   "note": "Low houses, crooked streets, jazz after dark.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/158861717",
+    "https://www.wikidata.org/wiki/Q205380"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Washington_square_park.jpg/960px-Washington_square_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1940,
+    "h": 1455,
+    "by": "Unknown",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Washington_square_park.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:harlem",
+   "name": "Harlem",
+   "type": "area",
+   "area": "Harlem",
+   "lat": 40.80786,
+   "lng": -73.94547,
+   "address": "",
+   "stay": 120,
+   "tags": [
+    "history",
+    "music",
+    "free"
+   ],
+   "note": "Brownstones, churches and 125th Street.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/158875120",
+    "https://www.wikidata.org/wiki/Q189074"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Harlem_04.jpg/960px-Harlem_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1600,
+    "h": 1200,
+    "by": "Momos",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Harlem_04.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:jackson-heights",
+   "name": "Jackson Heights",
+   "type": "area",
+   "area": "Queens",
+   "lat": 40.75566,
+   "lng": -73.88578,
+   "address": "",
+   "stay": 120,
+   "tags": [
+    "food",
+    "lesser-known",
+    "free"
+   ],
+   "note": "Momos, arepas and jalebi within a few blocks.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/158856995",
+    "https://www.wikidata.org/wiki/Q1145574"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jackson_Heights_NY_82nd_Street.jpg/960px-Jackson_Heights_NY_82nd_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1024,
+    "h": 685,
+    "by": "Marcuswoollen",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackson_Heights_NY_82nd_Street.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:katz-s-delicatessen",
+   "name": "Katz's Delicatessen",
+   "type": "food",
+   "area": "Lower East Side",
+   "lat": 40.72234,
+   "lng": -73.98735,
+   "address": "205 East Houston Street",
+   "stay": 60,
+   "tags": [
+    "classic"
+   ],
+   "note": "Pastrami on rye, cut by hand. Keep your ticket.",
+   "hours": "Mo-Th 08:00-22:15; Fr 08:00-24:00; Sa 00:00-24:00; Su 00:00-22:15",
+   "hoursChecked": "",
+   "website": "https://www.katzsdelicatessen.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/1915398676",
+    "https://www.wikidata.org/wiki/Q2611788"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lozupone_katz2.png/960px-Lozupone_katz2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3840,
+    "h": 2160,
+    "by": "Alex Lozupone",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lozupone_katz2.png"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.katzsdelicatessen.com"
+  },
+  {
+   "id": "new-york:russ-daughters-cafe",
+   "name": "Russ & Daughters Cafe",
+   "type": "food",
+   "area": "Lower East Side",
+   "lat": 40.71964,
+   "lng": -73.98956,
+   "address": "127 Orchard Street",
+   "stay": 60,
+   "tags": [
+    "classic"
+   ],
+   "note": "Smoked fish, bagels and egg creams at a table.",
+   "hours": "08:30-15:00; Tu,We off",
+   "hoursChecked": "2024-10-08",
+   "website": "https://www.russanddaughterscafe.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/2555126595"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.russanddaughterscafe.com/"
+  },
+  {
+   "id": "new-york:joe-s-pizza",
+   "name": "Joe's Pizza",
+   "type": "food",
+   "area": "Greenwich Village",
+   "lat": 40.73057,
+   "lng": -74.00209,
+   "address": "7 Carmine Street",
+   "stay": 25,
+   "tags": [
+    "classic"
+   ],
+   "note": "A plain slice, eaten standing up.",
+   "hours": "Mo-Th, Su 10:00-04:00; Fr, Sa 10:00-05:00",
+   "hoursChecked": "",
+   "website": "https://www.joespizzanyc.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/931799207",
+    "https://www.wikidata.org/wiki/Q20979290"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Joe%27s_Pizza_2022_jeh.jpg/960px-Joe%27s_Pizza_2022_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4000,
+    "h": 3000,
+    "by": "Jim.henderson",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Joe%27s_Pizza_2022_jeh.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.joespizzanyc.com/"
+  },
+  {
+   "id": "new-york:via-carota",
+   "name": "Via Carota",
+   "type": "food",
+   "area": "West Village",
+   "lat": 40.73311,
+   "lng": -74.00365,
+   "address": "51 Grove Street",
+   "stay": 90,
+   "tags": [
+    "dinner"
+   ],
+   "note": "Italian vegetables and pasta. Expect a wait.",
+   "hours": "Mo-Th 11:00-23:00, Fr-Su 10:00-23:00",
+   "hoursChecked": "",
+   "website": "https://www.viacarota.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/2562463952"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.viacarota.com"
+  },
+  {
+   "id": "new-york:veselka",
+   "name": "Veselka",
+   "type": "food",
+   "area": "East Village",
+   "lat": 40.72898,
+   "lng": -73.987,
+   "address": "144 2nd Avenue",
+   "stay": 60,
+   "tags": [
+    "classic"
+   ],
+   "note": "Pierogi and borscht since 1954.",
+   "hours": "Mo-Fr 09:00-00:00; Sa 00:00-24:00; Su 00:00-23:00",
+   "hoursChecked": "2026-11-02",
+   "website": "https://www.veselka.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/5700167968",
+    "https://www.wikidata.org/wiki/Q7923183"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Veselka_%281%29.jpg/960px-Veselka_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4000,
+    "h": 3000,
+    "by": "BruceSchaff",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veselka_(1).jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.veselka.com"
+  },
+  {
+   "id": "new-york:los-tacos-no-1",
+   "name": "Los Tacos No. 1",
+   "type": "food",
+   "area": "Midtown",
+   "lat": 40.75152,
+   "lng": -73.97777,
+   "address": "125 Park Avenue",
+   "stay": 30,
+   "tags": [
+    "quick"
+   ],
+   "note": "Tacos at a counter near Grand Central.",
+   "hours": "Mo-Sa 11:00-24:00; Su 11:00-22:00",
+   "hoursChecked": "2026-12-24",
+   "website": "https://www.lostacos1.com/location/grand-central",
+   "sources": [
+    "https://www.openstreetmap.org/node/11833502509"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.lostacos1.com/location/grand-central"
+  },
+  {
+   "id": "new-york:dhamaka",
+   "name": "Dhamaka",
+   "type": "food",
+   "area": "Lower East Side",
+   "lat": 40.71823,
+   "lng": -73.98808,
+   "address": "119 Delancey Street",
+   "stay": 90,
+   "tags": [
+    "dinner"
+   ],
+   "note": "Regional Indian cooking that does not hold back.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.dhamaka.nyc",
+   "sources": [
+    "https://www.openstreetmap.org/node/9374707296"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.dhamaka.nyc"
+  },
+  {
+   "id": "new-york:lucali",
+   "name": "Lucali",
+   "type": "food",
+   "area": "Carroll Gardens",
+   "lat": 40.68183,
+   "lng": -74.00037,
+   "address": "575 Henry Street",
+   "stay": 90,
+   "tags": [
+    "dinner"
+   ],
+   "note": "Candlelit pizza. People queue before it opens.",
+   "hours": "Mo, We-Su 17:45-23:00",
+   "hoursChecked": "",
+   "website": "https://www.lucali.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/4196029141"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.lucali.com"
+  },
+  {
+   "id": "new-york:levain-bakery",
+   "name": "Levain Bakery",
+   "type": "cafe",
+   "area": "Upper West Side",
+   "lat": 40.7799,
+   "lng": -73.98034,
+   "address": "167 West 74th Street",
+   "stay": 20,
+   "tags": [
+    "sweet"
+   ],
+   "note": "Cookies as heavy as a paperweight.",
+   "hours": "Mo-Su 09:00-17:00",
+   "hoursChecked": "2024-09-02",
+   "website": "https://www.levainbakery.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/4416178694"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.levainbakery.com/"
+  },
+  {
+   "id": "new-york:devocion",
+   "name": "Devoción",
+   "type": "cafe",
+   "area": "Dumbo",
+   "lat": 40.70166,
+   "lng": -73.98652,
+   "address": "105 York Street",
+   "stay": 40,
+   "tags": [
+    "coffee"
+   ],
+   "note": "Coffee from Colombia, roasted in Brooklyn.",
+   "hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-18:00",
+   "hoursChecked": "",
+   "website": "https://www.devocion.com/pages/coffee-shop-dumbo-brooklyn",
+   "sources": [
+    "https://www.openstreetmap.org/node/9812993600"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.devocion.com/pages/coffee-shop-dumbo-brooklyn"
+  },
+  {
+   "id": "new-york:caffe-reggio",
+   "name": "Caffe Reggio",
+   "type": "cafe",
+   "area": "Greenwich Village",
+   "lat": 40.73032,
+   "lng": -74.00036,
+   "address": "119 MacDougal Street",
+   "stay": 40,
+   "tags": [
+    "coffee",
+    "classic"
+   ],
+   "note": "A dark, painted Italian cafe from 1927.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "http://www.cafereggio.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/3506087030",
+    "https://www.wikidata.org/wiki/Q5017150"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Caffe_Reggio_01.jpg/960px-Caffe_Reggio_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4288,
+    "h": 2848,
+    "by": "Joe Mabel",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caffe_Reggio_01.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "http://www.cafereggio.com/"
+  },
+  {
+   "id": "new-york:abraco",
+   "name": "Abraço",
+   "type": "cafe",
+   "area": "East Village",
+   "lat": 40.7273,
+   "lng": -73.98619,
+   "address": "81 East 7th Street",
+   "stay": 30,
+   "tags": [
+    "coffee",
+    "lesser-known"
+   ],
+   "note": "Tiny, loud and good. Get the olive oil cake.",
+   "hours": "Tu-Th 08:00-20:00; Fr,Sa 08:00-18:00; Su 09:00-18:00",
+   "hoursChecked": "2021-04-02",
+   "website": "http://www.abraconyc.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/4551161735"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "new-york:village-vanguard",
+   "name": "Village Vanguard",
+   "type": "bar",
+   "area": "Greenwich Village",
+   "lat": 40.73602,
+   "lng": -74.00164,
+   "address": "178 7th Avenue South",
+   "stay": 100,
+   "tags": [
+    "music",
+    "classic"
+   ],
+   "note": "A jazz basement since 1935. Book ahead.",
+   "hours": "Mo-Su 19:00-00:00",
+   "hoursChecked": "",
+   "website": "https://www.villagevanguard.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/4216669489",
+    "https://www.wikidata.org/wiki/Q670623"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Village_Vanguard_2018_%28cropped%29.jpg/960px-Village_Vanguard_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3404,
+    "h": 2472,
+    "by": "Alwin Tong",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Village_Vanguard_2018_(cropped).jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.villagevanguard.com"
+  },
+  {
+   "id": "new-york:smalls-jazz-club",
+   "name": "Smalls Jazz Club",
+   "type": "bar",
+   "area": "Greenwich Village",
+   "lat": 40.73438,
+   "lng": -74.00273,
+   "address": "West 10th Street",
+   "stay": 90,
+   "tags": [
+    "music"
+   ],
+   "note": "Sets run late in a room for about sixty.",
+   "hours": "Mo-Th 19:00-03:00; Fr-Su 14:00-03:00",
+   "hoursChecked": "",
+   "website": "https://www.smallslive.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/4483787091",
+    "https://www.wikidata.org/wiki/Q2294913"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/NonDisclosure.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 350,
+    "h": 525,
+    "by": "http://picasaweb.google.com/jimhofman1000",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NonDisclosure.JPG"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.smallslive.com/"
+  },
+  {
+   "id": "new-york:attaboy",
+   "name": "Attaboy",
+   "type": "bar",
+   "area": "Lower East Side",
+   "lat": 40.71888,
+   "lng": -73.99137,
+   "address": "134 Eldridge Street",
+   "stay": 75,
+   "tags": [
+    "drinks"
+   ],
+   "note": "No menu. Say what you like and they make it.",
+   "hours": "Mo-Su 18:00-04:00",
+   "hoursChecked": "",
+   "website": "https://attaboy.us/nyc",
+   "sources": [
+    "https://www.openstreetmap.org/node/4146280790"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://attaboy.us/nyc"
+  },
+  {
+   "id": "new-york:mcsorley-s-old-ale-house",
+   "name": "McSorley's Old Ale House",
+   "type": "bar",
+   "area": "East Village",
+   "lat": 40.72876,
+   "lng": -73.9897,
+   "address": "15 East 7th Street",
+   "stay": 50,
+   "tags": [
+    "drinks",
+    "classic"
+   ],
+   "note": "Light or dark ale, sawdust on the floor.",
+   "hours": "Mo-Sa 11:00-01:00; Su 13:00-01:00",
+   "hoursChecked": "",
+   "website": "https://mcsorleysoldalehouse.nyc/",
+   "sources": [
+    "https://www.openstreetmap.org/node/9036389119",
+    "https://www.wikidata.org/wiki/Q4276394"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/McSorley%27s_Old_Ale_House_001_crop.jpg/960px-McSorley%27s_Old_Ale_House_001_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3270,
+    "h": 2290,
+    "by": "Leonard J. DeFrancisci",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:McSorley%27s_Old_Ale_House_001_crop.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://mcsorleysoldalehouse.nyc/"
+  },
+  {
+   "id": "new-york:the-strand",
+   "name": "The Strand",
+   "type": "shop",
+   "area": "Union Square",
+   "lat": 40.73328,
+   "lng": -73.99094,
+   "address": "828 Broadway",
+   "stay": 50,
+   "tags": [
+    "books",
+    "classic"
+   ],
+   "note": "Miles of used books on several floors.",
+   "hours": "Mo-Su 10:00-21:00",
+   "hoursChecked": "2026-08-16",
+   "website": "https://www.strandbooks.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/999934639",
+    "https://www.wikidata.org/wiki/Q3500024"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Strand_Bookstore.jpg/960px-Strand_Bookstore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2304,
+    "h": 1443,
+    "by": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strand_Bookstore.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "new-york:economy-candy",
+   "name": "Economy Candy",
+   "type": "shop",
+   "area": "Lower East Side",
+   "lat": 40.72005,
+   "lng": -73.9879,
+   "address": "108 Rivington Street",
+   "stay": 25,
+   "tags": [
+    "family",
+    "sweet"
+   ],
+   "note": "Floor to ceiling sweets since 1937.",
+   "hours": "Mo-Su 11:00-18:00",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/3442228669"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "new-york:chelsea-market",
+   "name": "Chelsea Market",
+   "type": "shop",
+   "area": "Chelsea",
+   "lat": 40.74205,
+   "lng": -74.0049,
+   "address": "75 9th Avenue",
+   "stay": 50,
+   "tags": [
+    "food"
+   ],
+   "note": "Food stalls and shops in an old biscuit factory.",
+   "hours": "Mo-Su 07:00-22:00",
+   "hoursChecked": "2026-09-14",
+   "website": "https://www.chelseamarket.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/1272608999",
+    "https://www.wikidata.org/wiki/Q5090112"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Chesea_Market_from_south.jpg/960px-Chesea_Market_from_south.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1677,
+    "h": 2284,
+    "by": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chesea_Market_from_south.jpg"
+   },
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.chelseamarket.com/"
+  },
+  {
+   "id": "new-york:essex-market",
+   "name": "Essex Market",
+   "type": "shop",
+   "area": "Lower East Side",
+   "lat": 40.71792,
+   "lng": -73.98805,
+   "address": "88 Essex Street",
+   "stay": 45,
+   "tags": [
+    "food"
+   ],
+   "note": "Grocers, bakers and lunch counters under one roof.",
+   "hours": "Mo-Sa 08:00-20:00; Su 10:00-18:00",
+   "hoursChecked": "",
+   "website": "https://www.essexmarket.nyc/",
+   "sources": [
+    "https://www.openstreetmap.org/way/690624940"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://www.essexmarket.nyc/"
+  }
+ ]
+}

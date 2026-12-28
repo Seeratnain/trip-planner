@@ -1,0 +1,51 @@
+# name | search words | type | area | minutes | tags | note (ours, in plain words)
+@city New York | New York City | US | America/New_York
+The Metropolitan Museum of Art | Metropolitan Museum of Art, 1000 5th Avenue, New York | museum | Upper East Side | 150 | art,classic | Go straight to one wing you care about. Nobody sees it all.
+MoMA | Museum of Modern Art, 53rd Street, New York | museum | Midtown | 120 | art,classic | Start on the top floor and walk down.
+Whitney Museum of American Art | Whitney Museum of American Art, New York | museum | Meatpacking District | 90 | art,views | American art, with terraces facing the river.
+Tenement Museum | Tenement Museum, Orchard Street, New York | museum | Lower East Side | 90 | history | Tours of real apartments. Book a time first.
+The Morgan Library and Museum | Morgan Library & Museum, New York | museum | Murray Hill | 75 | books,quiet,lesser-known | A banker's private library, three storeys of it.
+The Met Cloisters | The Cloisters, New York | museum | Fort Tryon Park | 105 | art,quiet,lesser-known | Medieval gardens above the Hudson, far uptown.
+The Noguchi Museum | Noguchi Museum, Queens | museum | Long Island City | 75 | art,quiet,lesser-known | One sculptor's own museum and garden.
+New York Transit Museum | New York Transit Museum, Brooklyn | museum | Downtown Brooklyn | 75 | history,family,lesser-known | Old trains in a disused station. You can sit in them.
+Museum at Eldridge Street | Museum at Eldridge Street, New York | museum | Chinatown | 50 | history,design,lesser-known | A restored 1887 synagogue with a blue glass window.
+Grand Central Terminal | Grand Central Terminal, New York | sight | Midtown | 30 | design,classic,free | Look up at the ceiling, then go down for food.
+New York Public Library | New York Public Library Main Branch, 5th Avenue | sight | Midtown | 40 | books,design,free | The reading room is the reason to go in.
+Empire State Building | Empire State Building, New York | view | Midtown | 75 | views,classic | The view everyone knows. Late evening is quieter.
+Statue of Liberty | Statue of Liberty, New York | sight | Liberty Island | 180 | history,classic | Half a day with the ferry and Ellis Island.
+9/11 Memorial | National September 11 Memorial, New York | sight | Lower Manhattan | 45 | history,free | Two pools where the towers stood.
+Brooklyn Bridge | Brooklyn Bridge, New York | sight | Lower Manhattan | 45 | views,classic,free | Walk from the Brooklyn side, with the skyline ahead of you.
+Flatiron Building | Flatiron Building, New York | sight | Flatiron District | 15 | design,free | A thin wedge of a building. Best from the north.
+Central Park | Central Park, New York | park | Uptown | 120 | outdoors,classic,free | Enter at 72nd Street for the lake and the terrace.
+The High Line | High Line, New York | park | Chelsea | 60 | outdoors,design,free | A garden on an old railway, a mile and a half long.
+Brooklyn Bridge Park | Brooklyn Bridge Park, Brooklyn | park | Brooklyn Heights | 60 | outdoors,views,free | Piers with the whole of lower Manhattan opposite.
+Governors Island | Governors Island, New York | park | New York Harbor | 150 | outdoors,lesser-known | A short ferry to bikes, hills and hammocks.
+Domino Park | Domino Park, Brooklyn | park | Williamsburg | 40 | outdoors,views,free | A riverside park beside an old sugar refinery.
+Little Island | Little Island, New York | park | Meatpacking District | 40 | outdoors,design,free | A small park on concrete tulips in the river.
+Green-Wood Cemetery | Green-Wood Cemetery, Brooklyn | park | Greenwood Heights | 90 | outdoors,quiet,lesser-known | Hills, ponds and wild green parakeets.
+Roosevelt Island Tramway | Roosevelt Island Tramway, New York | view | Upper East Side | 30 | views,lesser-known | A cable car over the river for the price of a subway ride.
+Dumbo | DUMBO, Brooklyn | area | Dumbo | 75 | views,design,free | Cobbles, warehouses and that bridge photograph.
+Chinatown | Chinatown, Manhattan, New York | area | Chinatown | 90 | food,free | Dumplings, tea and Doyers Street.
+Greenwich Village | Greenwich Village, New York | area | Greenwich Village | 90 | history,free | Low houses, crooked streets, jazz after dark.
+Harlem | Harlem, Manhattan, New York | area | Harlem | 120 | history,music,free | Brownstones, churches and 125th Street.
+Jackson Heights | Jackson Heights, Queens | area | Queens | 120 | food,lesser-known,free | Momos, arepas and jalebi within a few blocks.
+Katz's Delicatessen | Katz's Delicatessen, 205 East Houston Street, New York | food | Lower East Side | 60 | classic | Pastrami on rye, cut by hand. Keep your ticket.
+Russ & Daughters Cafe | Russ & Daughters Cafe, 127 Orchard Street, New York | food | Lower East Side | 60 | classic | Smoked fish, bagels and egg creams at a table.
+Joe's Pizza | Joe's Pizza, 7 Carmine Street, New York | food | Greenwich Village | 25 | classic | A plain slice, eaten standing up.
+Via Carota | Via Carota, 51 Grove Street, New York | food | West Village | 90 | dinner | Italian vegetables and pasta. Expect a wait.
+Veselka | Veselka, 144 2nd Avenue, New York | food | East Village | 60 | classic | Pierogi and borscht since 1954.
+Los Tacos No. 1 | Los Tacos No. 1, 125 Park Avenue | food | Midtown | 30 | quick | Tacos at a counter near Grand Central.
+Dhamaka | Dhamaka, 119 Delancey Street, New York | food | Lower East Side | 90 | dinner | Regional Indian cooking that does not hold back.
+Lucali | Lucali, 575 Henry Street, Brooklyn | food | Carroll Gardens | 90 | dinner | Candlelit pizza. People queue before it opens.
+Levain Bakery | Levain Bakery, 167 West 74th Street, New York | cafe | Upper West Side | 20 | sweet | Cookies as heavy as a paperweight.
+Devoción | Devocion, 105 York Street, Brooklyn | cafe | Dumbo | 40 | coffee | Coffee from Colombia, roasted in Brooklyn.
+Caffe Reggio | Caffe Reggio, 119 MacDougal Street, New York | cafe | Greenwich Village | 40 | coffee,classic | A dark, painted Italian cafe from 1927.
+Abraço | Abraco, 81 East 7th Street, New York | cafe | East Village | 30 | coffee,lesser-known | Tiny, loud and good. Get the olive oil cake.
+Village Vanguard | Village Vanguard, 178 7th Avenue South, New York | bar | Greenwich Village | 100 | music,classic | A jazz basement since 1935. Book ahead.
+Smalls Jazz Club | Smalls Jazz Club, 183 West 10th Street, New York | bar | Greenwich Village | 90 | music | Sets run late in a room for about sixty.
+Attaboy | Attaboy, 134 Eldridge Street, New York | bar | Lower East Side | 75 | drinks | No menu. Say what you like and they make it.
+McSorley's Old Ale House | McSorley's Old Ale House, 15 East 7th Street, New York | bar | East Village | 50 | drinks,classic | Light or dark ale, sawdust on the floor.
+The Strand | Strand Bookstore, 828 Broadway, New York | shop | Union Square | 50 | books,classic | Miles of used books on several floors.
+Economy Candy | Economy Candy, 108 Rivington Street, New York | shop | Lower East Side | 25 | family,sweet | Floor to ceiling sweets since 1937.
+Chelsea Market | Chelsea Market, 75 9th Avenue, New York | shop | Chelsea | 50 | food | Food stalls and shops in an old biscuit factory.
+Essex Market | Essex Market, 88 Essex Street, New York | shop | Lower East Side | 45 | food | Grocers, bakers and lunch counters under one roof.

@@ -1,0 +1,386 @@
+{
+ "id": "jaipur",
+ "name": "Jaipur",
+ "country": "IN",
+ "zone": "Asia/Kolkata",
+ "lat": 26.9154576,
+ "lng": 75.8189817,
+ "built": "2026-12-25",
+ "places": [
+  {
+   "id": "jaipur:hawa-mahal",
+   "name": "Hawa Mahal",
+   "type": "sight",
+   "area": "Old City",
+   "lat": 26.92393,
+   "lng": 75.82687,
+   "address": "Amer Road",
+   "stay": 45,
+   "tags": [
+    "design",
+    "history",
+    "classic"
+   ],
+   "note": "Hundreds of small windows. The street side is best early.",
+   "hours": "Mon-Su 09:00-18:30",
+   "hoursChecked": "",
+   "website": "http://museumsrajasthan.gov.in/monument/hawa-mahal",
+   "sources": [
+    "https://www.openstreetmap.org/node/542886858",
+    "https://www.wikidata.org/wiki/Q836531"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3345,
+    "h": 2509,
+    "by": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "jaipur:amber-fort",
+   "name": "Amber Fort",
+   "type": "sight",
+   "area": "Amer",
+   "lat": 26.98547,
+   "lng": 75.85397,
+   "address": "Amer Road",
+   "stay": 150,
+   "tags": [
+    "history",
+    "views",
+    "classic"
+   ],
+   "note": "A hill fort with mirrored rooms. Go in the morning.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/8043906202"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:city-palace",
+   "name": "City Palace",
+   "type": "museum",
+   "area": "Old City",
+   "lat": 26.92621,
+   "lng": 75.82383,
+   "address": "Chauhattar Pol",
+   "stay": 90,
+   "tags": [
+    "design",
+    "history",
+    "classic"
+   ],
+   "note": "Courtyards, painted gates and a textile gallery.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://royaljaipur.in/",
+   "sources": [
+    "https://www.openstreetmap.org/way/455720627",
+    "https://www.wikidata.org/wiki/Q2723395"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://royaljaipur.in/"
+  },
+  {
+   "id": "jaipur:jantar-mantar",
+   "name": "Jantar Mantar",
+   "type": "sight",
+   "area": "Old City",
+   "lat": 26.92477,
+   "lng": 75.8245,
+   "address": "Tripolia Bazaar",
+   "stay": 60,
+   "tags": [
+    "history",
+    "design"
+   ],
+   "note": "Giant stone instruments for reading the sky.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "http://museumsrajasthan.gov.in/monument/jantar-mantar",
+   "sources": [
+    "https://www.openstreetmap.org/way/102879535",
+    "https://www.wikidata.org/wiki/Q508634"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/960px-Jantar_Mantar_at_Jaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1984,
+    "h": 1248,
+    "by": "Knowledge Seeker",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "jaipur:nahargarh-fort",
+   "name": "Nahargarh Fort",
+   "type": "view",
+   "area": "Aravalli Hills",
+   "lat": 26.94003,
+   "lng": 75.81653,
+   "address": "New Rambah Road",
+   "stay": 90,
+   "tags": [
+    "views",
+    "history"
+   ],
+   "note": "The whole city below you, best near sunset.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/4394275790"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:albert-hall-museum",
+   "name": "Albert Hall Museum",
+   "type": "museum",
+   "area": "Ram Niwas Garden",
+   "lat": 26.91169,
+   "lng": 75.8195,
+   "address": "Motidungri Marg",
+   "stay": 75,
+   "tags": [
+    "art",
+    "history"
+   ],
+   "note": "The state museum, in a building worth the visit alone.",
+   "hours": "Mo-Su 09:00-20:00",
+   "hoursChecked": "2026-02-19",
+   "website": "https://obms-tourist.rajasthan.gov.in/place-details/Government-Central-Museum-Albert-Hall-Jaipur",
+   "sources": [
+    "https://www.openstreetmap.org/way/229590208"
+   ],
+   "photo": null,
+   "verified": "2026-12-25",
+   "verifiedBy": "https://obms-tourist.rajasthan.gov.in/place-details/Government-Central-Museum-Albert-Hall-Jaipur"
+  },
+  {
+   "id": "jaipur:jal-mahal",
+   "name": "Jal Mahal",
+   "type": "view",
+   "area": "Man Sagar Lake",
+   "lat": 26.94221,
+   "lng": 75.83747,
+   "address": "Amer Road",
+   "stay": 25,
+   "tags": [
+    "views",
+    "free"
+   ],
+   "note": "A palace in a lake, seen from the shore.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/5074567726"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:jaigarh-fort",
+   "name": "Jaigarh Fort",
+   "type": "sight",
+   "area": "Aravalli Hills",
+   "lat": 26.98302,
+   "lng": 75.84719,
+   "address": "to Jaigarh Fort",
+   "stay": 90,
+   "tags": [
+    "history",
+    "views",
+    "lesser-known"
+   ],
+   "note": "The quieter fort above Amber.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/370165903"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:anokhi-museum-of-hand-printing",
+   "name": "Anokhi Museum of Hand Printing",
+   "type": "museum",
+   "area": "Amer",
+   "lat": 26.99252,
+   "lng": 75.85048,
+   "address": "Amer Road",
+   "stay": 60,
+   "tags": [
+    "design",
+    "lesser-known"
+   ],
+   "note": "Block printing, in a restored haveli.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/6296995185"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:birla-mandir",
+   "name": "Birla Mandir",
+   "type": "sight",
+   "area": "Tilak Nagar",
+   "lat": 26.89216,
+   "lng": 75.81549,
+   "address": "Shanti Path",
+   "stay": 40,
+   "tags": [
+    "design",
+    "free"
+   ],
+   "note": "A white marble temple, lit after dark.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/230927032",
+    "https://www.wikidata.org/wiki/Q4916529"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Jaipur_-_Birla_Temple_%287122464805%29.jpg/960px-Jaipur_-_Birla_Temple_%287122464805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4672,
+    "h": 3104,
+    "by": "Jean-Marc Astesana from Voisins le Bretonneux, France",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaipur_-_Birla_Temple_(7122464805).jpg"
+   },
+   "verified": ""
+  },
+  {
+   "id": "jaipur:johari-bazaar",
+   "name": "Johari Bazaar",
+   "type": "shop",
+   "area": "Old City",
+   "lat": 26.91934,
+   "lng": 75.82584,
+   "address": "Johari Bazar",
+   "stay": 60,
+   "tags": [
+    "classic"
+   ],
+   "note": "Jewellers and sweet shops under pink arcades.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/170101078"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:laxmi-misthan-bhandar",
+   "name": "Laxmi Misthan Bhandar",
+   "type": "food",
+   "area": "Old City",
+   "lat": 26.91963,
+   "lng": 75.8255,
+   "address": "Johari Bazar",
+   "stay": 60,
+   "tags": [
+    "sweet",
+    "classic"
+   ],
+   "note": "Sweets and thalis in Johari Bazaar.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/2684968689"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:rawat-mishthan-bhandar",
+   "name": "Rawat Mishthan Bhandar",
+   "type": "cafe",
+   "area": "Station Road",
+   "lat": 26.92424,
+   "lng": 75.82177,
+   "address": "Tripolia Bazaar",
+   "stay": 30,
+   "tags": [
+    "sweet",
+    "classic"
+   ],
+   "note": "Known for onion kachori.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/14058709895"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:bar-palladio",
+   "name": "Bar Palladio",
+   "type": "bar",
+   "area": "Narain Niwas",
+   "lat": 26.89788,
+   "lng": 75.81474,
+   "address": "JLN Marg",
+   "stay": 75,
+   "tags": [
+    "drinks",
+    "design"
+   ],
+   "note": "A very blue bar in a garden.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/4706796989"
+   ],
+   "photo": null,
+   "verified": ""
+  },
+  {
+   "id": "jaipur:central-park",
+   "name": "Central Park",
+   "type": "park",
+   "area": "C Scheme",
+   "lat": 26.90439,
+   "lng": 75.80993,
+   "address": "",
+   "stay": 45,
+   "tags": [
+    "outdoors",
+    "free"
+   ],
+   "note": "A long green loop with a very tall flag.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/442860839"
+   ],
+   "photo": null,
+   "verified": ""
+  }
+ ]
+}
