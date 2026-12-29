@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two front pages</title>
+<style>
+/* Hallmark · comparison page, plain on purpose · scope: app */
+:root { --bg: #F1F1F1; --ink: #1A1A1A; --face: system-ui, sans-serif; } * { box-sizing: border-box; } html, body { margin: 0; overflow-x: clip; } body { background: var(--bg); color: var(--ink); font: 400 17px/25px var(--face); padding: 24px 16px 40px; max-width: 1200px; margin: 0 auto; }
+h1 { font-size: 24px; line-height: 30px; margin: 0; } p { margin: 6px 0 20px; max-width: 60ch; } .two { display: grid; gap: 24px; } a { color: inherit; display: block; } a b { display: block; font-size: 19px; text-decoration: underline; text-underline-offset: 4px; padding: 10px 0; } a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; } picture, img { display: block; width: 100%; height: auto; } @media (min-width: 800px) { .two { grid-template-columns: 1fr 1fr; } }
+</style></head><body><h1>Two front pages</h1><p>The words, the actions and everything after the first screen are the same. Only the opening differs. Open one, then scroll.</p>
+<div class="two"><a href="./?first&hero=split"><picture><source media="(min-width: 800px)" srcset="shots/split-desktop.jpg" width="960" height="600"><img src="shots/split-phone.jpg" width="390" height="760" alt="The split opening"></picture><b>Split: photograph and yellow</b></a><a href="./?first&hero=photo"><picture><source media="(min-width: 800px)" srcset="shots/photo-desktop.jpg" width="960" height="600"><img src="shots/photo-phone.jpg" width="390" height="760" alt="The photograph opening"></picture><b>Photograph: one picture, edge to edge</b></a></div></body></html>

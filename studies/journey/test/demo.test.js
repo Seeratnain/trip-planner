@@ -37,3 +37,13 @@ test('every checked place stands in the neighbourhood it names', () => {
   for (const c of ['new-york', 'los-angeles', 'jaipur']) { const list = JSON.parse(readFileSync(at(`../../places/data/${c}.json`))).places, by = Map.groupBy(list, (p) => p.area), mid = (l, k) => l.map((p) => p[k]).sort((x, y) => x - y)[l.length >> 1];
     for (const [area, l] of by) if (l.length > 2) for (const p of l) { const d = 111 * Math.hypot(p.lat - mid(l, 'lat'), (p.lng - mid(l, 'lng')) * Math.cos((p.lat * Math.PI) / 180)); assert.ok(d < 2.5, `${p.name} is ${d.toFixed(1)} km from ${area}`); } }
 });
+test('the front page says only what the plan says', async () => {
+  const src = readFileSync(at('../front-stage.js'), 'utf8'), body = src.slice(src.indexOf('export function captions'), src.indexOf('export function createShow')).replace('export ', ''), { time } = await import('../../shared/core.js');
+  const says = new Function('time', `${body.replace(/\/\*\*[^]*$/, '')}; return captions;`)(time)(demo), drive = demo.ways.find((w) => w.mode === 'drive');
+  assert.equal(says.length, 6); assert.ok(says[2][1].includes(time(demo.days[1].stops.find((s) => s.booked).a))); assert.ok(says[3][1].includes(`${drive.park} of its ${drive.min} minutes`)); assert.ok(demo.ways.every((w) => w.min >= drive.min), 'driving really is quickest');
+  assert.doesNotMatch(src.replace(/^\/\/.*$/gm, ''), /\d{1,2}:\d{2} ?(am|pm)/, 'no time is typed by hand');
+});
+test('front page text is readable on every step', () => {
+  const css = readFileSync(at('../front.css'), 'utf8'), t = Object.fromEntries([...css.match(/:root \{([^}]+)\}/)[1].matchAll(/--([a-z-]+): (#[0-9A-F]{6})/g)].map((m) => [m[1], m[2]]));
+  for (const s of ['st-save', 'st-map', 'st-days', 'st-ways', 'st-gap', 'st-next', 'st-you']) for (const ink of ['#171711', t.quiet]) assert.ok(ratio(ink, t[s]) >= 4.5, `${ink} on ${s}`); assert.ok(ratio('#F5C94B', t.slab) >= 4.5); assert.ok(ratio(t['on-slab'], t.slab) >= 4.5);
+});
