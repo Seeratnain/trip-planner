@@ -1,0 +1,39 @@
+# name | search words | type | area | minutes | tags | note (ours, in plain words)
+@city Los Angeles | Los Angeles, California | US | America/Los_Angeles
+Griffith Observatory | Griffith Observatory, Los Angeles | view | Griffith Park | 120 | views,classic,free,sunset | Come an hour before sunset and stay for the lights.
+The Getty Center | Getty Center, Los Angeles | museum | Brentwood | 150 | art,views,free | The gardens and the view are half the visit.
+The Broad | The Broad, Grand Avenue, Los Angeles | museum | Downtown | 90 | art,classic | Big, bright contemporary art under a honeycomb roof.
+The Museum of Contemporary Art | Museum of Contemporary Art, Grand Avenue, Los Angeles | museum | Downtown | 75 | art,quiet | Across the street from The Broad, and much calmer.
+Academy Museum of Motion Pictures | Academy Museum of Motion Pictures, Los Angeles | museum | Miracle Mile | 120 | film,design | Film props, costumes and a glass dome on the roof.
+La Brea Tar Pits | La Brea Tar Pits, Los Angeles | museum | Miracle Mile | 75 | history,family | Tar still bubbles in the park outside.
+California Science Center | California Science Center, Los Angeles | museum | Exposition Park | 120 | family,science | Good with children, beside the rose garden.
+Natural History Museum | Natural History Museum of Los Angeles County | museum | Exposition Park | 120 | history,family | Dinosaurs in a 1913 hall.
+Japanese American National Museum | Japanese American National Museum, Los Angeles | museum | Little Tokyo | 75 | history,lesser-known | The story of a neighbourhood, told by its families.
+Hammer Museum | Hammer Museum, Westwood, Los Angeles | museum | Westwood | 75 | art,free,lesser-known | Free, with a courtyard that is easy to linger in.
+Museum of Jurassic Technology | Museum of Jurassic Technology, Culver City | museum | Culver City | 75 | odd,lesser-known | Strange on purpose. Do not read about it first.
+Walt Disney Concert Hall | Walt Disney Concert Hall, Los Angeles | sight | Downtown | 30 | design,free | Walk round the back and up into the garden.
+Bradbury Building | Bradbury Building, Los Angeles | sight | Downtown | 20 | design,film,lesser-known | Plain outside. Iron lifts and skylight inside.
+Union Station | Union Station, Los Angeles | sight | Downtown | 30 | design,free | A 1939 station with leather armchairs to sit in.
+Olvera Street | Olvera Street, Los Angeles | area | Downtown | 45 | food,history,free | Stalls and taquitos on one of the oldest streets.
+Watts Towers | Watts Towers, Los Angeles | sight | Watts | 45 | art,lesser-known | One man, thirty-three years, no scaffolding.
+Hollywood Walk of Fame | Walk of Fame, Hollywood Boulevard | sight | Hollywood | 45 | film,classic,free | Busy and a little worn. Early is better.
+Santa Monica Pier | Santa Monica Pier, Santa Monica | sight | Santa Monica | 90 | views,classic,free | The wheel, the end of the pier, the sunset.
+Venice Canals | Venice Canals, Los Angeles | area | Venice | 45 | outdoors,quiet,free | Footbridges and front gardens, two streets from the beach.
+Little Tokyo | Little Tokyo, Los Angeles | area | Little Tokyo | 75 | food,design,free | Mochi, ramen and stationery within four blocks.
+Arts District | Arts District, Los Angeles | area | Arts District | 75 | design,free | Warehouses, murals and good coffee.
+Echo Park Lake | Echo Park Lake, Los Angeles | park | Echo Park | 60 | outdoors,views,free | Swan boats, palms and the skyline behind.
+Runyon Canyon Park | Runyon Canyon Park, Los Angeles | park | Hollywood Hills | 90 | outdoors,views,free | A steep walk with the whole city below.
+Exposition Park Rose Garden | Exposition Park Rose Garden, Los Angeles | park | Exposition Park | 30 | outdoors,quiet,free,lesser-known | Sunken beds between the museums.
+Grand Park | Gloria Molina Grand Park, Los Angeles | park | Downtown | 30 | outdoors,free | Pink chairs between the concert hall and City Hall.
+Grand Central Market | Grand Central Market, Broadway, Los Angeles | food | Downtown | 60 | food,classic | Every table wants something different. This solves it.
+Philippe the Original | Philippe The Original, Los Angeles | food | Chinatown | 45 | food,history | French dip sandwiches and sawdust on the floor.
+Langer's Delicatessen | Langer's, Alvarado Street, Los Angeles | food | Westlake | 60 | food,classic | Order the number 19.
+Bestia | Bestia, East 7th Place, Los Angeles | food | Arts District | 105 | food | Book well ahead for this one.
+Guelaguetza | Guelaguetza, Olympic Boulevard, Los Angeles | food | Koreatown | 75 | food | Oaxacan moles, and plenty of room for a group.
+Night + Market Song | Night + Market Song, Sunset Boulevard, Los Angeles | food | Silver Lake | 75 | food | Thai cooking with the heat left in.
+Musso and Frank Grill | Musso & Frank Grill, Hollywood Boulevard, Los Angeles | food | Hollywood | 90 | food,film,classic | Red leather booths and a proper martini.
+Intelligentsia Coffee | Intelligentsia, Sunset Boulevard, Los Angeles | cafe | Silver Lake | 30 | food | A corner to sit and watch Sunset Junction.
+The Last Bookstore | The Last Bookstore, Spring Street, Los Angeles | shop | Downtown | 45 | books,classic | Go upstairs for the tunnel of books.
+Amoeba Music | Amoeba Music, Hollywood Boulevard, Los Angeles | shop | Hollywood | 45 | music | Records by the acre.
+Angel City Brewery | Angel City Brewery, Alameda Street, Los Angeles | bar | Arts District | 60 | nightlife | A big old warehouse with room for everyone.
+Angels Flight | Angels Flight, Los Angeles | sight | Downtown | 15 | history,lesser-known | A one-block railway from Hill Street to the top.

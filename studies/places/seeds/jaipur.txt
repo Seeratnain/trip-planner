@@ -4,7 +4,7 @@ Hawa Mahal | Hawa Mahal, Jaipur | sight | Old City | 45 | design,history,classic
 Amber Fort | Amer Fort, Jaipur | sight | Amer | 150 | history,views,classic | A hill fort with mirrored rooms. Go in the morning.
 City Palace | City Palace, Jaipur | museum | Old City | 90 | design,history,classic | Courtyards, painted gates and a textile gallery.
 Jantar Mantar | Jantar Mantar, Jaipur | sight | Old City | 60 | history,design | Giant stone instruments for reading the sky.
-Nahargarh Fort | Nahargarh Fort, Jaipur | view | Aravalli Hills | 90 | views,history | The whole city below you, best near sunset.
+Nahargarh Fort | Nahargarh Fort, Jaipur | view | Aravalli Hills | 90 | views,history,sunset | The whole city below you, best near sunset.
 Panna Meena ka Kund | Panna Meena ka Kund, Jaipur | sight | Amer | 25 | design,lesser-known | A stepwell of criss-cross stairs near Amber Fort.
 Albert Hall Museum | Albert Hall Museum, Jaipur | museum | Ram Niwas Garden | 75 | art,history | The state museum, in a building worth the visit alone.
 Jal Mahal | Jal Mahal, Jaipur | view | Man Sagar Lake | 25 | views,free | A palace in a lake, seen from the shore.
@@ -14,6 +14,6 @@ Anokhi Museum of Hand Printing | Anokhi Museum, Jaipur | museum | Amer | 60 | de
 Birla Mandir | Birla Mandir, Jaipur | sight | Tilak Nagar | 40 | design,free | A white marble temple, lit after dark.
 Johari Bazaar | Johari Bazar, Jaipur | shop | Old City | 60 | classic | Jewellers and sweet shops under pink arcades.
 Laxmi Misthan Bhandar | Laxmi Mishthan Bhandar, Jaipur | food | Old City | 60 | sweet,classic | Sweets and thalis in Johari Bazaar.
-Rawat Mishthan Bhandar | Rawat Mishthan Bhandar, Jaipur | cafe | Station Road | 30 | sweet,classic | Known for onion kachori.
+Rawat Mishthan Bhandar | node/4562817902 | cafe | Station Road | 30 | sweet,classic | Known for onion kachori.
 Bar Palladio | Bar Palladio, Jaipur | bar | Narain Niwas | 75 | drinks,design | A very blue bar in a garden.
 Central Park | Central Park, C Scheme, Jaipur | park | C Scheme | 45 | outdoors,free | A long green loop with a very tall flag.

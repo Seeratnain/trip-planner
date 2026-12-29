@@ -10,7 +10,7 @@ The Noguchi Museum | Noguchi Museum, Queens | museum | Long Island City | 75 | a
 New York Transit Museum | New York Transit Museum, Brooklyn | museum | Downtown Brooklyn | 75 | history,family,lesser-known | Old trains in a disused station. You can sit in them.
 Museum at Eldridge Street | Museum at Eldridge Street, New York | museum | Chinatown | 50 | history,design,lesser-known | A restored 1887 synagogue with a blue glass window.
 Grand Central Terminal | Grand Central Terminal, New York | sight | Midtown | 30 | design,classic,free | Look up at the ceiling, then go down for food.
-New York Public Library | New York Public Library Main Branch, 5th Avenue | sight | Midtown | 40 | books,design,free | The reading room is the reason to go in.
+New York Public Library | way/265302076 | sight | Midtown | 40 | books,design,free | The reading room is the reason to go in.
 Empire State Building | Empire State Building, New York | view | Midtown | 75 | views,classic | The view everyone knows. Late evening is quieter.
 Statue of Liberty | Statue of Liberty, New York | sight | Liberty Island | 180 | history,classic | Half a day with the ferry and Ellis Island.
 9/11 Memorial | National September 11 Memorial, New York | sight | Lower Manhattan | 45 | history,free | Two pools where the towers stood.

@@ -322,9 +322,9 @@
    "name": "New York Public Library",
    "type": "sight",
    "area": "Midtown",
-   "lat": 40.72416,
-   "lng": -73.9956,
-   "address": "10 Jersey Street",
+   "lat": 40.75334,
+   "lng": -73.98215,
+   "address": "476 5th Avenue",
    "stay": 40,
    "tags": [
     "books",
@@ -332,15 +332,16 @@
     "free"
    ],
    "note": "The reading room is the reason to go in.",
-   "hours": "Mo 11:00-19:00, Tu 10:00-19:00, We 11:00-19:00, Th 10:00-19:00, Fr-Sa 10:00-17:00",
-   "hoursChecked": "",
-   "website": "https://www.nypl.org/locations/mulberry-street",
+   "hours": "Mo,Th-Sa 10:00-18:00; Tu-We 08:00-20:00",
+   "hoursChecked": "2026-06-17",
+   "website": "https://www.nypl.org/locations/schwarzman",
    "sources": [
-    "https://www.openstreetmap.org/node/2622533198"
+    "https://www.openstreetmap.org/way/265302076",
+    "https://www.wikidata.org/wiki/Q7013887"
    ],
    "photo": null,
-   "verified": "2026-12-25",
-   "verifiedBy": "https://www.nypl.org/locations/mulberry-street"
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:empire-state-building",

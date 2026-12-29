@@ -17,7 +17,9 @@ const spot = (p) => `${p.lat},${p.lng}`;
  */
 export function timedTravel(trip, pack, router) {
   const base = createTravel({ pack, userLots: trip.lots || [], style: trip.style });
-  if (!router) return () => base;
+  /** trip.leaveCar: a car left at the hotel stays there when going back for it takes far longer than any other way. Waiting costs little in a plan, so a long gap could otherwise be spent fetching the car. */
+  const worth = (list, car) => { if (!trip.leaveCar || car?.id !== 'home') return list; const rest = list.filter((o) => o.mode !== 'fetch'), best = Math.min(...rest.map((o) => o.minutes)); return rest.length ? list.filter((o) => o.mode !== 'fetch' || o.minutes <= best + 30) : list; };
+  if (!router) return () => (trip.leaveCar ? { ...base, options: (from, to, car, minute, weekday) => worth(base.options(from, to, car, minute, weekday), car) } : base);
   const home = { ...trip.hotel, id: 'home' }, points = [home, ...trip.places, ...base.lots], byId = new Map(points.map((p) => [p.id, p]));
   const covered = new Map(points.map((p) => [p.id, router.covers(p)]));
   if (!known.has(router)) known.set(router, new Map()); const perDate = known.get(router);
@@ -73,7 +75,7 @@ export function timedTravel(trip, pack, router) {
     }
     return { ...base, options(from, to, car, minute, weekday) {
       const key = `${from.id}>${to.id}|${car?.id}|${minute}`; if (options.has(key)) return options.get(key);
-      const got = base.options(from, to, car, minute, weekday).map((o) => time(o, from, to, minute, weekday)).filter(Boolean); options.set(key, got); return got;
+      const got = worth(base.options(from, to, car, minute, weekday).map((o) => time(o, from, to, minute, weekday)).filter(Boolean), car); options.set(key, got); return got;
     } };
   }
 }

@@ -1,0 +1,1125 @@
+{
+ "id": "los-angeles",
+ "name": "Los Angeles",
+ "country": "US",
+ "zone": "America/Los_Angeles",
+ "lat": 34.0536923,
+ "lng": -118.2427676,
+ "built": "2026-12-29",
+ "places": [
+  {
+   "id": "los-angeles:griffith-observatory",
+   "name": "Griffith Observatory",
+   "type": "view",
+   "area": "Griffith Park",
+   "lat": 34.11822,
+   "lng": -118.30029,
+   "address": "2800 East Observatory Road",
+   "stay": 120,
+   "tags": [
+    "views",
+    "classic",
+    "free",
+    "sunset"
+   ],
+   "note": "Come an hour before sunset and stay for the lights.",
+   "hours": "Tu-Fr 12:00-22:00; Sa-Su 10:00-22:00",
+   "hoursChecked": "",
+   "website": "https://griffithobservatory.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/422130705",
+    "https://www.wikidata.org/wiki/Q575901"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Griffith_Observatory_on_the_south-facing_slope_of_Mount_Hollywood_in_L.A.%27s_Griffith_Park_%28LC-DIG-highsm-_22255%29.tif/lossy-page1-960px-Griffith_Observatory_on_the_south-facing_slope_of_Mount_Hollywood_in_L.A.%27s_Griffith_Park_%28LC-DIG-highsm-_22255%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 6144,
+    "h": 4096,
+    "by": "Carol M. Highsmith",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Griffith_Observatory_on_the_south-facing_slope_of_Mount_Hollywood_in_L.A.%27s_Griffith_Park_(LC-DIG-highsm-_22255).tif"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:the-getty-center",
+   "name": "The Getty Center",
+   "type": "museum",
+   "area": "Brentwood",
+   "lat": 34.07727,
+   "lng": -118.47414,
+   "address": "1200 Getty Center Drive",
+   "stay": 150,
+   "tags": [
+    "art",
+    "views",
+    "free"
+   ],
+   "note": "The gardens and the view are half the visit.",
+   "hours": "Tu-Fr,Su 10:00-17:30; Sa 10:00-20:00",
+   "hoursChecked": "",
+   "website": "https://www.getty.edu/visit/center/",
+   "sources": [
+    "https://www.openstreetmap.org/way/1595697239",
+    "https://www.wikidata.org/wiki/Q731126"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Aerial_Getty_Museum.jpg/960px-Aerial_Getty_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1731,
+    "h": 1227,
+    "by": "Jelson25",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_Getty_Museum.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.getty.edu/visit/center/"
+  },
+  {
+   "id": "los-angeles:the-broad",
+   "name": "The Broad",
+   "type": "museum",
+   "area": "Downtown",
+   "lat": 34.05446,
+   "lng": -118.25059,
+   "address": "221 South Grand Avenue",
+   "stay": 90,
+   "tags": [
+    "art",
+    "classic"
+   ],
+   "note": "Big, bright contemporary art under a honeycomb roof.",
+   "hours": "Mo off; Tu-We,Fr 11:00-17:00; Th 11:00-20:00; Sa-Su 10:00-18:00",
+   "hoursChecked": "2025-03-22",
+   "website": "https://thebroad.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/427532197",
+    "https://www.wikidata.org/wiki/Q17060100"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Los_Angeles%2C_United_States_%28Unsplash_j5K6ambkGNk%29.jpg/960px-Los_Angeles%2C_United_States_%28Unsplash_j5K6ambkGNk%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 5670,
+    "h": 3770,
+    "by": "Tu Tram Pham tutrampham",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles,_United_States_(Unsplash_j5K6ambkGNk).jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://thebroad.org/"
+  },
+  {
+   "id": "los-angeles:the-museum-of-contemporary-art",
+   "name": "The Museum of Contemporary Art",
+   "type": "museum",
+   "area": "Downtown",
+   "lat": 34.05329,
+   "lng": -118.25062,
+   "address": "250 South Grand Avenue",
+   "stay": 75,
+   "tags": [
+    "art",
+    "quiet"
+   ],
+   "note": "Across the street from The Broad, and much calmer.",
+   "hours": "Mo off; Tu-We,Fr 11:00-17:00; Th 11:00-20:00; Sa-Su 11:00-18:00",
+   "hoursChecked": "2025-03-22",
+   "website": "https://www.moca.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/206463626",
+    "https://www.wikidata.org/wiki/Q1134646"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/MOCA_LA_04.jpg/960px-MOCA_LA_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2992,
+    "h": 1533,
+    "by": "Minnaert",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MOCA_LA_04.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.moca.org/"
+  },
+  {
+   "id": "los-angeles:academy-museum-of-motion-pictures",
+   "name": "Academy Museum of Motion Pictures",
+   "type": "museum",
+   "area": "Miracle Mile",
+   "lat": 34.06382,
+   "lng": -118.36083,
+   "address": "6067 Wilshire Boulevard",
+   "stay": 120,
+   "tags": [
+    "film",
+    "design"
+   ],
+   "note": "Film props, costumes and a glass dome on the roof.",
+   "hours": "Mo,We-Su 10:00-18:00; Tu off",
+   "hoursChecked": "2026-06-12",
+   "website": "https://www.academymuseum.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/913293590",
+    "https://www.wikidata.org/wiki/Q6941059"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Highsmithmaycompanywilshire.jpg/960px-Highsmithmaycompanywilshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4362,
+    "h": 3433,
+    "by": "Carol M. Highsmith",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Highsmithmaycompanywilshire.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.academymuseum.org/"
+  },
+  {
+   "id": "los-angeles:la-brea-tar-pits",
+   "name": "La Brea Tar Pits",
+   "type": "museum",
+   "area": "Miracle Mile",
+   "lat": 34.06322,
+   "lng": -118.35639,
+   "address": "Wilshire Boulevard",
+   "stay": 75,
+   "tags": [
+    "history",
+    "family"
+   ],
+   "note": "Tar still bubbles in the park outside.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://tarpits.org",
+   "sources": [
+    "https://www.openstreetmap.org/node/369164732",
+    "https://www.wikidata.org/wiki/Q1147168"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/USA_tar_bubble_la_brea_CA.jpg/960px-USA_tar_bubble_la_brea_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2272,
+    "h": 1704,
+    "by": "Daniel Schwen",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:USA_tar_bubble_la_brea_CA.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://tarpits.org"
+  },
+  {
+   "id": "los-angeles:california-science-center",
+   "name": "California Science Center",
+   "type": "museum",
+   "area": "Exposition Park",
+   "lat": 34.01598,
+   "lng": -118.28629,
+   "address": "700 Exposition Park Drive",
+   "stay": 120,
+   "tags": [
+    "family",
+    "science"
+   ],
+   "note": "Good with children, beside the rose garden.",
+   "hours": "10:00-17:00",
+   "hoursChecked": "2025-07-22",
+   "website": "https://californiasciencecenter.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/407373715",
+    "https://www.wikidata.org/wiki/Q1067376"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/California_Science_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 682,
+    "h": 511,
+    "by": "Richard Kim",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:California_Science_Center.jpg"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:natural-history-museum",
+   "name": "Natural History Museum",
+   "type": "museum",
+   "area": "Exposition Park",
+   "lat": 34.01708,
+   "lng": -118.28869,
+   "address": "900 Exposition Boulevard",
+   "stay": 120,
+   "tags": [
+    "history",
+    "family"
+   ],
+   "note": "Dinosaurs in a 1913 hall.",
+   "hours": "Mo-Su 09:30-17:00",
+   "hoursChecked": "2025-07-22",
+   "website": "https://nhm.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/407373025",
+    "https://www.wikidata.org/wiki/Q2502709"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/NaturalHistoryMuseumOfLosAngelesCounty.jpg/960px-NaturalHistoryMuseumOfLosAngelesCounty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 6116,
+    "h": 3102,
+    "by": "David Leigh Ellis",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NaturalHistoryMuseumOfLosAngelesCounty.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://nhm.org/"
+  },
+  {
+   "id": "los-angeles:japanese-american-national-museum",
+   "name": "Japanese American National Museum",
+   "type": "museum",
+   "area": "Little Tokyo",
+   "lat": 34.04961,
+   "lng": -118.23861,
+   "address": "100 North Central Avenue",
+   "stay": 75,
+   "tags": [
+    "history",
+    "lesser-known"
+   ],
+   "note": "The story of a neighbourhood, told by its families.",
+   "hours": "Tu-We 11:00-17:00, Th 11:00-20:00; Fr-Su 11:00-17:00, Mo off",
+   "hoursChecked": "",
+   "website": "https://www.janm.org/",
+   "sources": [
+    "https://www.openstreetmap.org/relation/6363655",
+    "https://www.wikidata.org/wiki/Q1590419"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Japanese_American_National_Museum_%28Los_Angeles%29_August_2024.JPG/960px-Japanese_American_National_Museum_%28Los_Angeles%29_August_2024.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4032,
+    "h": 3024,
+    "by": "Alexis Doine",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_American_National_Museum_(Los_Angeles)_August_2024.JPG"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.janm.org/"
+  },
+  {
+   "id": "los-angeles:hammer-museum",
+   "name": "Hammer Museum",
+   "type": "museum",
+   "area": "Westwood",
+   "lat": 34.05947,
+   "lng": -118.44375,
+   "address": "10899 Wilshire Boulevard",
+   "stay": 75,
+   "tags": [
+    "art",
+    "free",
+    "lesser-known"
+   ],
+   "note": "Free, with a courtyard that is easy to linger in.",
+   "hours": "Tu-Su 11:00-18:00",
+   "hoursChecked": "",
+   "website": "https://hammer.ucla.edu/",
+   "sources": [
+    "https://www.openstreetmap.org/relation/6317798",
+    "https://www.wikidata.org/wiki/Q677561"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/HammerMuseum01.jpg/960px-HammerMuseum01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2232,
+    "h": 1787,
+    "by": "Gary Minnaert (Minnaert))",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:HammerMuseum01.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://hammer.ucla.edu/"
+  },
+  {
+   "id": "los-angeles:museum-of-jurassic-technology",
+   "name": "Museum of Jurassic Technology",
+   "type": "museum",
+   "area": "Culver City",
+   "lat": 34.02587,
+   "lng": -118.39509,
+   "address": "9341 Venice Boulevard",
+   "stay": 75,
+   "tags": [
+    "odd",
+    "lesser-known"
+   ],
+   "note": "Strange on purpose. Do not read about it first.",
+   "hours": "Th 14:00-20:00, Fr-Su 12:00-18:00",
+   "hoursChecked": "2022-10-30",
+   "website": "http://mjt.org",
+   "sources": [
+    "https://www.openstreetmap.org/way/323743997",
+    "https://www.wikidata.org/wiki/Q1954749"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Outside_Museum_of_Jurassic_Technology_Los_Angeles.jpg/960px-Outside_Museum_of_Jurassic_Technology_Los_Angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1936,
+    "h": 2592,
+    "by": "Tore Danielsson",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Outside_Museum_of_Jurassic_Technology_Los_Angeles.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "http://mjt.org"
+  },
+  {
+   "id": "los-angeles:walt-disney-concert-hall",
+   "name": "Walt Disney Concert Hall",
+   "type": "sight",
+   "area": "Downtown",
+   "lat": 34.05543,
+   "lng": -118.24991,
+   "address": "South Hope Street",
+   "stay": 30,
+   "tags": [
+    "design",
+    "free"
+   ],
+   "note": "Walk round the back and up into the garden.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.laphil.com/about/our-venues/about-the-walt-disney-concert-hall",
+   "sources": [
+    "https://www.openstreetmap.org/relation/6333150",
+    "https://www.wikidata.org/wiki/Q474326"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg/960px-Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4500,
+    "h": 3516,
+    "by": "Carol M. Highsmith",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.laphil.com/about/our-venues/about-the-walt-disney-concert-hall"
+  },
+  {
+   "id": "los-angeles:bradbury-building",
+   "name": "Bradbury Building",
+   "type": "sight",
+   "area": "Downtown",
+   "lat": 34.05055,
+   "lng": -118.24786,
+   "address": "304 South Broadway",
+   "stay": 20,
+   "tags": [
+    "design",
+    "film",
+    "lesser-known"
+   ],
+   "note": "Plain outside. Iron lifts and skylight inside.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://thebradburybuilding.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/427942768",
+    "https://www.wikidata.org/wiki/Q495106"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bradbury_building_Los_Angeles_c2005_01383u.jpg/960px-Bradbury_building_Los_Angeles_c2005_01383u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4342,
+    "h": 3515,
+    "by": "Carol M. Highsmith",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bradbury_building_Los_Angeles_c2005_01383u.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://thebradburybuilding.com/"
+  },
+  {
+   "id": "los-angeles:union-station",
+   "name": "Union Station",
+   "type": "sight",
+   "area": "Downtown",
+   "lat": 34.05606,
+   "lng": -118.2359,
+   "address": "800 North Alameda Street",
+   "stay": 30,
+   "tags": [
+    "design",
+    "free"
+   ],
+   "note": "A 1939 station with leather armchairs to sit in.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "http://www.unionstationla.com",
+   "sources": [
+    "https://www.openstreetmap.org/relation/1483140",
+    "https://www.wikidata.org/wiki/Q198019"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/20140830_50_Los_Angeles_Union_Station_%2815360153108%29.jpg/960px-20140830_50_Los_Angeles_Union_Station_%2815360153108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2816,
+    "h": 2112,
+    "by": "David Wilson from Oak Park, Illinois, USA",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20140830_50_Los_Angeles_Union_Station_(15360153108).jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "http://www.unionstationla.com"
+  },
+  {
+   "id": "los-angeles:olvera-street",
+   "name": "Olvera Street",
+   "type": "area",
+   "area": "Downtown",
+   "lat": 34.05746,
+   "lng": -118.23792,
+   "address": "",
+   "stay": 45,
+   "tags": [
+    "food",
+    "history",
+    "free"
+   ],
+   "note": "Stalls and taquitos on one of the oldest streets.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/80690221",
+    "https://www.wikidata.org/wiki/Q784575"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Olvera_st_los_angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 600,
+    "by": "Taken by Nick Boalch",
+    "license": "CC BY-SA 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Olvera_st_los_angeles.jpg"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:watts-towers",
+   "name": "Watts Towers",
+   "type": "sight",
+   "area": "Watts",
+   "lat": 33.93872,
+   "lng": -118.24105,
+   "address": "East 107th Street",
+   "stay": 45,
+   "tags": [
+    "art",
+    "lesser-known"
+   ],
+   "note": "One man, thirty-three years, no scaffolding.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/4113030224"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:hollywood-walk-of-fame",
+   "name": "Hollywood Walk of Fame",
+   "type": "sight",
+   "area": "Hollywood",
+   "lat": 34.10166,
+   "lng": -118.34402,
+   "address": "Hollywood Boulevard",
+   "stay": 45,
+   "tags": [
+    "film",
+    "classic",
+    "free"
+   ],
+   "note": "Busy and a little worn. Early is better.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://walkoffame.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/1419166574",
+    "https://www.wikidata.org/wiki/Q71719"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:santa-monica-pier",
+   "name": "Santa Monica Pier",
+   "type": "sight",
+   "area": "Santa Monica",
+   "lat": 34.0089,
+   "lng": -118.4974,
+   "address": "SM Pier Walkway East",
+   "stay": 90,
+   "tags": [
+    "views",
+    "classic",
+    "free"
+   ],
+   "note": "The wheel, the end of the pier, the sunset.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.santamonicapier.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/22728853",
+    "https://www.wikidata.org/wiki/Q595439"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Aerial_Photo_of_Santa_Monica_Pier.jpg/960px-Aerial_Photo_of_Santa_Monica_Pier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3517,
+    "h": 1555,
+    "by": "Jelson25",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_Photo_of_Santa_Monica_Pier.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.santamonicapier.org/"
+  },
+  {
+   "id": "los-angeles:venice-canals",
+   "name": "Venice Canals",
+   "type": "area",
+   "area": "Venice",
+   "lat": 33.98691,
+   "lng": -118.47359,
+   "address": "",
+   "stay": 45,
+   "tags": [
+    "outdoors",
+    "quiet",
+    "free"
+   ],
+   "note": "Footbridges and front gardens, two streets from the beach.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/4285071648"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:little-tokyo",
+   "name": "Little Tokyo",
+   "type": "area",
+   "area": "Little Tokyo",
+   "lat": 34.04851,
+   "lng": -118.23989,
+   "address": "",
+   "stay": 75,
+   "tags": [
+    "food",
+    "design",
+    "free"
+   ],
+   "note": "Mochi, ramen and stationery within four blocks.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/150974026",
+    "https://www.wikidata.org/wiki/Q1780798"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/11-11-06-FarEastCafe-LittleTokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 558,
+    "by": "The original uploader was Bobak at English Wikipedia.",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:11-11-06-FarEastCafe-LittleTokyo.jpg"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:arts-district",
+   "name": "Arts District",
+   "type": "area",
+   "area": "Arts District",
+   "lat": 34.04124,
+   "lng": -118.23445,
+   "address": "",
+   "stay": 75,
+   "tags": [
+    "design",
+    "free"
+   ],
+   "note": "Warehouses, murals and good coffee.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/4010398541",
+    "https://www.wikidata.org/wiki/Q3932198"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Artist_District%2C_Los_Angeles%2C_California%2C_05-29-2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 640,
+    "h": 480,
+    "by": "The original uploader was Bobak at English Wikipedia.",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Artist_District,_Los_Angeles,_California,_05-29-2001.jpg"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:echo-park-lake",
+   "name": "Echo Park Lake",
+   "type": "park",
+   "area": "Echo Park",
+   "lat": 34.07473,
+   "lng": -118.25923,
+   "address": "Park Avenue",
+   "stay": 60,
+   "tags": [
+    "outdoors",
+    "views",
+    "free"
+   ],
+   "note": "Swan boats, palms and the skyline behind.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/12692215800"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:runyon-canyon-park",
+   "name": "Runyon Canyon Park",
+   "type": "park",
+   "area": "Hollywood Hills",
+   "lat": 34.11204,
+   "lng": -118.3501,
+   "address": "",
+   "stay": 90,
+   "tags": [
+    "outdoors",
+    "views",
+    "free"
+   ],
+   "note": "A steep walk with the whole city below.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.laparks.org/runyon",
+   "sources": [
+    "https://www.openstreetmap.org/relation/2720843",
+    "https://www.wikidata.org/wiki/Q7380156"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hollywood_sign_from_Runyon_Canyon_trail.jpg/960px-Hollywood_sign_from_Runyon_Canyon_trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4284,
+    "h": 3081,
+    "by": "Downtowngal",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_from_Runyon_Canyon_trail.jpg"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:exposition-park-rose-garden",
+   "name": "Exposition Park Rose Garden",
+   "type": "park",
+   "area": "Exposition Park",
+   "lat": 34.01714,
+   "lng": -118.28611,
+   "address": "",
+   "stay": 30,
+   "tags": [
+    "outdoors",
+    "quiet",
+    "free",
+    "lesser-known"
+   ],
+   "note": "Sunken beds between the museums.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/172470301",
+    "https://www.wikidata.org/wiki/Q5421609"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Exposition_Park_Rose_Garden%2C_Los_Angeles.JPG/960px-Exposition_Park_Rose_Garden%2C_Los_Angeles.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3264,
+    "h": 2448,
+    "by": "Los Angeles",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exposition_Park_Rose_Garden,_Los_Angeles.JPG"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:grand-park",
+   "name": "Grand Park",
+   "type": "park",
+   "area": "Downtown",
+   "lat": 34.0555,
+   "lng": -118.2457,
+   "address": "",
+   "stay": 30,
+   "tags": [
+    "outdoors",
+    "free"
+   ],
+   "note": "Pink chairs between the concert hall and City Hall.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/161929504"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:grand-central-market",
+   "name": "Grand Central Market",
+   "type": "food",
+   "area": "Downtown",
+   "lat": 34.05082,
+   "lng": -118.24893,
+   "address": "317 South Broadway",
+   "stay": 60,
+   "tags": [
+    "food",
+    "classic"
+   ],
+   "note": "Every table wants something different. This solves it.",
+   "hours": "Mo-Su 08:00-21:00",
+   "hoursChecked": "",
+   "website": "https://www.grandcentralmarket.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/904226187",
+    "https://www.wikidata.org/wiki/Q136955229"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Grand_Central_Market_Los_Angeles_P1000560.jpg/960px-Grand_Central_Market_Los_Angeles_P1000560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 5472,
+    "h": 3648,
+    "by": "NewtonCourt",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Central_Market_Los_Angeles_P1000560.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.grandcentralmarket.com/"
+  },
+  {
+   "id": "los-angeles:philippe-the-original",
+   "name": "Philippe the Original",
+   "type": "food",
+   "area": "Chinatown",
+   "lat": 34.05967,
+   "lng": -118.23694,
+   "address": "1001 North Alameda Street",
+   "stay": 45,
+   "tags": [
+    "food",
+    "history"
+   ],
+   "note": "French dip sandwiches and sawdust on the floor.",
+   "hours": "Mo-Su 06:00-22:00",
+   "hoursChecked": "2025-12-03",
+   "website": "https://www.philippes.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/470872073",
+    "https://www.wikidata.org/wiki/Q3309185"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/120207-LA-Philippes.jpg/960px-120207-LA-Philippes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2224,
+    "h": 2332,
+    "by": "Bobak Ha'Eri",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.philippes.com/"
+  },
+  {
+   "id": "los-angeles:langer-s-delicatessen",
+   "name": "Langer's Delicatessen",
+   "type": "food",
+   "area": "Westlake",
+   "lat": 34.05626,
+   "lng": -118.27677,
+   "address": "South Alvarado Street",
+   "stay": 60,
+   "tags": [
+    "food",
+    "classic"
+   ],
+   "note": "Order the number 19.",
+   "hours": "Mo-Sa 08:00-16:00",
+   "hoursChecked": "",
+   "website": "https://www.langersdeli.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/4259783966",
+    "https://www.wikidata.org/wiki/Q56193709"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Langer%27s_Deli_from_Langer%27s_Square_%28cropped%29.jpg/960px-Langer%27s_Deli_from_Langer%27s_Square_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3238,
+    "h": 1545,
+    "by": "Josh Lim (Sky Harbor)",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Langer%27s_Deli_from_Langer%27s_Square_(cropped).jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.langersdeli.com/"
+  },
+  {
+   "id": "los-angeles:bestia",
+   "name": "Bestia",
+   "type": "food",
+   "area": "Arts District",
+   "lat": 34.03371,
+   "lng": -118.22921,
+   "address": "2121 East 7th Place",
+   "stay": 105,
+   "tags": [
+    "food"
+   ],
+   "note": "Book well ahead for this one.",
+   "hours": "Mo-Su 17:00-23:00",
+   "hoursChecked": "",
+   "website": "https://bestiala.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/6478721824"
+   ],
+   "photo": null,
+   "verified": "2026-12-29",
+   "verifiedBy": "https://bestiala.com/"
+  },
+  {
+   "id": "los-angeles:guelaguetza",
+   "name": "Guelaguetza",
+   "type": "food",
+   "area": "Koreatown",
+   "lat": 34.05242,
+   "lng": -118.30073,
+   "address": "3014 West Olympic Boulevard",
+   "stay": 75,
+   "tags": [
+    "food"
+   ],
+   "note": "Oaxacan moles, and plenty of room for a group.",
+   "hours": "Mo off; Tu-Th 11:00-21:00; Fr-Su 09:00-22:00",
+   "hoursChecked": "2026-10-12",
+   "website": "https://www.ilovemole.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/5038979121"
+   ],
+   "photo": null,
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.ilovemole.com/"
+  },
+  {
+   "id": "los-angeles:night-market-song",
+   "name": "Night + Market Song",
+   "type": "food",
+   "area": "Silver Lake",
+   "lat": 34.08692,
+   "lng": -118.27584,
+   "address": "3322 West Sunset Boulevard",
+   "stay": 75,
+   "tags": [
+    "food"
+   ],
+   "note": "Thai cooking with the heat left in.",
+   "hours": "Mo-Tu 17:00-22:00; We-Th off; Fr-Su 13:00-15:00,17:00-22:00",
+   "hoursChecked": "2025-12-26",
+   "website": "http://www.nightmarketla.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/5452923735"
+   ],
+   "photo": null,
+   "verified": "2026-12-29",
+   "verifiedBy": "http://www.nightmarketla.com/"
+  },
+  {
+   "id": "los-angeles:musso-and-frank-grill",
+   "name": "Musso and Frank Grill",
+   "type": "food",
+   "area": "Hollywood",
+   "lat": 34.10176,
+   "lng": -118.3353,
+   "address": "6667 Hollywood Boulevard",
+   "stay": 90,
+   "tags": [
+    "food",
+    "film",
+    "classic"
+   ],
+   "note": "Red leather booths and a proper martini.",
+   "hours": "Tu-Sa 17:00-23:00; Su 16:00-22:00; Mo off",
+   "hoursChecked": "",
+   "website": "https://mussoandfrank.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/600501584",
+    "https://www.wikidata.org/wiki/Q6943139"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Musso%26Franks_05.jpg/960px-Musso%26Franks_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1600,
+    "h": 1200,
+    "by": "Gary Minnaert (Minnaert))",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Musso%26Franks_05.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://mussoandfrank.com"
+  },
+  {
+   "id": "los-angeles:intelligentsia-coffee",
+   "name": "Intelligentsia Coffee",
+   "type": "cafe",
+   "area": "Silver Lake",
+   "lat": 34.09215,
+   "lng": -118.28037,
+   "address": "3922 West Sunset Boulevard",
+   "stay": 30,
+   "tags": [
+    "food"
+   ],
+   "note": "A corner to sit and watch Sunset Junction.",
+   "hours": "Su-We 06:00-20:00; Th-Sa 06:00-22:00",
+   "hoursChecked": "",
+   "website": "https://www.intelligentsiacoffee.com/silver-lake-coffeebar",
+   "sources": [
+    "https://www.openstreetmap.org/node/5436546554"
+   ],
+   "photo": null,
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.intelligentsiacoffee.com/silver-lake-coffeebar"
+  },
+  {
+   "id": "los-angeles:the-last-bookstore",
+   "name": "The Last Bookstore",
+   "type": "shop",
+   "area": "Downtown",
+   "lat": 34.04767,
+   "lng": -118.24972,
+   "address": "453 South Spring Street",
+   "stay": 45,
+   "tags": [
+    "books",
+    "classic"
+   ],
+   "note": "Go upstairs for the tunnel of books.",
+   "hours": "Mo-Su 11:00-20:00",
+   "hoursChecked": "",
+   "website": "https://www.lastbookstorela.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/2323432632",
+    "https://www.wikidata.org/wiki/Q25831410"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/The_Last_Bookstore_%28Los_Angeles%29_Exterior_%28July_2022%29_-_2.JPG/960px-The_Last_Bookstore_%28Los_Angeles%29_Exterior_%28July_2022%29_-_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3024,
+    "h": 4032,
+    "by": "Benoît Prieur",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Last_Bookstore_(Los_Angeles)_Exterior_(July_2022)_-_2.JPG"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.lastbookstorela.com/"
+  },
+  {
+   "id": "los-angeles:amoeba-music",
+   "name": "Amoeba Music",
+   "type": "shop",
+   "area": "Hollywood",
+   "lat": 34.10145,
+   "lng": -118.32503,
+   "address": "6200 Hollywood Boulevard",
+   "stay": 45,
+   "tags": [
+    "music"
+   ],
+   "note": "Records by the acre.",
+   "hours": "Mo-Th 11:00-20:00; Fr-Su 11:00-21:00",
+   "hoursChecked": "",
+   "website": "https://www.amoeba.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/9254148312",
+    "https://www.wikidata.org/wiki/Q140669874"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Amoeba_Music_Hollywood_%28September_2025%29.jpg/960px-Amoeba_Music_Hollywood_%28September_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3712,
+    "h": 3024,
+    "by": "Busition",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amoeba_Music_Hollywood_(September_2025).jpg"
+   },
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:angel-city-brewery",
+   "name": "Angel City Brewery",
+   "type": "bar",
+   "area": "Arts District",
+   "lat": 34.04627,
+   "lng": -118.23772,
+   "address": "216 South Alameda Street",
+   "stay": 60,
+   "tags": [
+    "nightlife"
+   ],
+   "note": "A big old warehouse with room for everyone.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "www.angelcitybrewery.com",
+   "sources": [
+    "https://www.openstreetmap.org/way/427628772"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "los-angeles:angels-flight",
+   "name": "Angels Flight",
+   "type": "sight",
+   "area": "Downtown",
+   "lat": 34.05142,
+   "lng": -118.25032,
+   "address": "Angels Flight Railway Stairs",
+   "stay": 15,
+   "tags": [
+    "history",
+    "lesser-known"
+   ],
+   "note": "A one-block railway from Hill Street to the top.",
+   "hours": "06:45-22:00",
+   "hoursChecked": "",
+   "website": "https://www.angelsflight.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/322957598",
+    "https://www.wikidata.org/wiki/Q1069719"
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Angels_flight_los_angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 375,
+    "by": "Alossix",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Angels_flight_los_angeles.jpg"
+   },
+   "verified": "2026-12-29",
+   "verifiedBy": "https://www.angelsflight.org/"
+  }
+ ]
+}

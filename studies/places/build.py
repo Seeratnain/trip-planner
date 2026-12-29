@@ -17,6 +17,8 @@ def get(url, key, gap=0):
     f.write_text(json.dumps(d)); return d
 q = urllib.parse.urlencode
 def search(words, near=None):
+    pin = re.fullmatch(r'(node|way|relation)/(\d+)', words) # the seed names one exact place, for names a search gets wrong
+    if pin: return get('https://nominatim.openstreetmap.org/lookup?' + q({'osm_ids': pin[1][0].upper() + pin[2], 'format': 'jsonv2', 'extratags': 1, 'addressdetails': 1, 'accept-language': 'en'}), 'osm ' + words, 1.2) or []
     p = {'q': words, 'format': 'jsonv2', 'limit': 4, 'extratags': 1, 'addressdetails': 1, 'accept-language': 'en'}
     if near: p.update(viewbox=f'{near[1]-.6},{near[0]+.5},{near[1]+.6},{near[0]-.5}', bounded=1)
     return get('https://nominatim.openstreetmap.org/search?' + q(p), 'osm ' + words, 1.2) or []
@@ -59,7 +61,7 @@ def main(city):
         hits = search(words, centre) or search(f'{label}, {name}', centre)
         hits = [h for h in hits if km(centre, (float(h['lat']), float(h['lon']))) < 60]
         want = set(plain(label).split()) - {'the', 'of', 'and', 'new', 'york', 'museum', 's'}
-        good = [h for h in hits if kind == 'area' or want & set(plain(h.get('name') or '').split())]
+        good = [h for h in hits if kind == 'area' or re.match(r'(node|way|relation)/', words) or want & set(plain(h.get('name') or '').split())]
         if not good: missing.append(label); continue
         h = good[0]; t, a = h.get('extratags') or {}, h.get('address') or {}
         gone = [k for k in t if re.match(r'(disused|abandoned|demolished|was|closed)(:|$)', k)] or t.get('end_date')

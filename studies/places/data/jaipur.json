@@ -131,7 +131,8 @@
    "stay": 90,
    "tags": [
     "views",
-    "history"
+    "history",
+    "sunset"
    ],
    "note": "The whole city below you, best near sunset.",
    "hours": "",
@@ -318,23 +319,24 @@
    "name": "Rawat Mishthan Bhandar",
    "type": "cafe",
    "area": "Station Road",
-   "lat": 26.92424,
-   "lng": 75.82177,
-   "address": "Tripolia Bazaar",
+   "lat": 26.92111,
+   "lng": 75.79659,
+   "address": "Station Road",
    "stay": 30,
    "tags": [
     "sweet",
     "classic"
    ],
    "note": "Known for onion kachori.",
-   "hours": "",
+   "hours": "Mo-Su 11:00-23:00",
    "hoursChecked": "",
    "website": "",
    "sources": [
-    "https://www.openstreetmap.org/node/14058709895"
+    "https://www.openstreetmap.org/node/4562817902"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:bar-palladio",
