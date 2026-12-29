@@ -6,7 +6,8 @@ import { readLine } from '../next/collect/links.js';
 import { imports, items } from '../next/collect/imports.js';
 import { CITIES, load, shown } from './data.js';
 import { tripOf, told, parts as partsOf, backAt, up, five } from './days.js';
-import { sampleState, HOTEL } from './sample.js';
+import { TRIPS } from './demo/trips.js';
+import { TRIP_PHOTOS } from './trip-photos.js';
 import { LA_PHOTOS } from './photos.js';
 export { imports, items };
 
@@ -27,7 +28,7 @@ export const suggestions = () => db.list.filter(shown);
 /** keep: a batch of screenshots was read before the city was known. */
 export async function enter(id, { keep = false, place = null } = {}) { turn++; busy = false; /* a plan still being made belongs to the trip we are leaving */ S = { ...fresh(), ...(all[id] || { city: id, place }) }; plan = null; info = null; db = await load(S.city); if (!keep) imports.clear(); save(); if (keep) imports.relocate(); }
 export async function resume() { if (S.city || !all.last || !all[all.last]) return Boolean(S.city); await enter(all.last); return true; }
-export async function sample() { const had = all.sample; if (had?.hotel?.name === HOTEL.name && had.start >= soon(0)) { await enter('sample'); return; } all.sample = { ...fresh(), ...sampleState(nextFriday()) }; await enter('sample'); S.own = S.own.map((p) => ({ ...p, photo: LA_PHOTOS[p.id] || null })); save(); }
+export async function sample(key) { const A = TRIPS[key] || TRIPS.la, had = all.sample; if (had?.hotel?.name === A.hotel.name && had.start >= soon(0)) { await enter('sample'); return; } all.sample = { ...fresh(), ...A.state(nextFriday()) }; await enter('sample'); S.own = S.own.map((p) => ({ ...p, photo: LA_PHOTOS[p.id] || TRIP_PHOTOS[key]?.[p.id] || null })); save(); }
 export const nextFriday = () => { const d = new Date(); d.setDate(d.getDate() + 14 - ((d.getDay() + 2) % 7)); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 // ---------- the planner, in its own thread ----------

@@ -6,31 +6,36 @@ import { small } from './data.js';
 import { image, ICO, kindIcon } from './strip.js';
 import { mapUnit } from './stage.js';
 
-export const HERO_ID = 'los-angeles:echo-park-lake', MARKET = 'los-angeles:grand-central-market';
+const COUNT = ['No', 'One', 'Two', 'Three'];
+/** The journey to an idea, in words. */
+const going = (x) => ({ walk: `${x.min} minute walk`, drive: `${x.min} minute drive`, fetch: `${x.min} minutes away by car`, transit: `${x.min} minutes by public transport` })[x.mode];
+const chosenOf = (T, demo) => T.choose || demo.ways.find((w) => w.chosen).mode, ideaOf = (demo) => { const had = new Set(demo.parked.stops.map((s) => s.id)), s = demo.filled.stops.find((x) => !had.has(x.id)); return demo.ideas.find((x) => x.id === s.id); };
 const DAYS = ['Friday', 'Saturday', 'Sunday'], A = 540, B = 1365, lerp = (a, b, p) => a + (b - a) * p, clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const ease = (p) => (p < 0.5 ? 2 * p * p : 1 - (2 - 2 * p) ** 2 / 2), hour = (m) => time(m).replace(':00', '');
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const badge = (l) => `${l.bus ? 'Bus ' : ''}${lineName(l)}`, lotName = (w) => w.lot.replace(/ station$/, '');
 /** Heading and line for each step. Numbers are filled from the plan. */
-export function captions(demo) {
-  const drive = demo.ways.find((w) => w.mode === 'drive'), concert = demo.days[1].stops.find((s) => s.booked), idea = demo.ideas[0];
+export function captions(demo, T) {
+  const drive = demo.ways.find((w) => w.mode === 'drive'), booked = demo.days[1].stops.find((s) => s.booked), idea = ideaOf(demo), quick = [...demo.ways].sort((a, b) => a.min - b.min), said = T.booked[0].toUpperCase() + T.booked.slice(1);
+  const by = { drive: 'Driving', transit: 'Public transport', walk: 'Walking' }[quick[0].mode], more = drive?.park >= 10 && quick[0] === drive ? `You choose. Driving is quickest, but ${drive.park} of its ${drive.min} minutes is parking.` : `You choose. ${by} is quicker here, by about ${quick[1].min - quick[0].min} minutes.`;
   return [
     ['Start with what you’ve saved.', 'Screenshots, captions, lists or Google Maps links.'],
     ['Nearby places share a day.', 'So you cross the city less.'],
-    ['Days cut to real hours.', `The concert stays at ${time(concert.a)}. Everything else fits around it.`],
-    ['Three ways there, side by side.', `You choose. Driving is quickest, but ${drive.park} of its ${drive.min} minutes is parking.`],
-    ['Fill the gap before the concert.', `${idea.name} is a ${idea.min} minute walk, and it fits.`],
-    ['Know what’s next.', 'Where to go, when to arrive and where the car is.'],
+    ['Days cut to real hours.', `${said} stays at ${time(booked.a)}. Everything else fits around it.`],
+    [`${COUNT[demo.ways.length]} ways there, side by side.`, more],
+    [`Fill the gap before ${T.booked}.`, `${idea.name} is ${idea.mode === 'transit' || idea.mode === 'fetch' ? '' : 'a '}${going(idea)}, and it fits.`],
+    ['Know what’s next.', T.state('2027-01-15').car ? 'Where to go, when to arrive and where the car is.' : 'Where to go, when to arrive and how to get there.'],
   ];
 }
 
 /** el is the pinned screen. hero is 'split' or 'photo'. words() gives the height the hero's words take, for phones. */
-export function createShow(el, { demo, geo, get, hero, words = () => 0 }) {
-  const ids = demo.days.flatMap((d) => d.stops.map((s) => s.id)), order = [HERO_ID, ...ids.filter((x) => x !== HERO_ID)], idea = demo.ideas[0], ideaPlace = get(idea.id);
-  const spot = new Map(demo.days.flatMap((d) => d.stops).map((s) => [s.id, s])), way = (m) => demo.ways.find((w) => w.mode === m), park = way('parkride'), broad = demo.filled.stops.find((s) => s.id.endsWith('the-broad')), free = demo.parked.parts.find((p) => p.k === 'free');
+export function createShow(el, { demo, geo, get, T, hero, words = () => 0 }) {
+  const HERO_ID = T.hero, MARKET = T.lead, MODE = chosenOf(T, demo);
+  const ids = demo.days.flatMap((d) => d.stops.map((s) => s.id)), order = [HERO_ID, ...ids.filter((x) => x !== HERO_ID)], idea = ideaOf(demo), ideaPlace = get(idea.id);
+  const spot = new Map(demo.days.flatMap((d) => d.stops).map((s) => [s.id, s])), way = (m) => demo.ways.find((w) => w.mode === m), broad = demo.filled.stops[demo.filled.stops.findIndex((s) => s.id === idea.id) - 1], longest = (l) => l.filter((p) => p.k === 'free').sort((a, b) => b.b - b.a - (a.b - a.a))[0], free = longest(demo.parked.parts), next = demo.filled.stops[demo.filled.stops.indexOf(broad) + 1], leave = Math.max(broad.b, next.a - idea.min), same = new Set(demo.ways.map((w) => w.back)).size === 1, topMin = Math.max(...demo.ways.map((w) => w.min));
   const BOX = (id) => (id === HERO_ID ? [1920, 1078] : id === MARKET ? [960, 640] : [480, 320]), big = innerWidth >= 1000;
   const pic = (id) => { const p = get(id), [w, h] = BOX(id); return `<i data-s="${esc(id)}" style="width:${w}px;height:${h}px"><img src="${esc(small(p.photo.src, id === HERO_ID ? (big ? 1920 : 1280) : id === MARKET ? 960 : big ? 960 : 500))}" alt="" style="object-position:${p.photo.focus || '50% 50%'}" ${id === HERO_ID ? 'fetchpriority="high"' : ''}></i>`; };
-  el.innerHTML = `<div class="fr-map" aria-hidden="true"><svg><g><path class="sea" d="${geo.coast.replace(/^M-?\d+ \d+/, (m) => `M-900 ${m.split(' ')[1]}`)}L${geo.w} ${geo.h + 900}L-900 ${geo.h + 900}Z"/><path class="roads" d="${geo.roads}"/></g></svg><svg class="fr-lines"></svg><div class="fr-tags"></div><small>Lines show order, not directions. © OpenStreetMap</small></div>
+  el.innerHTML = `<div class="fr-map" aria-hidden="true"><svg><g><path class="sea" fill-rule="evenodd" d="${geo.sea || `${geo.coast.replace(/^M-?\d+ \d+/, (m) => `M-900 ${m.split(' ')[1]}`)}L${geo.w} ${geo.h + 900}L-900 ${geo.h + 900}Z`}"/><path class="roads" d="${geo.roads}"/></g></svg><svg class="fr-lines"></svg><div class="fr-tags"></div><small>Lines show order, not directions. © OpenStreetMap</small></div>
     <p class="fr-yours" aria-hidden="true">Your places go here</p><div class="fr-slots" data-import-slot aria-hidden="true">${order.map(() => '<i></i>').join('')}</div>
     <div class="fr-rows" aria-hidden="true">${DAYS.map((d) => `<div class="fr-row"><p><b>${d}</b><span></span></p><i class="fr-band"></i></div>`).join('')}<div class="fr-ticks"></div><div class="fr-gap"></div></div>
     <div class="fr-slices" aria-hidden="true">${[...order, idea.id].map(pic).join('')}</div><i class="fr-now" aria-hidden="true"></i><div class="fr-more"></div>`;
@@ -55,13 +60,14 @@ export function createShow(el, { demo, geo, get, hero, words = () => 0 }) {
   }
   /** Photographs sit on their place; where they would pile up they step aside and a short line leads back to the point. */
   function mapAt() {
-    const pts = ids.map((id) => [id, ...mapUnit(geo, spot.get(id))]), size = wide ? clamp(H * 0.098, 68, 88) : 44, need = size + (wide ? 8 : 5); let s, ox, oy, box;
-    if (wide) { s = Math.max(H / geo.h, (W * 0.84) / geo.w); ox = W - geo.w * s + (geo.w * s - W * 0.84) * 0.1; oy = (H - geo.h * s) / 2; box = [L, 40, W - 24, H - 60]; }
+    const pts = ids.map((id) => [id, ...mapUnit(geo, spot.get(id))]), size = wide ? clamp(H * (geo.tight ? 0.078 : 0.098), geo.tight ? 56 : 68, geo.tight ? 72 : 88) : geo.tight ? 38 : 44, need = size + (wide ? 8 : 5); let s, ox, oy, box;
+    if (wide) { s = Math.max(H / geo.h, (W * 0.84) / geo.w); ox = W - geo.w * s + (geo.w * s - W * 0.84) * 0.1; oy = (H - geo.h * s) / 2; box = [L, 40, W - 24, H - 60];
+      if (geo.sea) { const xs = pts.map((p) => p[1]), ys = pts.map((p) => p[2]), mid = (l) => (Math.max(...l) + Math.min(...l)) / 2, tall = Math.max(...ys) - Math.min(...ys), broadly = Math.max(...xs) - Math.min(...xs); s = Math.max(H / geo.h, W / geo.w, Math.min((H * 0.66) / tall, (W * 0.5) / broadly)); ox = clamp(W * 0.63 - mid(xs) * s, W - geo.w * s, 0); oy = clamp(H * 0.5 - mid(ys) * s, H - geo.h * s, 0); } }
     else { const xs = pts.map((p) => p[1]), ys = pts.map((p) => p[2]), y0 = L_.foot(1) + 26, y1 = Math.max(y0 + 190, H - 214); s = Math.min((W - 100) / (Math.max(...xs) - Math.min(...xs)), (y1 - y0 - 70) / (Math.max(...ys) - Math.min(...ys))); ox = W / 2 - (s * (Math.max(...xs) + Math.min(...xs))) / 2; oy = (y0 + y1) / 2 - (s * (Math.max(...ys) + Math.min(...ys))) / 2; box = [6, y0 + 22, W - 6, y1]; }
     const list = pts.map(([id, x, y]) => ({ id, x: x * s + ox, y: y * s + oy, ax: x * s + ox, ay: y * s + oy })), cap = wide ? [L + 440, L_.foot(1) + 16 + size / 2 + 26] : null;
     for (let k = 0; k < 220; k++) {
       for (const a of list) { a.x += (a.ax - a.x) * 0.02; a.y += (a.ay - a.y) * 0.02; }
-      for (const a of list) for (const b of list) { if (a.id >= b.id) continue; const dx = b.x - a.x || 0.1, dy = b.y - a.y || 0.1, px = need - Math.abs(dx), py = need - Math.abs(dy); if (px <= 0 || py <= 0) continue; if (px < py) { a.x -= (Math.sign(dx) * px) / 2; b.x += (Math.sign(dx) * px) / 2; } else { a.y -= (Math.sign(dy) * py) / 2; b.y += (Math.sign(dy) * py) / 2; } }
+      for (const a of list) for (const b of list) { if (a.id >= b.id) continue; const ox_ = b.ax - a.ax, oy_ = b.ay - a.ay, dx = b.x - a.x, dy = b.y - a.y; if (Math.abs(dx) >= need || Math.abs(dy) >= need) continue; /* They part along the way they really lie, so no photograph changes sides with its neighbour. */ if (Math.abs(ox_) > Math.abs(oy_)) { const g = Math.sign(ox_) || 1, k = (need - dx * g) / 2; a.x -= g * k; b.x += g * k; } else { const g = Math.sign(oy_) || 1, k = (need - dy * g) / 2; a.y -= g * k; b.y += g * k; } }
       for (const a of list) { a.x = clamp(a.x, box[0] + size / 2, box[2] - size / 2); a.y = clamp(a.y, box[1] + size / 2, box[3] - size / 2); if (cap && a.x - size / 2 < cap[0] && a.y < cap[1]) a.y = cap[1]; }
     }
     return { s, ox, oy, size, by: new Map(list.map((a) => [a.id, a])) };
@@ -90,22 +96,22 @@ export function createShow(el, { demo, geo, get, hero, words = () => 0 }) {
     // A day's name stands above or below one of its photographs, wherever it covers nothing.
     demo.days.forEach((d, i) => { const at = d.stops.map((s) => m.by.get(s.id)).sort((x, y) => x.y - y.y), tries = [...at.map((p) => [p.x, p.y - half - th - 2]), ...at.map((p) => [p.x, p.y + half + 2])].map(([x, y]) => { const l = clamp(x - half, 6, W - tw - 6); return [l, y, l + tw, y + th]; }), r = tries.reduce((b, t) => (hits(t, i) < hits(b, i) - 1 ? t : b)); taken.push(r); tags.push(`<b style="left:${r[0]}px;top:${r[1]}px">${DAYS[i]}</b>`); }); q('.fr-tags').innerHTML = tags.join('');
   }
-  const short = (s) => (s.booked ? 'the concert' : s.name.replace(' of Motion Pictures', ''));
+  const short = (s) => (s.booked ? T.booked : s.name.replace(' of Motion Pictures', ''));
   function drawRows(b) {
     demo.days.forEach((d, i) => { const day = i === 1 && b >= 4 ? demo.filled : i === 1 && b === 3 ? demo.parked : d, y = b === 2 ? L_.days[i] : L_.satTop, h = b === 2 ? L_.dayH : L_.satH, r = rows[i], band = r.lastElementChild; r.classList.toggle('off', b > 2 && i !== 1); r.style.transform = `translateY(${y - L_.label}px)`; r.style.setProperty('--label', `${L_.label}px`); band.style.height = `${h}px`; band.style.left = `${X(day.out)}px`; band.style.right = `${W - X(day.back)}px`; r.querySelector('span').textContent = b === 2 && wide ? `${day.stops.map(short).join(', ')}. Back ${time(day.back)}` : b === 5 ? 'On the day' : `Back ${b > 2 ? 'at the hotel ' : ''}about ${time(day.back)}`; });
     const y = b === 2 ? L_.days[2] + L_.dayH : L_.satTop + L_.satH, t = q('.fr-ticks'); t.style.transform = `translateY(${y + 5}px)`; t.innerHTML = [600, 840, 1080, 1320].map((m) => `<span style="left:${X(m)}px">${hour(m)}</span>`).join('');
-    const g = q('.fr-gap'), f = b === 4 ? demo.filled.parts.filter((p) => p.k === 'free').at(-1) : free; g.style.left = `${X(f.a) + 10}px`; g.style.width = `${X(f.b) - X(f.a) - 20}px`; g.style.top = `${L_.satTop}px`; g.style.height = `${L_.satH}px`; g.innerHTML = b === 3 ? `${wide ? '' : `<span>${span(free.b - free.a)}<br>free</span>`}<span>${wide ? 'Free ' : ''}${wide ? `${time(free.a)} to ${time(free.b)}` : ''}</span>` : b === 4 && wide ? `<span>Still free ${span(f.b - f.a)}</span>` : '';
+    const g = q('.fr-gap'), f = b === 4 ? longest(demo.filled.parts) : free; g.style.left = `${X(f.a) + 10}px`; g.style.width = `${X(f.b) - X(f.a) - 20}px`; g.style.top = `${L_.satTop}px`; g.style.height = `${L_.satH}px`; g.innerHTML = b === 3 ? `${wide ? '' : `<span>${span(free.b - free.a)}<br>free</span>`}<span>${wide ? 'Free ' : ''}${wide ? `${time(free.a)} to ${time(free.b)}` : ''}</span>` : b === 4 && wide ? `<span>Still free ${span(f.b - f.a)}</span>` : '';
   }
-  const bar = (w) => { const p = (n) => `${((n / 90) * 100).toFixed(2)}%`; return `<i class="bar-line" style="width:${p(w.min)}"><i style="flex:${w.min - w.park}"></i>${w.park ? `<i class="hatch" style="flex:${w.park}">${w.park >= 20 || wide ? `<span>${w.park} min${w.park >= 20 ? ' parking' : ''}</span>` : ''}</i>` : ''}</i>`; };
-  const NAME = { drive: 'Drive', parkride: 'Park, then ride', transit: 'Public transport' };
-  const detail = (w) => (w.mode === 'drive' ? 'Park downtown, near the market' : w.mode === 'parkride' ? `${/^free/i.test(w.price) ? 'Free weekend parking' : esc(w.price)} at ${esc(lotName(w))}, then ${w.lines.map(badge).join('')} train` : `${w.lines.map(badge).join('')}, from the timetable`);
+  const bar = (w) => { const p = (n) => `${((n / Math.max(60, topMin + 1)) * 100).toFixed(2)}%`; return `<i class="bar-line" style="width:${p(w.min)}"><i style="flex:${w.min - w.park}"></i>${w.park ? `<i class="hatch" style="flex:${w.park}">${w.park >= 20 || wide ? `<span>${w.park} min${w.park >= 20 ? ' parking' : ''}</span>` : ''}</i>` : ''}</i>`; };
+  const NAME = { drive: 'Drive', parkride: 'Park, then ride', transit: 'Public transport', walk: 'Walk' }, first = demo.parked.stops[0], leadName = T.leadName || first.name, car = demo.carAt[demo.parked.stops.findIndex((s) => s.id === broad.id)];
+  const detail = (w) => (w.mode === 'drive' ? (T.city === 'los-angeles' ? 'Park downtown, near the market' : `Park near ${esc(first.name)}`) : w.mode === 'walk' ? 'On foot all the way' : !w.sure && w.mode === 'transit' ? 'An estimate. No timetable here yet' : w.mode === 'parkride' ? `${/^free/i.test(w.price) ? 'Free weekend parking' : esc(w.price)} at ${esc(lotName(w))}, then ${w.lines.map(badge).join('')} train` : `${w.lines.map(badge).join('')}, from the timetable`);
   const MORE = [
-    () => `<div class="fr-shot"><p>saturday plans: come hungry, share everything. <mark>Grand Central Market</mark>, downtown LA</p><small>${ICO.check}Found in a sample screenshot</small></div>`,
+    () => `<div class="fr-shot"><p>${esc(T.saw[0])}<mark>${esc(T.saw[1])}</mark>${esc(T.saw[2])}</p><small>${ICO.check}Found in a sample screenshot</small></div>`,
     () => (`<ul class="fr-list">${demo.days.map((d, i) => `<li><b>${DAYS[i]}</b><span>${esc(d.stops.map(short).join(', '))}</span></li>`).join('')}<li class="note">Lines show order, not directions. © OpenStreetMap</li></ul>`),
     () => '',
-    () => `<h3>From the hotel to Grand Central Market</h3><ul class="fr-ways">${['drive', 'parkride', 'transit'].map(way).map((w) => `<li class="${w.mode === 'parkride' ? 'is-on' : ''}"><p><b>${NAME[w.mode]}${w.mode === 'parkride' ? ' <em>Chosen here</em>' : ''}</b><small>${detail(w)}</small></p>${bar(w)}<strong>${w.sure ? '' : '<small>about </small>'}${w.min} min</strong><small class="ends">Hotel by ${time(w.back)}</small></li>`).join('')}</ul>`,
-    () => `<div class="fr-idea"><span class="pic">${image(ideaPlace, 960, false)}</span><div><b>${esc(idea.name)}</b><p>${idea.min} min walk. Stay ${span(idea.stay)}.</p><p>${esc(demo.ideas.slice(1, 3).map((x) => x.name).join(' and '))} also fit.</p></div></div>`,
-    () => { const n = demo.filled.stops[demo.filled.stops.indexOf(broad) + 1]; return `<div class="fr-next"><time>${time(broad.b)}</time><div><b>Next, ${esc(n.name)}</b><p>Walk about ${idea.min} min. There ${time(n.a)}.</p></div><p class="fr-car">${ICO.car}<span>Car at ${esc(lotName(park))}</span></p></div>`; },
+    () => `<h3>From the hotel to ${esc(leadName)}</h3><ul class="fr-ways">${['drive', 'parkride', 'transit', 'walk'].map(way).filter(Boolean).map((w) => `<li class="${w.mode === MODE ? 'is-on' : ''}"><p><b>${NAME[w.mode]}${w.mode === MODE ? ' <em>Chosen here</em>' : ''}</b><small>${detail(w)}</small></p>${bar(w)}<strong>${w.sure ? '' : '<small>about </small>'}${w.min} min</strong>${same ? '' : `<small class="ends">Hotel by ${time(w.back)}</small>`}</li>`).join('')}</ul>`,
+    () => `<div class="fr-idea"><span class="pic">${image(ideaPlace, 960, false)}</span><div><b>${esc(idea.name)}</b><p>${idea.mode === 'walk' ? `${idea.min} min walk` : `About ${going(idea)}`}. Stay ${span(idea.stay)}.</p><p>${((l) => `${esc(l.join(' and '))} also fit${l.length > 1 ? '' : 's'}`)(demo.ideas.filter((x) => x.id !== idea.id).slice(0, 2).map((x) => x.name))}.</p></div></div>`,
+    () => { const n = next; return `<div class="fr-next"><time>${time(leave)}</time><div><b>Next, ${esc(n.name)}</b><p>${{ walk: 'Walk', drive: 'Drive', fetch: 'Drive', transit: 'Ride' }[idea.mode]} about ${idea.min} min. There ${time(n.a)}.</p></div>${car ? `<p class="fr-car">${ICO.car}<span>Car ${/station$/.test(car) ? 'at' : 'near'} ${esc(car.replace(/ station$/, ''))}</span></p>` : ''}</div>`; },
   ];
   function drawMore(b, go) { more.innerHTML = b < 0 ? '' : MORE[b](); if (b === 0) { const [x, y, w, h] = shotAt(); more.style.cssText = wide ? `left:${x}px;width:${w}px;top:${y + h + 16}px` : `left:${L}px;width:${CW}px;top:${y + h + 12}px`; } else if (b === 1 && wide) more.style.cssText = `right:${L}px;bottom:28px`; else more.style.cssText = `left:${L}px;width:${CW}px;top:${b === 1 ? H - 204 : L_.more}px;${b > 2 ? `height:${H - L_.more - (wide ? 32 : 14)}px` : ''}`; if (go && b >= 0) { const parts = more.querySelectorAll('.fr-shot > *, .fr-list li, .fr-ways li, .fr-idea > *, .fr-next > *'); if (parts.length) tl.from(parts, { autoAlpha: 0, y: 14, duration: 0.35, stagger: 0.07, ease: 'power2.out' }, 0.55); const bars = more.querySelectorAll('.bar-line'); if (bars.length) tl.from(bars, { scaleX: 0, duration: 0.6, stagger: 0.07, ease: 'power3.out' }, 0.6); } }
   const label = (s) => { if (s === shown) return; shown = s; el.parentElement.dataset.step = s; el.parentElement.classList.toggle('is-close', s === 'c1' || s === 'c2'); el.parentElement.querySelectorAll('.fr-says li').forEach((x) => x.classList.toggle('is-on', `s${x.dataset.i}` === s)); };
@@ -113,12 +119,12 @@ export function createShow(el, { demo, geo, get, hero, words = () => 0 }) {
   function step(b, instant) {
     const go = window.gsap && !instant && !calm(), t = stepAt(b); label(`s${b}`); tl?.kill(); tl = go ? gsap.timeline() : null; if (b === 1) drawMap(); if (b >= 2) drawRows(b);
     if (go) [...t].forEach(([id, v], i) => tl.to(slice.get(id), { ...place(id, v), duration: 0.8, ease: 'power3.inOut', overwrite: 'auto' }, Math.min(0.05 * 4, i * 0.02))); else for (const [id, v] of t) put(id, v, true);
-    drawMore(b, go); now.style.top = `${L_.satTop - 8}px`; now.style.height = `${L_.satH + 16}px`; if (window.gsap) { if (b === 5 && go) tl.fromTo(now, { x: X(demo.filled.out), autoAlpha: 1 }, { x: X(broad.b), duration: 1.2, ease: 'power3.inOut' }, 0); else gsap.set(now, { x: X(broad.b), autoAlpha: b === 5 ? 1 : 0 }); } else { now.style.transform = `translateX(${X(broad.b)}px)`; now.style.opacity = b === 5 ? 1 : 0; now.style.visibility = 'visible'; }
+    drawMore(b, go); now.style.top = `${L_.satTop - 8}px`; now.style.height = `${L_.satH + 16}px`; if (window.gsap) { if (b === 5 && go) tl.fromTo(now, { x: X(demo.filled.out), autoAlpha: 1 }, { x: X(leave), duration: 1.2, ease: 'power3.inOut' }, 0); else gsap.set(now, { x: X(leave), autoAlpha: b === 5 ? 1 : 0 }); } else { now.style.transform = `translateX(${X(leave)}px)`; now.style.opacity = b === 5 ? 1 : 0; now.style.visibility = 'visible'; }
   }
   function scrub(kind, p, instant, fresh, by = 0) {
     tl?.kill(); tl = null; if (window.gsap) gsap.set(now, { autoAlpha: 0 }); else now.style.opacity = 0;
     if (kind === 'hero') { // The words leave first and the photograph takes their room; only then does it shrink into the strip.
-      const from = wide ? 0.45 : hero === 'photo' ? 0.72 : clamp((p * words()) / H / (by || 1), 0.55, 0.75), e = ease(clamp((p - from) / (1 - from), 0, 1)), a = heroAt(), z = new Map(equal(H - L_.strip, L_.strip)), pic = a.get(HERO_ID); const upper = lerp(0, H - L_.strip, e), gone = hero === 'split' ? e > 0 : wide ? H - clamp(H * 0.107, 64, 96) - by * H < 36 : H - 57 - by * H < 20; label(upper > L_.foot(0) + 12 && gone ? 's0' : e > 0 ? 'h1' : 'h0'); if (more.innerHTML) drawMore(-1);
+      const from = wide ? 0.58 : hero === 'photo' ? 0.72 : clamp((p * words()) / H / (by || 1), 0.55, 0.75), e = ease(clamp((p - from) / (1 - from), 0, 1)), a = heroAt(), z = new Map(equal(H - L_.strip, L_.strip)), pic = a.get(HERO_ID); z.set(MARKET, [...shotAt(), 1]); const upper = lerp(0, H - L_.strip, e), gone = hero === 'split' ? e > 0 : wide ? H - clamp(H * 0.107, 64, 96) - by * H < 36 : H - 57 - by * H < 20; label(upper > L_.foot(0) + 12 && gone ? 's0' : e > 0 ? 'h1' : 'h0'); if (more.innerHTML) drawMore(-1);
       if (!wide) { if (hero === 'split') { const low = pic[1] + pic[3]; pic[1] = Math.max(0, pic[1] - by * H); pic[3] = low - pic[1]; } else pic[3] += (H - (H < 600 ? 44 : 57) - pic[3]) * clamp(by / 0.3, 0, 1); }
       for (const id of order) put(id, mix(a.get(id), z.get(id), e), instant || (!e && fresh)); put(idea.id, [W / 2, H + 80, 60, 60, 0], true); return; }
     const c = closeAt(), home = new Map(equal(...c.slots)), slots = q('.fr-slots'), join = ease(clamp(p / 0.5, 0, 1)), fall = ease(clamp((p - 0.5) / 0.5, 0, 1)), a = stepAt(5); for (const id of order) if (!a.get(id)[4]) a.set(id, [...home.get(id).slice(0, 4), 0]); label(p > 0.94 ? 'c2' : p > 0.3 ? 'c1' : 'c0'); if (more.innerHTML) drawMore(-1); slots.style.top = `${c.slots[0]}px`; q('.fr-yours').style.top = `${c.slots[0] - (wide ? 36 : 28)}px`; el.parentElement.style.setProperty('--photos', `${c.drop[1]}px`); slots.style.height = `${c.slots[1]}px`; el.parentElement.style.setProperty('--drop', `${c.drop[0]}px`);

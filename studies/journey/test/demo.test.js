@@ -6,6 +6,9 @@ const at = (p) => new URL(p, import.meta.url), demo = JSON.parse(readFileSync(at
 test('the demo matches the planner', { skip: existsSync(at('../../next/transit/la.json')) ? false : 'needs the LA timetable' }, async () => {
   const { build } = await import('../demo/build.mjs'); assert.deepEqual(JSON.parse(JSON.stringify(await build())), demo);
 });
+test('the New York and Jaipur demos match the planner', async () => {
+  const { build } = await import('../demo/build.mjs'), { TRIPS } = await import('../demo/trips.js'); for (const k of ['ny', 'jaipur']) assert.deepEqual(JSON.parse(JSON.stringify(await build(k))), JSON.parse(readFileSync(at(`../demo/${TRIPS[k].file}`))));
+});
 test('the three palettes change colours and nothing else', () => {
   const css = readFileSync(at('../style.css'), 'utf8'), pick = (re) => [...css.match(re)[1].matchAll(/(--[a-z-]+):/g)].map((m) => m[1]), root = pick(/:root \{([^}]+)\}/), blue = pick(/\[data-colours="blue"\] \{([^}]+)\}/), green = pick(/\[data-colours="green"\] \{([^}]+)\}/);
   assert.deepEqual(blue, green); assert.ok(blue.every((t) => root.includes(t)));
@@ -37,13 +40,26 @@ test('every checked place stands in the neighbourhood it names', () => {
   for (const c of ['new-york', 'los-angeles', 'jaipur']) { const list = JSON.parse(readFileSync(at(`../../places/data/${c}.json`))).places, by = Map.groupBy(list, (p) => p.area), mid = (l, k) => l.map((p) => p[k]).sort((x, y) => x - y)[l.length >> 1];
     for (const [area, l] of by) if (l.length > 2) for (const p of l) { const d = 111 * Math.hypot(p.lat - mid(l, 'lat'), (p.lng - mid(l, 'lng')) * Math.cos((p.lat * Math.PI) / 180)); assert.ok(d < 2.5, `${p.name} is ${d.toFixed(1)} km from ${area}`); } }
 });
-test('the front page says only what the plan says', async () => {
-  const src = readFileSync(at('../front-stage.js'), 'utf8'), body = src.slice(src.indexOf('export function captions'), src.indexOf('export function createShow')).replace('export ', ''), { time } = await import('../../shared/core.js');
-  const says = new Function('time', `${body.replace(/\/\*\*[^]*$/, '')}; return captions;`)(time)(demo), drive = demo.ways.find((w) => w.mode === 'drive');
-  assert.equal(says.length, 6); assert.ok(says[2][1].includes(time(demo.days[1].stops.find((s) => s.booked).a))); assert.ok(says[3][1].includes(`${drive.park} of its ${drive.min} minutes`)); assert.ok(demo.ways.every((w) => w.min >= drive.min), 'driving really is quickest');
+test('the front page says only what the plan says, for all three trips', async () => {
+  const src = readFileSync(at('../front-stage.js'), 'utf8'), { captions } = await import('../front-stage.js'), { TRIPS } = await import('../demo/trips.js'), { time } = await import('../../shared/core.js');
+  for (const [key, T] of Object.entries(TRIPS)) {
+    const d = JSON.parse(readFileSync(at(`../demo/${T.file}`))), says = captions(d, T), min = Math.min(...d.ways.map((w) => w.min)), quick = d.ways.find((w) => w.min === min), had = d.parked.stops.map((s) => s.id), added = d.filled.stops.find((s) => !had.includes(s.id)), idea = d.ideas.find((x) => x.id === added.id);
+    assert.equal(says.length, 6, key); assert.ok(says[2][1].includes(time(d.days[1].stops.find((s) => s.booked).a))); assert.ok(idea, 'the place added was one of the ideas offered'); assert.ok(says[4][1].startsWith(idea.name) && says[4][1].includes(String(idea.min)));
+    assert.match(says[3][1], { drive: /Driving/, transit: /Public transport/, walk: /Walking/ }[quick.mode]); if (quick.park >= 10) assert.ok(says[3][1].includes(`${quick.park} of its ${quick.min} minutes`));
+    assert.ok(says[3][0].startsWith(['', '', 'Two', 'Three'][d.ways.length])); assert.equal(d.unplaced, 0); assert.equal(d.days.flatMap((x) => x.stops).length, 10, 'ten photographs'); assert.ok(d.days.flatMap((x) => x.stops).some((x) => x.id === T.hero) && d.days.flatMap((x) => x.stops).some((x) => x.id === T.lead));
+    if (key !== 'la') assert.ok(d.ways.every((w) => !w.sure), 'no timetable outside Los Angeles, so every time says about');
+  }
   assert.doesNotMatch(src.replace(/^\/\/.*$/gm, ''), /\d{1,2}:\d{2} ?(am|pm)/, 'no time is typed by hand');
 });
 test('front page text is readable on every step', () => {
   const css = readFileSync(at('../front.css'), 'utf8'), t = Object.fromEntries([...css.match(/:root \{([^}]+)\}/)[1].matchAll(/--([a-z-]+): (#[0-9A-F]{6})/g)].map((m) => [m[1], m[2]]));
   for (const s of ['st-save', 'st-map', 'st-days', 'st-ways', 'st-gap', 'st-next', 'st-you']) for (const ink of ['#171711', t.quiet]) assert.ok(ratio(ink, t[s]) >= 4.5, `${ink} on ${s}`); assert.ok(ratio('#F5C94B', t.slab) >= 4.5); assert.ok(ratio(t['on-slab'], t.slab) >= 4.5);
+});
+test('every colour direction is readable in every scene', async () => {
+  const { COLOURS, scene } = await import('../colours.js'); assert.equal(Object.keys(COLOURS).length, 7);
+  for (const [k, { t }] of Object.entries(COLOURS)) {
+    const pairs = [['on-slab', 'slab'], ['slab-accent', 'slab'], ['on-slab-accent', 'slab-accent'], ['on-brand', 'brand'], ['on-close-btn', 'close-btn'], ['on-mark', 'mark'], ['ink', 'bg'], ['quiet', 'bg']];
+    for (const [a, b] of pairs) assert.ok(ratio(t[a], t[b]) >= 4.5, `${k}: ${a} on ${b} ${ratio(t[a], t[b]).toFixed(2)}`);
+    for (const s of ['s0', 's1', 's2', 's3', 's4', 's5', 'c0']) { const c = scene(k, s); assert.ok(ratio(c.ink, c.ground) >= 4.5, `${k} ${s} ink ${ratio(c.ink, c.ground).toFixed(2)}`); assert.ok(ratio(c.quiet, c.ground) >= 4.5, `${k} ${s} quiet ${ratio(c.quiet, c.ground).toFixed(2)}`); if (s[0] === 's') assert.ok(ratio(c.ink, c.band) >= 4.5, `${k} ${s} ink on band ${ratio(c.ink, c.band).toFixed(2)}`); }
+  }
 });
