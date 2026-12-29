@@ -1,0 +1,610 @@
+[
+ {
+  "id": "r01",
+  "city": "Jaipur",
+  "kind": "reel",
+  "names": [
+   "Hawa Mahal"
+  ],
+  "photo": {
+   "title": "Hawa Mahal",
+   "page": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Chainwit."
+  }
+ },
+ {
+  "id": "r02",
+  "city": "Jaipur",
+  "kind": "reel",
+  "names": [
+   "Amber Fort",
+   "Nahargarh Fort",
+   "Patrika Gate",
+   "Bar Palladio"
+  ],
+  "photo": {
+   "title": "Jantar Mantar",
+   "page": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg",
+   "license": "Public domain",
+   "by": "Knowledge Seeker"
+  }
+ },
+ {
+  "id": "r03",
+  "city": "Jaipur",
+  "kind": "reel",
+  "script": "hindi",
+  "names": [
+   "Hawa Mahal"
+  ],
+  "alias": [
+   "हवा महल"
+  ],
+  "photo": {
+   "title": "Birla Mandir",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaipur_-_Birla_Temple_(7122464805).jpg",
+   "license": "CC BY-SA 2.0",
+   "by": "Jean-Marc Astesana from Voisins le Bretonneux, France"
+  }
+ },
+ {
+  "id": "r04",
+  "city": "Jaipur",
+  "kind": "reel",
+  "names": [
+   "Rawat Mishthan Bhandar"
+  ],
+  "photo": {
+   "title": "Flurys, Park Street, Kolkata, Pastry Presentation.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flurys,_Park_Street,_Kolkata,_Pastry_Presentation.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Pechristener"
+  }
+ },
+ {
+  "id": "r05",
+  "city": "Kolkata",
+  "kind": "reel",
+  "names": [
+   "Flurys"
+  ],
+  "photo": {
+   "title": "Flurys, Park Street, Kolkata, Interior, Sales Counter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flurys,_Park_Street,_Kolkata,_Interior,_Sales_Counter.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Pechristener"
+  }
+ },
+ {
+  "id": "r06",
+  "city": "Bengaluru",
+  "kind": "reel",
+  "names": [
+   "Mavalli Tiffin Rooms",
+   "Vidyarthi Bhavan"
+  ],
+  "photo": {
+   "title": "Mavalli Tiffin Room (4), Lalbagh Road, Bengaluru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mavalli_Tiffin_Room_(4),_Lalbagh_Road,_Bengaluru.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Gpkp"
+  }
+ },
+ {
+  "id": "r07",
+  "city": "Mumbai",
+  "kind": "reel",
+  "names": [
+   "Cafe Mondegar"
+  ],
+  "photo": {
+   "title": "Cafe Mondegar, Colaba, Mumbai (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafe_Mondegar,_Colaba,_Mumbai_(1).jpg",
+   "license": "CC0",
+   "by": "Prof tpms"
+  }
+ },
+ {
+  "id": "r08",
+  "city": "Delhi",
+  "kind": "reel",
+  "names": [
+   "Karim's",
+   "Paranthe Wali Gali"
+  ],
+  "photo": {
+   "title": "Cafe Mondegar, Colaba, Mumbai (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafe_Mondegar,_Colaba,_Mumbai_(2).jpg",
+   "license": "CC0",
+   "by": "Prof tpms"
+  }
+ },
+ {
+  "id": "r09",
+  "city": "Delhi",
+  "kind": "reel",
+  "script": "mixed",
+  "names": [
+   "Humayun's Tomb",
+   "Lodhi Garden"
+  ],
+  "photo": {
+   "title": "Birla Mandir",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaipur_-_Birla_Temple_(7122464805).jpg",
+   "license": "CC BY-SA 2.0",
+   "by": "Jean-Marc Astesana from Voisins le Bretonneux, France"
+  }
+ },
+ {
+  "id": "r10",
+  "city": "New York",
+  "kind": "reel",
+  "names": [
+   "Dumbo",
+   "Time Out Market",
+   "Brooklyn Bridge Park"
+  ],
+  "photo": {
+   "title": "Dumbo",
+   "page": "https://commons.wikimedia.org/wiki/File:Fulton_FerryDUMBO_Pictures014.jpg",
+   "license": "CC BY-SA 3.0",
+   "by": "I.M. Rich at English Wikipedia"
+  }
+ },
+ {
+  "id": "r11",
+  "city": "New York",
+  "kind": "reel",
+  "names": [
+   "Russ & Daughters Cafe"
+  ],
+  "photo": {
+   "title": "NYC - Russ & Daughters Cafe (Oct 2015) - 07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_-_Russ_%26_Daughters_Cafe_(Oct_2015)_-_07.jpg",
+   "license": "CC BY 2.0",
+   "by": "City Foodsters"
+  }
+ },
+ {
+  "id": "r12",
+  "city": "New York",
+  "kind": "reel",
+  "names": [
+   "Caffe Reggio"
+  ],
+  "alias": [
+   "Reggio"
+  ],
+  "photo": {
+   "title": "Caffe Reggio",
+   "page": "https://commons.wikimedia.org/wiki/File:Caffe_Reggio_01.jpg",
+   "license": "CC BY-SA 3.0",
+   "by": "Joe Mabel"
+  }
+ },
+ {
+  "id": "r13",
+  "city": "New York",
+  "kind": "reel",
+  "names": [
+   "Governors Island"
+  ],
+  "photo": {
+   "title": "Governors Island",
+   "page": "https://commons.wikimedia.org/wiki/File:USGS_Governors_Island.png",
+   "license": "Public domain",
+   "by": "U.S. Geological Survey, conversion to PNG by uploader (Herr Satz)."
+  }
+ },
+ {
+  "id": "r14",
+  "city": "Los Angeles",
+  "kind": "reel",
+  "names": [
+   "Griffith Observatory",
+   "Echo Park Lake"
+  ],
+  "photo": {
+   "title": "Griffith Observatory",
+   "page": "https://commons.wikimedia.org/wiki/File:Griffith_Observatory_on_the_south-facing_slope_of_Mount_Hollywood_in_L.A.%27s_Griffith_Park_(LC-DIG-highsm-_22255).tif",
+   "license": "Public domain",
+   "by": "Carol M. Highsmith"
+  }
+ },
+ {
+  "id": "r15",
+  "city": "Los Angeles",
+  "kind": "reel",
+  "names": [
+   "Grand Central Market",
+   "The Last Bookstore",
+   "Angels Flight"
+  ],
+  "photo": {
+   "title": "Grand Central Market",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Central_Market_Los_Angeles_P1000560.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "NewtonCourt"
+  }
+ },
+ {
+  "id": "r16",
+  "city": "New York",
+  "kind": "reel",
+  "names": [],
+  "photo": {
+   "title": "NYC - Russ & Daughters Cafe (Oct 2015) - 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_-_Russ_%26_Daughters_Cafe_(Oct_2015)_-_08.jpg",
+   "license": "CC BY 2.0",
+   "by": "City Foodsters"
+  }
+ },
+ {
+  "id": "r17",
+  "city": "Mumbai",
+  "kind": "reel",
+  "names": [],
+  "photo": {
+   "title": "NYC - Russ & Daughters Cafe (Oct 2015) - 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_-_Russ_%26_Daughters_Cafe_(Oct_2015)_-_05.jpg",
+   "license": "CC BY 2.0",
+   "by": "City Foodsters"
+  }
+ },
+ {
+  "id": "r18",
+  "city": "Goa",
+  "kind": "reel",
+  "names": [
+   "Fontainhas",
+   "Gunpowder"
+  ],
+  "photo": {
+   "title": "Cafe Mondegar, Colaba, Mumbai (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafe_Mondegar,_Colaba,_Mumbai_(3).jpg",
+   "license": "CC0",
+   "by": "Prof tpms"
+  }
+ },
+ {
+  "id": "p01",
+  "city": "Kochi",
+  "kind": "photo",
+  "names": [
+   "Indian Coffee House"
+  ],
+  "photo": {
+   "title": "Outside board of Indian Coffee House at ernakulam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Outside_board_of_Indian_Coffee_House_at_ernakulam.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Balogic"
+  }
+ },
+ {
+  "id": "p02",
+  "city": "Kochi",
+  "kind": "photo",
+  "names": [
+   "Indian Coffee House"
+  ],
+  "photo": {
+   "title": "Indian Coffee House outside board.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_Coffee_House_outside_board.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Balogic"
+  }
+ },
+ {
+  "id": "p03",
+  "city": "Kolkata",
+  "kind": "photo",
+  "names": [
+   "Flurys"
+  ],
+  "photo": {
+   "title": "Flurys, Park Street, Kolkata, Street View.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flurys,_Park_Street,_Kolkata,_Street_View.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Pechristener"
+  }
+ },
+ {
+  "id": "p04",
+  "city": "New York",
+  "kind": "photo",
+  "names": [
+   "Joe's Pizza"
+  ],
+  "photo": {
+   "title": "Financial District Manhattan December 2022 007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_December_2022_007.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Kidfly182"
+  }
+ },
+ {
+  "id": "p05",
+  "city": "New York",
+  "kind": "photo",
+  "names": [
+   "Joe's Pizza"
+  ],
+  "photo": {
+   "title": "Joe's Pizza 2022 jeh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe%27s_Pizza_2022_jeh.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Jim.henderson"
+  }
+ },
+ {
+  "id": "p06",
+  "city": "New York",
+  "kind": "photo",
+  "names": [
+   "Joe's Pizza"
+  ],
+  "photo": {
+   "title": "Joe's Pizza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe%27s_Pizza.jpg",
+   "license": "CC BY 4.0",
+   "by": "Kidfly182"
+  }
+ },
+ {
+  "id": "p07",
+  "city": "New York",
+  "kind": "photo",
+  "names": [
+   "Joe's Pizza"
+  ],
+  "photo": {
+   "title": "Joe's Pizza (49271571998).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe%27s_Pizza_(49271571998).jpg",
+   "license": "CC BY 2.0",
+   "by": "Eden, Janine and Jim from New York City"
+  }
+ },
+ {
+  "id": "p08",
+  "city": "Los Angeles",
+  "kind": "photo",
+  "names": [
+   "Philippe"
+  ],
+  "photo": {
+   "title": "120207-LA-Philippes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:120207-LA-Philippes.jpg",
+   "license": "CC BY 3.0",
+   "by": "Bobak Ha'Eri"
+  }
+ },
+ {
+  "id": "p09",
+  "city": "Los Angeles",
+  "kind": "photo",
+  "names": [
+   "Philippe"
+  ],
+  "photo": {
+   "title": "Philippe's Diner, Los Angeles (3670776660).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippe%27s_Diner,_Los_Angeles_(3670776660).jpg",
+   "license": "CC BY 2.0",
+   "by": "Sharon Mollerus"
+  }
+ },
+ {
+  "id": "p10",
+  "city": "Mumbai",
+  "kind": "photo",
+  "names": [
+   "Andheri"
+  ],
+  "photo": {
+   "title": "Platform signboard - Andheri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Platform_signboard_-_Andheri.jpg",
+   "license": "CC BY-SA 3.0",
+   "by": "Superfast1111"
+  }
+ },
+ {
+  "id": "p11",
+  "city": "Seattle",
+  "kind": "photo",
+  "names": [
+   "Maximilien"
+  ],
+  "photo": {
+   "title": "Maximilien Restaurant Sign in Pike Place Market, Seattle, Washington, 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maximilien_Restaurant_Sign_in_Pike_Place_Market,_Seattle,_Washington,_2025.jpg",
+   "license": "CC0",
+   "by": "Julian Lupyan"
+  }
+ },
+ {
+  "id": "p12",
+  "city": "Seattle",
+  "kind": "photo",
+  "names": [
+   "Waterfront Viewpoint"
+  ],
+  "photo": {
+   "title": "Waterfront Viewpoint Sign at Pike Place Market, Seattle, Washington, 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Waterfront_Viewpoint_Sign_at_Pike_Place_Market,_Seattle,_Washington,_2025.jpg",
+   "license": "CC0",
+   "by": "Julian Lupyan"
+  }
+ },
+ {
+  "id": "p13",
+  "city": "Seattle",
+  "kind": "photo",
+  "names": [
+   "Public Market"
+  ],
+  "photo": {
+   "title": "Pike Place Market Seattle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Seattle.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Daniel Schwen"
+  }
+ },
+ {
+  "id": "h01",
+  "set": "new",
+  "city": "Hyderabad",
+  "kind": "reel",
+  "names": [
+   "Charminar",
+   "Nimrah Cafe"
+  ],
+  "photo": {
+   "title": "Cafe Mondegar, Colaba, Mumbai (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafe_Mondegar,_Colaba,_Mumbai_(3).jpg",
+   "license": "CC0",
+   "by": "Prof tpms"
+  }
+ },
+ {
+  "id": "h02",
+  "set": "new",
+  "city": "Mumbai",
+  "kind": "reel",
+  "names": [
+   "Marine Drive",
+   "Kala Ghoda Cafe"
+  ],
+  "photo": {
+   "title": "Mavalli Tiffin Room (3), Lalbagh Road, Bengaluru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mavalli_Tiffin_Room_(3),_Lalbagh_Road,_Bengaluru.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Gpkp"
+  }
+ },
+ {
+  "id": "h03",
+  "set": "new",
+  "city": "Chennai",
+  "kind": "reel",
+  "names": [
+   "Murugan Idli Shop"
+  ],
+  "photo": {
+   "title": "Mavalli Tiffin Room (1), Lalbagh Road, Bengaluru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mavalli_Tiffin_Room_(1),_Lalbagh_Road,_Bengaluru.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Gpkp"
+  }
+ },
+ {
+  "id": "h04",
+  "set": "new",
+  "city": "Udaipur",
+  "kind": "reel",
+  "names": [
+   "City Palace",
+   "Lake Pichola"
+  ],
+  "photo": {
+   "title": "Hawa Mahal",
+   "page": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Chainwit."
+  }
+ },
+ {
+  "id": "h05",
+  "set": "new",
+  "city": "Kolkata",
+  "kind": "reel",
+  "names": [
+   "Victoria Memorial"
+  ],
+  "alias": [
+   "विक्टोरिया"
+  ],
+  "photo": {
+   "title": "Flurys, Park Street, Kolkata, Interior, Wall with Photographs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flurys,_Park_Street,_Kolkata,_Interior,_Wall_with_Photographs.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Pechristener"
+  }
+ },
+ {
+  "id": "h06",
+  "set": "new",
+  "city": "Chicago",
+  "kind": "reel",
+  "names": [
+   "The Green Mill",
+   "Garfield Park Conservatory"
+  ],
+  "photo": {
+   "title": "NYC - Russ & Daughters Cafe (Oct 2015) - 07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_-_Russ_%26_Daughters_Cafe_(Oct_2015)_-_07.jpg",
+   "license": "CC BY 2.0",
+   "by": "City Foodsters"
+  }
+ },
+ {
+  "id": "h07",
+  "set": "new",
+  "city": "San Francisco",
+  "kind": "reel",
+  "names": [
+   "Lands End",
+   "Tartine Bakery",
+   "Dolores Park"
+  ],
+  "photo": {
+   "title": "Dumbo",
+   "page": "https://commons.wikimedia.org/wiki/File:Fulton_FerryDUMBO_Pictures014.jpg",
+   "license": "CC BY-SA 3.0",
+   "by": "I.M. Rich at English Wikipedia"
+  }
+ },
+ {
+  "id": "h08",
+  "set": "new",
+  "city": "Miami",
+  "kind": "reel",
+  "names": [
+   "Versailles Restaurant"
+  ],
+  "photo": {
+   "title": "Griffith Observatory",
+   "page": "https://commons.wikimedia.org/wiki/File:Griffith_Observatory_on_the_south-facing_slope_of_Mount_Hollywood_in_L.A.%27s_Griffith_Park_(LC-DIG-highsm-_22255).tif",
+   "license": "Public domain",
+   "by": "Carol M. Highsmith"
+  }
+ },
+ {
+  "id": "h09",
+  "set": "new",
+  "city": "Boston",
+  "kind": "reel",
+  "names": [],
+  "photo": {
+   "title": "Flurys, Park Street, Kolkata, Pastry Presentation.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flurys,_Park_Street,_Kolkata,_Pastry_Presentation.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Pechristener"
+  }
+ },
+ {
+  "id": "h10",
+  "set": "new",
+  "city": "Seattle",
+  "kind": "reel",
+  "names": [
+   "Gas Works Park",
+   "Pike Place Market"
+  ],
+  "photo": {
+   "title": "Pike Place Market Seattle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Seattle.jpg",
+   "license": "CC BY-SA 4.0",
+   "by": "Daniel Schwen"
+  }
+ }
+]
