@@ -19,14 +19,21 @@ const heard = new Set(); export const onChange = (f) => heard.add(f); const tell
 export function save() { const slot = S.sample ? 'sample' : S.city; if (slot) { all[slot] = S; all.last = slot; } try { localStorage.setItem(KEY, JSON.stringify(all)); } catch { /* private window */ } }
 export const cityOf = (id = S.city) => CITIES.find((c) => c.id === id) || all[id]?.place || S.place || null;
 export const lastTrip = () => { const t = all.last && all[all.last]; return t?.saved.length ? t : null; };
-export const trips = () => Object.entries(all).filter(([k, t]) => k !== 'last' && t?.saved?.length).map(([id, t]) => ({ ...t, id }));
+export const trips = () => Object.entries(all).filter(([k, t]) => k !== 'last' && !t?.sample && (t?.saved?.length || t?.waiting?.length)).reverse().sort(([a], [b]) => (b === all.last) - (a === all.last)).map(([id, t]) => ({ ...t, id }));
 export const get = (id) => db.by.get(id) || S.own.find((p) => p.id === id);
 export const mine = () => S.saved.map(get).filter(Boolean);
 export const suggestions = () => db.list.filter(shown);
 
 // ---------- opening a trip ----------
 /** keep: a batch of screenshots was read before the city was known. */
-export async function enter(id, { keep = false, place = null } = {}) { turn++; busy = false; /* a plan still being made belongs to the trip we are leaving */ S = { ...fresh(), ...(all[id] || { city: id, place }) }; plan = null; info = null; db = await load(S.city); if (!keep) imports.clear(); save(); if (keep) imports.relocate(); }
+export async function enter(id, { keep = false, place = null } = {}) { turn++; busy = false; /* a plan still being made belongs to the trip we are leaving */ S = { ...fresh(), ...(all[id] || { city: id, place }) }; plan = null; info = null; db = await load(S.city); if (!keep) imports.clear(); const wait = S.waiting; delete S.waiting; save(); if (wait?.length) { const held = parked.get(id); parked.delete(id); if (held) { items.push(...held); imports.retry(); } else imports.addText(wait.join('\n')); } if (keep) imports.relocate(); }
+/** Back to no trip at all, as on the front page: what is brought in next belongs to none of the old ones. */
+export function leave() { turn++; busy = false; S = fresh(); plan = null; info = null; db = { list: [], by: new Map() }; imports.clear(); }
+const parked = new Map(), lineOf = (i) => (i.point ? [`${i.point.name}, ${i.point.lat}, ${i.point.lng}`] : i.kind === 'list' || i.kind === 'map' ? [i.text] : (i.names || []).filter((x) => x.score >= 0.6).slice(0, 5).map((x) => x.name));
+/** Things that belong to another city wait there, as a trip of their own. */
+export function park(id, list, place = null) { all[id] = { ...fresh(), city: id, place, ...all[id] }; all[id].waiting = [...(all[id].waiting || []), ...list.flatMap(lineOf)]; parked.set(id, [...(parked.get(id) || []), ...list]); for (const i of list) { const k = items.indexOf(i); if (k >= 0) items.splice(k, 1); } save(); }
+/** The wrong city was chosen for a batch: take its places out again, and the trip with them if it held nothing else. */
+export function unload(ids) { const id = S.city; ids.forEach(drop); for (const d of Object.keys(S.hold)) S.hold[d] = S.hold[d].filter((x) => !ids.includes(x)); S.own = S.own.filter((p) => !ids.includes(p.id)); if (!S.saved.length && !S.made) { delete all[id]; if (all.last === id) delete all.last; S = fresh(); } save(); for (const i of items) if (i.point) i.given = false; }
 export async function resume() { if (S.city || !all.last || !all[all.last]) return Boolean(S.city); await enter(all.last); return true; }
 export async function sample(key) { const A = TRIPS[key] || TRIPS.la, had = all.sample; if (had?.hotel?.name === A.hotel.name && had.start >= soon(0)) { await enter('sample'); return; } all.sample = { ...fresh(), ...A.state(nextFriday()) }; await enter('sample'); S.own = S.own.map((p) => ({ ...p, photo: LA_PHOTOS[p.id] || TRIP_PHOTOS[key]?.[p.id] || null })); save(); }
 export const nextFriday = () => { const d = new Date(); d.setDate(d.getDate() + 14 - ((d.getDay() + 2) % 7)); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
