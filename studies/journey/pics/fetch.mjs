@@ -9,7 +9,7 @@ globalThis.fetchReal = fetch; globalThis.fetch = async (u) => (String(u).startsW
 const { CITIES, READY, load } = await import(new URL('../data.js', here)), { TRIP_PHOTOS } = await import(new URL('../trip-photos.js', here));
 // 1920 is kept only for the cities' covers and the photographs that open the front page
 const OPENERS = new Set(['los-angeles:echo-park-lake', 'new-york:dumbo', 'own:patrika', 'jaipur:hawa-mahal']);
-const all = new Map(), file = (src) => src.split('/').pop().replace(/^\d+px-/, ''), add = (p, big) => { if (!p?.src?.includes('wikimedia.org')) return; const f = file(p.src), had = all.get(f); all.set(f, { ...(had || p), big: big || had?.big }); };
+const all = new Map(), file = (src) => src.split('/').pop().replace(/^\d+px-/, '').split('?')[0], add = (p, big) => { if (!p?.src?.includes('wikimedia.org')) return; const f = file(p.src), had = all.get(f); all.set(f, { ...(had || p), big: big || had?.big }); };
 for (const c of CITIES) add(c.cover, true); for (const t of Object.values(TRIP_PHOTOS)) for (const [id, p] of Object.entries(t)) add(p, OPENERS.has(id)); for (const id of READY) for (const p of (await load(id)).list) add(p.photo, false);
 const FREE = /^(CC0|CC BY(-SA)? |Public domain)/, list = [...all].filter(([, p]) => FREE.test(p.license || '')), skipped = [...all].filter(([, p]) => !FREE.test(p.license || '')).map(([f, p]) => `${f}: ${p.license}`);
 const idOf = (f) => createHash('sha1').update(f).digest('hex').slice(0, 10), nap = (ms) => new Promise((r) => setTimeout(r, ms)); let fetched = 0;
