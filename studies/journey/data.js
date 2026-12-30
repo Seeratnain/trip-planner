@@ -2,10 +2,14 @@
 import { LIST } from '../places/cities.js';
 import { COVERS } from './covers.js';
 import { TRIP_PHOTOS } from './trip-photos.js';
-import { CITIES as BASE, KIND, ONE, PHOTOS, small } from '../signs/data.js';
+import { CITIES as BASE, KIND, ONE, PHOTOS, small as remote } from '../signs/data.js';
+import { OWN } from './pics/list.js';
 import { PICKED } from '../signs/photos.js';
 import { LA_PHOTOS } from './photos.js';
-export { KIND, ONE, PHOTOS, small };
+export { KIND, ONE, PHOTOS };
+const HOME = new URL('./pics/', import.meta.url).href;
+/** Our own copy at the width asked for, or the next one up. Only a photograph we have not copied is asked of Wikimedia. */
+export const small = (src, w = 500) => { const [id, ...have] = OWN[src.split('/').pop().replace(/^\d+px-/, '').split('?')[0]] || []; return id ? `${HOME}${have.find((x) => x >= w) || have.at(-1)}px-${id}.webp` : remote(src, w); };
 
 export const READY = LIST.filter((c) => c.pack).map((c) => c.id);
 const cover = (c) => (c.id === 'los-angeles' ? PHOTOS.city : c.id === 'new-york' ? TRIP_PHOTOS.ny['new-york:dumbo'] : c.id === 'jaipur' ? TRIP_PHOTOS.jaipur['own:patrika'] : COVERS[c.id] || BASE.find((b) => b.id === c.id)?.cover);

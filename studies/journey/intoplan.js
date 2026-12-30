@@ -1,0 +1,37 @@
+// Collect becomes days. The plan is made first; this only shows, with the traveller's own photographs, where each one went.
+import { cutNow, cutBy, calm } from './fly.js';
+const W = 240, H = 160, gap = 3;
+/** One photograph as a fixed 240 by 160 card, posed anywhere by scale and crop, never squeezed. */
+const pose = (r) => { const s = Math.max(r.width / W, r.height / H), ix = (W - r.width / s) / 2, iy = (H - r.height / s) / 2; return { x: r.left - ix * s, y: r.top - iy * s, scale: s, cut: [iy, ix, iy, ix] }; };
+const box = (left, top, width, height) => ({ left, top, width: Math.max(1, width), height: Math.max(1, height) });
+/** Rows as they are grouped now, squeezed until every one is on screen. */
+function lanes(groups) { const out = new Map(), names = [], top = 100, room = innerHeight - top - 76, step = Math.min(84, room / groups.length), h = Math.min(56, step - 22); groups.forEach((g, i) => { const y = top + i * step, w = (innerWidth - gap * (g.list.length - 1)) / g.list.length; names.push([g.name, 20, y]); g.list.forEach((p, k) => out.set(p.id, box(k * (w + gap), y + 20, w, h))); }); return { out, names }; }
+/** The real positions, spread just enough that no photograph hides another, as in the front page's map. */
+function spread(places) {
+  const m = Math.cos((places[0].lat * Math.PI) / 180), xs = places.map((p) => p.lng * m), ys = places.map((p) => -p.lat), a = [Math.min(...xs), Math.min(...ys)], b = [Math.max(...xs), Math.max(...ys)], big = innerWidth >= 1000, size = big ? 68 : places.length > 24 ? 34 : 44, L = big ? innerWidth * 0.2 : 26, T = 130, w = innerWidth - 2 * L - size, h = innerHeight - T - 130 - size, k = Math.min(w / Math.max(1e-6, b[0] - a[0]), h / Math.max(1e-6, b[1] - a[1]));
+  const q = places.map((_, i) => ({ x: L + w / 2 + (xs[i] - (a[0] + b[0]) / 2) * k, y: T + h / 2 + (ys[i] - (a[1] + b[1]) / 2) * k }));
+  for (let t = 0; t < 90; t++) for (let i = 0; i < q.length; i++) for (let j = i + 1; j < q.length; j++) { let dx = q[j].x - q[i].x, dy = q[j].y - q[i].y, d = Math.hypot(dx, dy); if (d > size + 6) continue; if (d < 1) { dx = Math.cos(j * 2.1); dy = Math.sin(j * 2.1); d = 1; } const f = (size + 6 - d) / 2 / d; q[i].x -= dx * f; q[i].y -= dy * f; q[j].x += dx * f; q[j].y += dy * f; }
+  q.forEach((v) => { v.x = Math.max(8, Math.min(innerWidth - size - 8, v.x)); v.y = Math.max(104, Math.min(innerHeight - size - 90, v.y)); }); return new Map(places.map((p, i) => [p.id, box(q[i].x, q[i].y, size, size)]));
+}
+/** scene: from coll.scene(). days: [[place ids in order]]. dayName(d). Returns { land(view) } or null when nothing should move. */
+export function depart(scene, days, dayName) {
+  if (calm() || !window.gsap || !scene.places.length) return null;
+  const o = document.createElement('div'); o.className = 'into'; o.setAttribute('aria-hidden', 'true'); o.innerHTML = '<div class="into-bg"></div><svg class="into-lines"></svg><div class="into-names"></div>'; document.body.append(o);
+  const placed = new Set(days.flat()), start = scene.shape === 'map' ? spread(scene.places) : lanes(scene.groups), rows = start.out || start, cards = scene.places.map((p) => { const e = document.createElement('i'); e.className = `into-c ${scene.pic(p).startsWith('<q') ? 'shot--words' : ''}`; e.innerHTML = scene.pic(p); o.append(e); const pin = scene.pins.get(p.id), a = scene.at.get(p.id) || (pin && pin), to = rows.get(p.id), from = pose(a || to); gsap.set(e, { x: from.x, y: from.y, scale: from.scale, autoAlpha: a ? 1 : 0, transformOrigin: '0 0' }); cutNow(e, from.cut); return { p, e, must: scene.must.includes(p.id) }; });
+  const names = o.querySelector('.into-names'), label = (t, x, y, c = '') => { const b = document.createElement('b'); b.className = c; b.textContent = t; b.style.cssText = `left:${x}px;top:${y}px`; names.append(b); return b; }, go = (tl, c, r, at, duration) => { const v = pose(r); tl.to(c.e, { x: v.x, y: v.y, scale: v.scale, autoAlpha: 1, duration, ease: 'power3.inOut' }, at); cutBy(tl, c.e, v.cut, { duration, ease: 'power3.inOut' }, at); };
+  const t1 = gsap.timeline(); t1.to({}, { duration: 0.05 }, 0);
+  if (scene.shape !== 'build') cards.forEach((c) => go(t1, c, rows.get(c.p.id), 0, 0.42));
+  if (scene.shape === 'side') start.names.forEach(([t, x, y]) => t1.from(label(t, x, y), { opacity: 0, duration: 0.2 }, 0.2));
+  if (scene.shape === 'map') days.forEach((ids, d) => { const pts = ids.map((id) => rows.get(id)).filter(Boolean).map((r) => [r.left + r.width / 2, r.top + r.height / 2]); if (!pts.length) return; const l = document.createElementNS('http://www.w3.org/2000/svg', 'polyline'); l.setAttribute('points', pts.map((q) => q.join()).join(' ')); l.setAttribute('pathLength', '1'); o.querySelector('svg').append(l); t1.fromTo(l, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.7, ease: 'power2.inOut' }, 0.42 + d * 0.06); const r = rows.get(ids[0]); t1.from(label(dayName(d), Math.min(innerWidth - 100, r.left), r.top - 22, 'is-day'), { opacity: 0, duration: 0.2 }, 0.5 + d * 0.1); });
+  if (scene.shape === 'map') t1.to({}, { duration: 0.35 });
+  if (scene.shape === 'build') { const m = cards.filter((c) => c.must), h = Math.min(150, (innerHeight - 200 - gap * (m.length - 1)) / Math.max(1, m.length)), w = Math.min(innerWidth, 720), y = (innerHeight - m.length * h - (m.length - 1) * gap) / 2; cards.filter((c) => !c.must).forEach((c) => t1.to(c.e, { autoAlpha: 0, duration: 0.2 }, 0)); m.forEach((c, i) => go(t1, c, box((innerWidth - w) / 2, y + i * (h + gap), w, h), 0, 0.45)); t1.to({}, { duration: 0.12 }); }
+  let whole = null; const skip = () => { t1.progress(1); whole?.progress(1); }; o.addEventListener('pointerdown', skip);
+  return { async land(view) {
+    const spare = setTimeout(() => o.remove(), 6000); await Promise.race([t1, new Promise((r) => setTimeout(r, 2500))]); await new Promise((r) => requestAnimationFrame(r));
+    const goal = new Map([...view.querySelectorAll('[data-cut]')].map((e) => [e.dataset.cut, e.getBoundingClientRect()])), t = whole = gsap.timeline(); for (const c of cards) if (!goal.get(c.p.id)?.width) { const e = view.querySelector(`[data-stop="${CSS.escape(c.p.id)}"] .pic, [data-id="${CSS.escape(c.p.id)}"] .pic, [data-stop="${CSS.escape(c.p.id)}"], [data-id="${CSS.escape(c.p.id)}"]`); if (e) goal.set(c.p.id, e.getBoundingClientRect()); } let k = 0; t.to(names, { opacity: 0, duration: 0.2 }, 0).to(o.querySelector('svg'), { opacity: 0, duration: 0.25 }, 0.1);
+    const order = new Map(days.flat().map((id, i) => [id, i])), list = [...cards].sort((a, b) => (order.get(a.p.id) ?? 99) - (order.get(b.p.id) ?? 99)), send = (c, at, d) => { const r = goal.get(c.p.id); if (!r?.width || !placed.has(c.p.id)) { t.to(c.e, { autoAlpha: 0, duration: 0.25 }, at + d * 0.6); return; } go(t, c, r, at, d); };
+    if (scene.shape === 'build' && scene.must.length) { list.filter((c) => c.must).forEach((c) => send(c, Math.min(0.2, k++ * 0.04), 0.6)); k = 0; list.filter((c) => !c.must).forEach((c) => { const r = goal.get(c.p.id); if (!r?.width) return; const v = pose(r); gsap.set(c.e, { x: v.x, y: v.y, scale: v.scale }); cutNow(c.e, [v.cut[0], v.cut[1], H - v.cut[0], v.cut[3]]); const at = 0.95 + Math.min(0.3, k++ * 0.03); t.set(c.e, { autoAlpha: 1 }, at); cutBy(t, c.e, v.cut, { duration: 0.35, ease: 'power3.out' }, at); }); }
+    else list.forEach((c) => send(c, Math.min(0.3, k++ * 0.03), 0.85));
+    t.to(o.querySelector('.into-bg'), { opacity: 0, duration: 0.35, ease: 'none' }, scene.shape === 'build' ? 0.35 : 0.65); await t; clearTimeout(spare); o.remove();
+  } };
+}

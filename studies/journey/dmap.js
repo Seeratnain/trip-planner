@@ -8,11 +8,11 @@ export function small(el, { onTap = () => {}, pad = 34, max = 14.6, slip = 14, p
   /** Apart from each other, and never cut by the edge. */
   const apart = () => { if (asPoints) return; fanOut(map, marks); const w = el.clientWidth, h = el.clientHeight; marks.forEach(({ m }) => { const q = map.project(m.getLngLat()), o = { x: m.getOffset().x, y: m.getOffset().y }, far = Math.hypot(o.x, o.y), k = far > slip ? slip / far : 1; o.x *= k; o.y *= k; const b = m.getElement(), x = b.offsetWidth / 2 + 4, y = b.offsetHeight / 2 + 4, keep = (v, a, z) => Math.min(Math.max(v, a), Math.max(a, z)); m.setOffset([keep(q.x + o.x, x, w - x) - q.x, keep(q.y + o.y, y, h - y) - q.y]); }); };
   const api = {
-    /** points: { id, lat, lng, text, label, on, off } */
-    show(list, move = true) {
+    /** points: { id, lat, lng, text, label, on, off }, and for a photograph { html, cls, size }. hold: the picture is still changing, so the view stays where it is. */
+    show(list, move = true, hold = false) {
       points = list; if (!ready || !list.length) return; marks.forEach((x) => x.m.remove());
-      marks = list.map((p) => { const b = document.createElement('button'); b.className = `dm-pin ${p.on ? 'is-on' : ''} ${p.off ? 'is-off' : ''}`; b.dataset.pin = p.id; b.textContent = p.text; b.setAttribute('aria-label', p.label); b.onclick = (e) => { if (!asPoints || e.detail === 0) onTap(p.id); }; return { m: new maplibregl.Marker({ element: b }).setLngLat([p.lng, p.lat]).addTo(map), s: 30 }; });
-      const key = list.map((p) => p.id).join(); if (key !== fit) { const b = list.reduce((x, p) => x.extend([p.lng, p.lat]), new maplibregl.LngLatBounds()); map.fitBounds(b, { padding: Math.min(pad, el.clientHeight * 0.28), maxZoom: max, animate: move && fit !== null && !calm(), duration: 420 }); fit = key; } apart();
+      marks = list.map((p) => { const b = document.createElement('button'); b.className = `dm-pin ${p.cls || ''} ${p.on ? 'is-on' : ''} ${p.off ? 'is-off' : ''}`; if (p.skip) { b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); } b.dataset.pin = p.id; if (p.html) b.innerHTML = p.html; else b.textContent = p.text; if (p.size) b.style.cssText = `width:${p.size}px;height:${p.size}px;min-width:0`; b.setAttribute('aria-label', p.label); b.onclick = (e) => { if (!asPoints || e.detail === 0) onTap(p.id); }; return { m: new maplibregl.Marker({ element: b }).setLngLat([p.lng, p.lat]).addTo(map), s: p.size || 30 }; });
+      const key = list.map((p) => p.id).join(); if (key !== fit && !(hold && fit !== null)) { const b = list.reduce((x, p) => x.extend([p.lng, p.lat]), new maplibregl.LngLatBounds()); map.fitBounds(b, { padding: Math.min(pad, el.clientHeight * 0.28), maxZoom: max, animate: move && fit !== null && !calm(), duration: 420 }); fit = key; } apart();
     },
     on(id) { points = points.map((p) => ({ ...p, on: p.id === id })); marks.forEach((x) => { const b = x.m.getElement(); b.classList.toggle('is-on', b.dataset.pin === id); }); },
     remove() { gone = true; map?.remove(); map = null; ready = false; },

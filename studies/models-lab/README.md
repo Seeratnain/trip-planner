@@ -1,6 +1,8 @@
 # On-device AI models: research and benchmark
 
-29 December 2026. A test bench, separate from the app: nothing in `app/`, `studies/next` or `studies/journey` imports it. No paid services, and no picture leaves the device.
+The later [import report](IMPORT-REPORT.md) adds GLiNER, two server-size vision models, costs and the limits of Instagram links.
+
+29 December 2026. A test bench, separate from the app: only the Collect prototypes in `studies/journey` use its reader. No paid services, and no picture leaves the device.
 
 Run `sh setup.sh` once, start `python3 studies/serve.py`, then open `/studies/models-lab/`. The page also takes your own screenshots.
 
