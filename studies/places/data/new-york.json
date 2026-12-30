@@ -5,7 +5,7 @@
  "zone": "America/New_York",
  "lat": 40.7127281,
  "lng": -74.0060152,
- "built": "2026-12-25",
+ "built": "2026-12-30",
  "places": [
   {
    "id": "new-york:the-metropolitan-museum-of-art",
@@ -36,7 +36,8 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:moma",
@@ -60,7 +61,8 @@
     "https://www.wikidata.org/wiki/Q188740"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:whitney-museum-of-american-art",
@@ -122,7 +124,8 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:The_Tenement_Museum_(51624759160).jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:the-morgan-library-and-museum",
@@ -154,7 +157,8 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Morgan_Library_%26_Museum,_New_York_2017_02.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:the-met-cloisters",
@@ -186,7 +190,8 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:The_Cloisters_Hudson_River_crop.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:the-noguchi-museum",
@@ -218,7 +223,8 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Wikist_aces_0087.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:new-york-transit-museum",
@@ -250,7 +256,8 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:The_Squirrels_0043.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:museum-at-eldridge-street",
@@ -315,7 +322,8 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:new-york-public-library",
@@ -340,8 +348,8 @@
     "https://www.wikidata.org/wiki/Q7013887"
    ],
    "photo": null,
-   "verified": "",
-   "verifiedBy": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.nypl.org/locations/schwarzman"
   },
   {
    "id": "new-york:empire-state-building",
@@ -436,7 +444,8 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:9-11_Memorial_and_Museum_(28815276064).jpg"
    },
-   "verified": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.911memorial.org/"
   },
   {
    "id": "new-york:brooklyn-bridge",
@@ -468,7 +477,8 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:NYCBrooklynBridge.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:flatiron-building",
@@ -499,7 +509,8 @@
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:central-park",
@@ -556,7 +567,8 @@
     "https://www.openstreetmap.org/way/277885758"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:brooklyn-bridge-park",
@@ -588,7 +600,8 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Park_and_Manhattan.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:governors-island",
@@ -685,7 +698,8 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Little_Island_Panorama_(50236511951).jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:green-wood-cemetery",
@@ -749,7 +763,8 @@
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Roosevelt_Island_Tramway_vc.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:dumbo",
@@ -781,7 +796,8 @@
     "license": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Fulton_FerryDUMBO_Pictures014.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:chinatown",
@@ -844,7 +860,8 @@
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Washington_square_park.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:harlem",
@@ -876,7 +893,8 @@
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Harlem_04.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:jackson-heights",
@@ -908,7 +926,8 @@
     "license": "CC BY 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Jackson_Heights_NY_82nd_Street.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:katz-s-delicatessen",
@@ -1217,7 +1236,8 @@
     "https://www.openstreetmap.org/node/4551161735"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:village-vanguard",
@@ -1366,7 +1386,8 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Strand_Bookstore.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "new-york:economy-candy",
@@ -1384,12 +1405,13 @@
    "note": "Floor to ceiling sweets since 1937.",
    "hours": "Mo-Su 11:00-18:00",
    "hoursChecked": "",
-   "website": "",
+   "website": "https://economycandy.com",
    "sources": [
     "https://www.openstreetmap.org/node/3442228669"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://economycandy.com"
   },
   {
    "id": "new-york:chelsea-market",
@@ -1444,6 +1466,132 @@
    "photo": null,
    "verified": "2026-12-25",
    "verifiedBy": "https://www.essexmarket.nyc/"
+  },
+  {
+   "id": "new-york:comedy-cellar",
+   "name": "Comedy Cellar",
+   "type": "show",
+   "area": "Greenwich Village",
+   "lat": 40.73019,
+   "lng": -74.00056,
+   "address": "117 MacDougal Street",
+   "stay": 105,
+   "tags": [
+    "comedy",
+    "classic"
+   ],
+   "note": "Stand-up in a low brick basement.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.comedycellar.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/248159880",
+    "https://www.wikidata.org/wiki/Q4819193"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Comedy_Cellar_cp_2023_jeh.jpg/960px-Comedy_Cellar_cp_2023_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4000,
+    "h": 3000,
+    "by": "Jim.henderson",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Comedy_Cellar_cp_2023_jeh.jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.comedycellar.com/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "new-york:apollo-theater",
+   "name": "Apollo Theater",
+   "type": "show",
+   "area": "Harlem",
+   "lat": 40.81009,
+   "lng": -73.94999,
+   "address": "253 West 125th Street",
+   "stay": 150,
+   "tags": [
+    "music",
+    "history",
+    "classic"
+   ],
+   "note": "Harlem's best-known stage. Check what is on first.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.apollotheater.org/",
+   "sources": [
+    "https://www.openstreetmap.org/way/271798914",
+    "https://www.wikidata.org/wiki/Q619124"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Harlem_-_Apollo_Theater_%2848555309512%29.jpg/960px-Harlem_-_Apollo_Theater_%2848555309512%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3011,
+    "h": 3011,
+    "by": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harlem_-_Apollo_Theater_(48555309512).jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.apollotheater.org/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "new-york:three-lives-and-company",
+   "name": "Three Lives and Company",
+   "type": "shop",
+   "area": "West Village",
+   "lat": 40.73436,
+   "lng": -74.00153,
+   "address": "154 West 10th Street",
+   "stay": 30,
+   "tags": [
+    "books",
+    "quiet",
+    "lesser-known"
+   ],
+   "note": "A corner bookshop with careful tables.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/11120945208"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "new-york:kalustyan-s",
+   "name": "Kalustyan's",
+   "type": "shop",
+   "area": "Murray Hill",
+   "lat": 40.74283,
+   "lng": -73.98214,
+   "address": "123 Lexington Avenue",
+   "stay": 30,
+   "tags": [
+    "food",
+    "lesser-known"
+   ],
+   "note": "Shelves and shelves of spices.",
+   "hours": "Mo-Sa 10:00-20:00; Su 11:00-19:00",
+   "hoursChecked": "",
+   "website": "http://www.kalustyans.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/4316095903",
+    "https://www.wikidata.org/wiki/Q23091325"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kalustyans_Storefront.jpg/960px-Kalustyans_Storefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4032,
+    "h": 3024,
+    "by": "Lenina Libera",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalustyans_Storefront.jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "http://www.kalustyans.com",
+   "added": "2026-12-30"
   }
  ]
 }

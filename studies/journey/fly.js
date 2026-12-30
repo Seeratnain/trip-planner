@@ -41,3 +41,15 @@ export async function settle(l, { photo, pink, slices = [], heads = [], time = 0
   if (open) t.to(l.o, { autoAlpha: 0, duration: 0.15, ease: 'none' }, time * 0.74); await t; gone();
 }
 const name = (x) => decodeURIComponent((x.src ? x.src : x.querySelector?.('img')?.src || '').split('/').pop().replace(/^\d+px-/, '').split('?')[0]);
+
+/** An element grows out of a smaller rectangle into its own place. The picture keeps its proportions: it is scaled evenly and cropped, never squeezed. */
+export function growFrom(el, r, { duration = 0.42, delay = 0, done } = {}) {
+  const b = el.getBoundingClientRect(); if (!able() || !r || !b.width || !r.width) { done?.(); return; } const s = Math.max(r.width / b.width, r.height / b.height), ix = (b.width - r.width / s) / 2, iy = (b.height - r.height / s) / 2, move = { duration, delay, ease: 'power3.inOut' };
+  gsap.set(el, { transformOrigin: '0 0', x: r.left - b.left - ix * s, y: r.top - b.top - iy * s, scale: s, zIndex: 5 }); cutNow(el, [iy, ix, iy, ix]); gsap.to(el, { x: 0, y: 0, scale: 1, ...move, onComplete: () => { gsap.set(el, { clearProps: 'transform,transformOrigin,zIndex' }); el.style.clipPath = ''; done?.(); } }); cutBy(gsap, el, [0, 0, 0, 0], move);
+}
+/** A copy of what is in rectangle r lifts, then lands in the slot at t, cropped on the way. Resolves when it has landed. */
+export function flyTo(html, r, t, { duration = 0.34 } = {}) {
+  if (!able() || !r?.width || !t?.width) return Promise.resolve(); const f = document.createElement('i'); f.className = 'flyer'; f.setAttribute('aria-hidden', 'true'); f.innerHTML = html; f.style.cssText = `left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`; document.body.append(f);
+  const s = Math.max(t.width / r.width, t.height / r.height), ix = (r.width - t.width / s) / 2, iy = (r.height - t.height / s) / 2, move = { duration, ease: 'power3.inOut' }; cutNow(f, [0, 0, 0, 0]); gsap.set(f, { transformOrigin: '0 0' });
+  return new Promise((ok) => { const end = () => { f.remove(); ok(); }, spare = setTimeout(end, 1200), tl = gsap.timeline({ onComplete: () => { clearTimeout(spare); end(); } }); tl.to(f, { y: -6, duration: 0.08, ease: 'power2.out' }, 0).to(f, { x: t.left - r.left - ix * s, y: t.top - r.top - iy * s, scale: s, ...move }, 0.08); cutBy(tl, f, [iy, ix, iy, ix], move, 0.08); });
+}

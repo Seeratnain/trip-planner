@@ -5,7 +5,7 @@
  "zone": "Asia/Kolkata",
  "lat": 26.9154576,
  "lng": 75.8189817,
- "built": "2026-12-25",
+ "built": "2026-12-30",
  "places": [
   {
    "id": "jaipur:hawa-mahal",
@@ -37,7 +37,8 @@
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:amber-fort",
@@ -61,7 +62,8 @@
     "https://www.openstreetmap.org/node/8043906202"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:city-palace",
@@ -118,7 +120,8 @@
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:nahargarh-fort",
@@ -142,7 +145,8 @@
     "https://www.openstreetmap.org/node/4394275790"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:albert-hall-museum",
@@ -189,7 +193,8 @@
     "https://www.openstreetmap.org/node/5074567726"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:jaigarh-fort",
@@ -213,7 +218,8 @@
     "https://www.openstreetmap.org/way/370165903"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:anokhi-museum-of-hand-printing",
@@ -236,7 +242,8 @@
     "https://www.openstreetmap.org/node/6296995185"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:birla-mandir",
@@ -267,7 +274,8 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Jaipur_-_Birla_Temple_(7122464805).jpg"
    },
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
   },
   {
    "id": "jaipur:johari-bazaar",
@@ -289,7 +297,8 @@
     "https://www.openstreetmap.org/way/170101078"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur"
   },
   {
    "id": "jaipur:laxmi-misthan-bhandar",
@@ -307,12 +316,13 @@
    "note": "Sweets and thalis in Johari Bazaar.",
    "hours": "",
    "hoursChecked": "",
-   "website": "",
+   "website": "https://lmbsweets.com/",
    "sources": [
     "https://www.openstreetmap.org/node/2684968689"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://lmbsweets.com/"
   },
   {
    "id": "jaipur:rawat-mishthan-bhandar",
@@ -354,12 +364,13 @@
    "note": "A very blue bar in a garden.",
    "hours": "",
    "hoursChecked": "",
-   "website": "",
+   "website": "https://www.bar-palladio.com/home",
    "sources": [
     "https://www.openstreetmap.org/node/4706796989"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.bar-palladio.com/home"
   },
   {
    "id": "jaipur:central-park",
@@ -382,7 +393,292 @@
     "https://www.openstreetmap.org/way/442860839"
    ],
    "photo": null,
-   "verified": ""
+   "verified": "",
+   "verifiedBy": ""
+  },
+  {
+   "id": "jaipur:patrika-gate",
+   "name": "Patrika Gate",
+   "type": "sight",
+   "area": "Jawahar Circle",
+   "lat": 26.8415,
+   "lng": 75.80138,
+   "address": "Jawahar Circle",
+   "stay": 30,
+   "tags": [
+    "design",
+    "free"
+   ],
+   "note": "Nine painted arches, each a different part of Rajasthan.",
+   "hours": "24/7",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/864605414"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:sisodia-rani-garden",
+   "name": "Sisodia Rani Garden",
+   "type": "park",
+   "area": "Eastern Hills",
+   "lat": 26.89935,
+   "lng": 75.85948,
+   "address": "",
+   "stay": 45,
+   "tags": [
+    "outdoors",
+    "lesser-known"
+   ],
+   "note": "Terraced gardens with painted pavilions.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/1181148479"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:jawahar-kala-kendra",
+   "name": "Jawahar Kala Kendra",
+   "type": "gallery",
+   "area": "Jhalana",
+   "lat": 26.87631,
+   "lng": 75.80913,
+   "address": "JLN Marg",
+   "stay": 60,
+   "tags": [
+    "art",
+    "design",
+    "lesser-known"
+   ],
+   "note": "An arts centre laid out by Charles Correa in nine squares.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/1146531080"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:raj-mandir-cinema",
+   "name": "Raj Mandir Cinema",
+   "type": "show",
+   "area": "C Scheme",
+   "lat": 26.91543,
+   "lng": 75.81008,
+   "address": "C-16, Bhagwan Das Rd, Panch Batti, C Scheme, Ashok Nagar, Jaipur, Rajasthan 302001 Bhagwandas Road",
+   "stay": 170,
+   "tags": [
+    "film",
+    "design",
+    "classic"
+   ],
+   "note": "Hindi films in a grand pastel picture house.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/10904794879"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:bapu-bazaar",
+   "name": "Bapu Bazaar",
+   "type": "area",
+   "area": "Old City",
+   "lat": 26.91646,
+   "lng": 75.82278,
+   "address": "",
+   "stay": 60,
+   "tags": [
+    "shopping",
+    "free"
+   ],
+   "note": "A covered shopping street for textiles and leather shoes.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/382876590"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:tripolia-bazaar",
+   "name": "Tripolia Bazaar",
+   "type": "area",
+   "area": "Old City",
+   "lat": 26.92387,
+   "lng": 75.82267,
+   "address": "",
+   "stay": 45,
+   "tags": [
+    "shopping",
+    "free"
+   ],
+   "note": "Brass, ironware and lac bangles near the old gate.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/170101082"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:tapri-central",
+   "name": "Tapri Central",
+   "type": "cafe",
+   "area": "C Scheme",
+   "lat": 26.90567,
+   "lng": 75.81116,
+   "address": "Ram Bilas Sarda Raod",
+   "stay": 60,
+   "tags": [
+    "coffee",
+    "views"
+   ],
+   "note": "Tea and snacks across from Central Park.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/4959540921"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:anokhi-cafe",
+   "name": "Anokhi Cafe",
+   "type": "cafe",
+   "area": "C Scheme",
+   "lat": 26.91068,
+   "lng": 75.79857,
+   "address": "Prithviraj Road",
+   "stay": 60,
+   "tags": [
+    "coffee",
+    "quiet"
+   ],
+   "note": "Salads, cakes and coffee beside the print shop.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/691261875"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:curious-life-coffee-roasters",
+   "name": "Curious Life Coffee Roasters",
+   "type": "cafe",
+   "area": "C Scheme",
+   "lat": 26.90422,
+   "lng": 75.79696,
+   "address": "Yudhishthir Marg",
+   "stay": 45,
+   "tags": [
+    "coffee"
+   ],
+   "note": "A small roastery with pour-overs.",
+   "hours": "Mo-Su 10:00-21:00",
+   "hoursChecked": "2026-12-30",
+   "website": "https://curiouslifecoffee.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/5422169221",
+    "https://curiouslifecoffee.com/"
+   ],
+   "photo": null,
+   "verified": "2026-12-30",
+   "verifiedBy": "https://curiouslifecoffee.com/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:galta-ji",
+   "name": "Galta Ji",
+   "type": "sight",
+   "area": "Eastern Hills",
+   "lat": 26.91706,
+   "lng": 75.85822,
+   "address": "Amagarh Leopard Reserve Trail",
+   "stay": 75,
+   "tags": [
+    "history",
+    "lesser-known"
+   ],
+   "note": "Temples and spring-fed pools in a narrow valley.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/node/566816025"
+   ],
+   "photo": null,
+   "verified": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jaipur:gaitore-ki-chhatriyan",
+   "name": "Gaitore Ki Chhatriyan",
+   "type": "sight",
+   "area": "Brahmapuri",
+   "lat": 26.94298,
+   "lng": 75.82465,
+   "address": "New Rambah Road",
+   "stay": 45,
+   "tags": [
+    "history",
+    "quiet",
+    "lesser-known"
+   ],
+   "note": "Carved marble memorials below the fort walls.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/263783904",
+    "https://www.wikidata.org/wiki/Q12424215"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/20111024_-_051_-_Royal_Gaitor.jpg/960px-20111024_-_051_-_Royal_Gaitor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4032,
+    "h": 3024,
+    "by": "Politvs",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20111024_-_051_-_Royal_Gaitor.jpg"
+   },
+   "verified": "",
+   "added": "2026-12-30"
   }
  ]
 }

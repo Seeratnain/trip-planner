@@ -1,0 +1,151 @@
+{
+ "city": "new-york",
+ "stories": [
+  {
+   "id": "brooklyn",
+   "title": "The Brooklyn side",
+   "places": [
+    "dumbo",
+    "brooklyn-bridge",
+    "brooklyn-bridge-park",
+    "domino-park"
+   ],
+   "tail": "Brooklyn side"
+  },
+  {
+   "id": "hungry",
+   "title": "Come hungry",
+   "places": [
+    "katz-s-delicatessen",
+    "russ-daughters-cafe",
+    "joe-s-pizza",
+    "dhamaka",
+    "veselka"
+   ],
+   "tail": "hungry"
+  },
+  {
+   "id": "village-night",
+   "title": "A night in Greenwich Village",
+   "places": [
+    "village-vanguard",
+    "comedy-cellar",
+    "smalls-jazz-club",
+    "caffe-reggio"
+   ],
+   "tail": "Greenwich Village"
+  },
+  {
+   "id": "les",
+   "title": "All day on the Lower East Side",
+   "places": [
+    "tenement-museum",
+    "essex-market",
+    "museum-at-eldridge-street",
+    "economy-candy"
+   ],
+   "tail": "Lower East Side"
+  },
+  {
+   "id": "look-up",
+   "title": "Look up",
+   "places": [
+    "grand-central-terminal",
+    "museum-at-eldridge-street",
+    "new-york-public-library",
+    "flatiron-building"
+   ],
+   "tail": "up"
+  },
+  {
+   "id": "quiet",
+   "title": "Museums with a garden",
+   "places": [
+    "the-noguchi-museum",
+    "the-morgan-library-and-museum",
+    "the-met-cloisters"
+   ],
+   "tail": "a garden"
+  },
+  {
+   "id": "parks",
+   "title": "Not the usual park",
+   "places": [
+    "the-high-line",
+    "little-island",
+    "domino-park",
+    "green-wood-cemetery"
+   ],
+   "tail": "usual park"
+  }
+ ],
+ "districts": [
+  {
+   "name": "Lower East Side and Chinatown",
+   "areas": [
+    "Lower East Side",
+    "Chinatown",
+    "East Village"
+   ]
+  },
+  {
+   "name": "The Village",
+   "areas": [
+    "Greenwich Village",
+    "West Village",
+    "Union Square"
+   ]
+  },
+  {
+   "name": "West Side",
+   "areas": [
+    "Chelsea",
+    "Meatpacking District",
+    "Flatiron District"
+   ]
+  },
+  {
+   "name": "Midtown",
+   "areas": [
+    "Midtown",
+    "Murray Hill"
+   ]
+  },
+  {
+   "name": "Brooklyn",
+   "areas": [
+    "Dumbo",
+    "Brooklyn Heights",
+    "Downtown Brooklyn",
+    "Williamsburg",
+    "Carroll Gardens",
+    "Greenwood Heights"
+   ]
+  },
+  {
+   "name": "Downtown and the harbour",
+   "areas": [
+    "Lower Manhattan",
+    "Liberty Island",
+    "New York Harbor"
+   ]
+  },
+  {
+   "name": "Uptown",
+   "areas": [
+    "Uptown",
+    "Upper East Side",
+    "Upper West Side",
+    "Harlem",
+    "Fort Tryon Park"
+   ]
+  },
+  {
+   "name": "Queens",
+   "areas": [
+    "Queens",
+    "Long Island City"
+   ]
+  }
+ ]
+}

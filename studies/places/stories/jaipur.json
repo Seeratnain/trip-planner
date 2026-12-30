@@ -1,0 +1,104 @@
+{
+ "city": "jaipur",
+ "stories": [
+  {
+   "id": "old-city",
+   "title": "Inside the Old City",
+   "places": [
+    "hawa-mahal",
+    "city-palace",
+    "jantar-mantar",
+    "johari-bazaar",
+    "laxmi-misthan-bhandar"
+   ],
+   "tail": "the Old City"
+  },
+  {
+   "id": "forts",
+   "title": "Forts on the hills",
+   "places": [
+    "amber-fort",
+    "nahargarh-fort",
+    "jaigarh-fort"
+   ],
+   "tail": "on the hills"
+  },
+  {
+   "id": "sunset",
+   "title": "From sunset on",
+   "places": [
+    "nahargarh-fort",
+    "raj-mandir-cinema",
+    "bar-palladio"
+   ],
+   "tail": "on"
+  },
+  {
+   "id": "painted",
+   "title": "Painted Jaipur",
+   "places": [
+    "patrika-gate",
+    "city-palace",
+    "sisodia-rani-garden"
+   ],
+   "tail": "Jaipur"
+  },
+  {
+   "id": "made",
+   "title": "Palaces and bazaars",
+   "places": [
+    "city-palace",
+    "johari-bazaar",
+    "hawa-mahal",
+    "tripolia-bazaar"
+   ],
+   "tail": "bazaars"
+  },
+  {
+   "id": "quiet",
+   "title": "Out of the crowd",
+   "places": [
+    "gaitore-ki-chhatriyan",
+    "galta-ji",
+    "sisodia-rani-garden",
+    "jawahar-kala-kendra"
+   ],
+   "tail": "the crowd"
+  }
+ ],
+ "districts": [
+  {
+   "name": "Old City",
+   "areas": [
+    "Old City",
+    "Ram Niwas Garden"
+   ]
+  },
+  {
+   "name": "Amer and the hills",
+   "areas": [
+    "Amer",
+    "Aravalli Hills",
+    "Man Sagar Lake",
+    "Brahmapuri"
+   ]
+  },
+  {
+   "name": "C Scheme and the centre",
+   "areas": [
+    "C Scheme",
+    "Station Road",
+    "Tilak Nagar",
+    "Narain Niwas"
+   ]
+  },
+  {
+   "name": "Further out",
+   "areas": [
+    "Jawahar Circle",
+    "Jhalana",
+    "Eastern Hills"
+   ]
+  }
+ ]
+}

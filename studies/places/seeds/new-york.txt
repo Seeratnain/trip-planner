@@ -49,3 +49,8 @@ The Strand | Strand Bookstore, 828 Broadway, New York | shop | Union Square | 50
 Economy Candy | Economy Candy, 108 Rivington Street, New York | shop | Lower East Side | 25 | family,sweet | Floor to ceiling sweets since 1937.
 Chelsea Market | Chelsea Market, 75 9th Avenue, New York | shop | Chelsea | 50 | food | Food stalls and shops in an old biscuit factory.
 Essex Market | Essex Market, 88 Essex Street, New York | shop | Lower East Side | 45 | food | Grocers, bakers and lunch counters under one roof.
+# added 30 December 2026: evenings and shopping
+Comedy Cellar | Comedy Cellar, New York | show | Greenwich Village | 105 | comedy,classic | Stand-up in a low brick basement.
+Apollo Theater | Apollo Theater, New York | show | Harlem | 150 | music,history,classic | Harlem's best-known stage. Check what is on first.
+Three Lives and Company | Three Lives & Company, New York | shop | West Village | 30 | books,quiet,lesser-known | A corner bookshop with careful tables.
+Kalustyan's | Kalustyan's, New York | shop | Murray Hill | 30 | food,lesser-known | Shelves and shelves of spices.

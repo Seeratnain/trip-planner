@@ -5,7 +5,7 @@
  "zone": "America/Los_Angeles",
  "lat": 34.0536923,
  "lng": -118.2427676,
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "places": [
   {
    "id": "los-angeles:griffith-observatory",
@@ -795,7 +795,7 @@
     "food",
     "classic"
    ],
-   "note": "Every table wants something different. This solves it.",
+   "note": "Dozens of food counters under one roof downtown.",
    "hours": "Mo-Su 08:00-21:00",
    "hoursChecked": "",
    "website": "https://www.grandcentralmarket.com/",
@@ -1063,8 +1063,8 @@
     "license": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Amoeba_Music_Hollywood_(September_2025).jpg"
    },
-   "verified": "",
-   "verifiedBy": ""
+   "verified": "2026-12-30",
+   "verifiedBy": "https://amoeba.com/customer-support"
   },
   {
    "id": "los-angeles:angel-city-brewery",
@@ -1120,6 +1120,223 @@
    },
    "verified": "2026-12-29",
    "verifiedBy": "https://www.angelsflight.org/"
+  },
+  {
+   "id": "los-angeles:hollywood-bowl",
+   "name": "Hollywood Bowl",
+   "type": "show",
+   "area": "Hollywood",
+   "lat": 34.11218,
+   "lng": -118.33928,
+   "address": "Odin Path",
+   "stay": 180,
+   "tags": [
+    "music",
+    "outdoors",
+    "classic"
+   ],
+   "note": "Concerts under the shell. Check what is on first.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.hollywoodbowl.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/133701914",
+    "https://www.wikidata.org/wiki/Q976218"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hollywood_bowl_and_sign.jpg/960px-Hollywood_bowl_and_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3504,
+    "h": 2336,
+    "by": "Matthew Field, http://www.photography.mattfield.com",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hollywood_bowl_and_sign.jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.hollywoodbowl.com/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "los-angeles:troubadour",
+   "name": "Troubadour",
+   "type": "show",
+   "area": "West Hollywood",
+   "lat": 34.08161,
+   "lng": -118.38935,
+   "address": "9081 Santa Monica Boulevard",
+   "stay": 150,
+   "tags": [
+    "music",
+    "classic"
+   ],
+   "note": "A small room for live music since the 1950s.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://www.troubadour.com",
+   "sources": [
+    "https://www.openstreetmap.org/way/365025326",
+    "https://www.wikidata.org/wiki/Q24309"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Troubadour_02.jpg/960px-Troubadour_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1600,
+    "h": 1200,
+    "by": "Gary Minnaert (Minnaert))",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Troubadour_02.jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.troubadour.com",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "los-angeles:the-comedy-store",
+   "name": "The Comedy Store",
+   "type": "show",
+   "area": "West Hollywood",
+   "lat": 34.0952,
+   "lng": -118.37399,
+   "address": "8433 West Sunset Boulevard",
+   "stay": 120,
+   "tags": [
+    "comedy",
+    "classic"
+   ],
+   "note": "Stand-up in three rooms on Sunset.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "https://thecomedystore.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/428854155",
+    "https://www.wikidata.org/wiki/Q3520350"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/The_Comedy_Store.jpg/960px-The_Comedy_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1624,
+    "h": 1080,
+    "by": "No machine-readable author provided. Mike Dillon assumed (based on copyright cla",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Comedy_Store.jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "https://thecomedystore.com/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "los-angeles:tiki-ti",
+   "name": "Tiki-Ti",
+   "type": "bar",
+   "area": "Los Feliz",
+   "lat": 34.09748,
+   "lng": -118.28576,
+   "address": "4427 West Sunset Boulevard",
+   "stay": 75,
+   "tags": [
+    "drinks",
+    "lesser-known"
+   ],
+   "note": "A very small family-run tiki bar.",
+   "hours": "We-Sa 16:00-02:00",
+   "hoursChecked": "",
+   "website": "http://www.tiki-ti.com",
+   "sources": [
+    "https://www.openstreetmap.org/node/4580768557",
+    "https://www.wikidata.org/wiki/Q7801925"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/TikiTi_02.JPG/960px-TikiTi_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1600,
+    "h": 1200,
+    "by": "Minnaert",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:TikiTi_02.JPG"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "http://www.tiki-ti.com",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "los-angeles:abbot-kinney-boulevard",
+   "name": "Abbot Kinney Boulevard",
+   "type": "area",
+   "area": "Venice",
+   "lat": 33.98808,
+   "lng": -118.4578,
+   "address": "",
+   "stay": 75,
+   "tags": [
+    "shopping",
+    "design",
+    "free"
+   ],
+   "note": "Small shops and coffee, a short walk from the canals.",
+   "hours": "",
+   "hoursChecked": "",
+   "website": "",
+   "sources": [
+    "https://www.openstreetmap.org/way/371981496"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "los-angeles:skylight-books",
+   "name": "Skylight Books",
+   "type": "shop",
+   "area": "Los Feliz",
+   "lat": 34.10421,
+   "lng": -118.29162,
+   "address": "1818 North Vermont Avenue",
+   "stay": 40,
+   "tags": [
+    "books",
+    "lesser-known"
+   ],
+   "note": "An independent bookshop with a tree growing inside.",
+   "hours": "10:00-22:00",
+   "hoursChecked": "",
+   "website": "https://www.skylightbooks.com/",
+   "sources": [
+    "https://www.openstreetmap.org/node/911489250"
+   ],
+   "photo": null,
+   "verified": "",
+   "verifiedBy": "",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "los-angeles:the-original-farmers-market",
+   "name": "The Original Farmers Market",
+   "type": "shop",
+   "area": "Fairfax",
+   "lat": 34.07193,
+   "lng": -118.36027,
+   "address": "6333 West 3rd Street",
+   "stay": 75,
+   "tags": [
+    "food",
+    "classic"
+   ],
+   "note": "Old market stalls for lunch and groceries.",
+   "hours": "Mo-Fr 09:00-21:00; Sa 09:00-20:00; Su 10:00-19:00",
+   "hoursChecked": "",
+   "website": "https://www.farmersmarketla.com/",
+   "sources": [
+    "https://www.openstreetmap.org/way/132789281",
+    "https://www.wikidata.org/wiki/Q5435793"
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/052707-031-FarmersMarket.jpg/960px-052707-031-FarmersMarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 3072,
+    "h": 2304,
+    "by": "Bobak Ha'Eri",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:052707-031-FarmersMarket.jpg"
+   },
+   "verified": "2026-12-30",
+   "verifiedBy": "https://www.farmersmarketla.com/",
+   "added": "2026-12-30"
   }
  ]
 }

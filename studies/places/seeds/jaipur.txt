@@ -9,7 +9,7 @@ Panna Meena ka Kund | Panna Meena ka Kund, Jaipur | sight | Amer | 25 | design,l
 Albert Hall Museum | Albert Hall Museum, Jaipur | museum | Ram Niwas Garden | 75 | art,history | The state museum, in a building worth the visit alone.
 Jal Mahal | Jal Mahal, Jaipur | view | Man Sagar Lake | 25 | views,free | A palace in a lake, seen from the shore.
 Jaigarh Fort | Jaigarh Fort, Jaipur | sight | Aravalli Hills | 90 | history,views,lesser-known | The quieter fort above Amber.
-Galta Ji | Galta Ji Temple, Jaipur | sight | Eastern Hills | 75 | history,lesser-known | Temples and spring-fed pools in a narrow valley.
+Galta Ji | node/566816025 | sight | Eastern Hills | 75 | history,lesser-known | Temples and spring-fed pools in a narrow valley.
 Anokhi Museum of Hand Printing | Anokhi Museum, Jaipur | museum | Amer | 60 | design,lesser-known | Block printing, in a restored haveli.
 Birla Mandir | Birla Mandir, Jaipur | sight | Tilak Nagar | 40 | design,free | A white marble temple, lit after dark.
 Johari Bazaar | Johari Bazar, Jaipur | shop | Old City | 60 | classic | Jewellers and sweet shops under pink arcades.
@@ -17,3 +17,14 @@ Laxmi Misthan Bhandar | Laxmi Mishthan Bhandar, Jaipur | food | Old City | 60 | 
 Rawat Mishthan Bhandar | node/4562817902 | cafe | Station Road | 30 | sweet,classic | Known for onion kachori.
 Bar Palladio | Bar Palladio, Jaipur | bar | Narain Niwas | 75 | drinks,design | A very blue bar in a garden.
 Central Park | Central Park, C Scheme, Jaipur | park | C Scheme | 45 | outdoors,free | A long green loop with a very tall flag.
+# added 30 December 2026: food, shopping, evenings and quieter places
+Patrika Gate | Patrika Gate, Jaipur | sight | Jawahar Circle | 30 | design,free | Nine painted arches, each a different part of Rajasthan.
+Gaitore Ki Chhatriyan | way/263783904 | sight | Brahmapuri | 45 | history,quiet,lesser-known | Carved marble memorials below the fort walls.
+Sisodia Rani Garden | Sisodia Rani Garden, Jaipur | park | Eastern Hills | 45 | outdoors,lesser-known | Terraced gardens with painted pavilions.
+Jawahar Kala Kendra | Jawahar Kala Kendra, Jaipur | gallery | Jhalana | 60 | art,design,lesser-known | An arts centre laid out by Charles Correa in nine squares.
+Raj Mandir Cinema | Raj Mandir Cinema, Jaipur | show | C Scheme | 170 | film,design,classic | Hindi films in a grand pastel picture house.
+Bapu Bazaar | Bapu Bazar, Jaipur | area | Old City | 60 | shopping,free | A covered shopping street for textiles and leather shoes.
+Tripolia Bazaar | Tripolia Bazar, Jaipur | area | Old City | 45 | shopping,free | Brass, ironware and lac bangles near the old gate.
+Tapri Central | Tapri Central, Jaipur | cafe | C Scheme | 60 | coffee,views | Tea and snacks across from Central Park.
+Anokhi Cafe | Anokhi Cafe, Jaipur | cafe | C Scheme | 60 | coffee,quiet | Salads, cakes and coffee beside the print shop.
+Curious Life Coffee Roasters | Curious Life Coffee Roasters, Jaipur | cafe | C Scheme | 45 | coffee | A small roastery with pour-overs.

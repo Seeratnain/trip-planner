@@ -1,0 +1,137 @@
+{
+ "city": "los-angeles",
+ "stories": [
+  {
+   "id": "downtown",
+   "title": "Downtown, a few blocks apart",
+   "places": [
+    "grand-central-market",
+    "bradbury-building",
+    "angels-flight",
+    "the-last-bookstore"
+   ],
+   "tail": "a few blocks apart"
+  },
+  {
+   "id": "view",
+   "title": "Stay for the view",
+   "places": [
+    "griffith-observatory",
+    "echo-park-lake",
+    "runyon-canyon-park",
+    "the-getty-center"
+   ],
+   "tail": "the view"
+  },
+  {
+   "id": "order",
+   "title": "Know what to order",
+   "places": [
+    "langer-s-delicatessen",
+    "philippe-the-original",
+    "musso-and-frank-grill"
+   ],
+   "tail": "what to order"
+  },
+  {
+   "id": "night",
+   "title": "A night out",
+   "places": [
+    "hollywood-bowl",
+    "troubadour",
+    "the-comedy-store",
+    "tiki-ti"
+   ],
+   "tail": "out"
+  },
+  {
+   "id": "sea",
+   "title": "Santa Monica to Venice",
+   "places": [
+    "venice-canals",
+    "santa-monica-pier",
+    "abbot-kinney-boulevard"
+   ],
+   "tail": "to Venice"
+  },
+  {
+   "id": "odd",
+   "title": "Not what you expect",
+   "places": [
+    "museum-of-jurassic-technology",
+    "bradbury-building",
+    "watts-towers"
+   ],
+   "tail": "you expect"
+  },
+  {
+   "id": "browse",
+   "title": "Books, records and lunch",
+   "places": [
+    "the-last-bookstore",
+    "amoeba-music",
+    "the-original-farmers-market"
+   ],
+   "tail": "and lunch"
+  }
+ ],
+ "districts": [
+  {
+   "name": "Downtown",
+   "areas": [
+    "Downtown",
+    "Little Tokyo",
+    "Arts District",
+    "Chinatown"
+   ]
+  },
+  {
+   "name": "Hollywood",
+   "areas": [
+    "Hollywood",
+    "Hollywood Hills",
+    "West Hollywood"
+   ]
+  },
+  {
+   "name": "Los Feliz to Koreatown",
+   "areas": [
+    "Los Feliz",
+    "Griffith Park",
+    "Silver Lake",
+    "Echo Park",
+    "Westlake",
+    "Koreatown"
+   ]
+  },
+  {
+   "name": "Mid-City",
+   "areas": [
+    "Miracle Mile",
+    "Fairfax"
+   ]
+  },
+  {
+   "name": "Westside",
+   "areas": [
+    "Brentwood",
+    "Westwood",
+    "Culver City"
+   ]
+  },
+  {
+   "name": "By the sea",
+   "areas": [
+    "Santa Monica",
+    "Venice"
+   ]
+  },
+  {
+   "name": "South of Downtown",
+   "areas": [
+    "Exposition Park",
+    "Watts"
+   ]
+  }
+ ]
+}

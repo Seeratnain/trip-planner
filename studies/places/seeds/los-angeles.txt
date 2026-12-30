@@ -25,7 +25,7 @@ Echo Park Lake | Echo Park Lake, Los Angeles | park | Echo Park | 60 | outdoors,
 Runyon Canyon Park | Runyon Canyon Park, Los Angeles | park | Hollywood Hills | 90 | outdoors,views,free | A steep walk with the whole city below.
 Exposition Park Rose Garden | Exposition Park Rose Garden, Los Angeles | park | Exposition Park | 30 | outdoors,quiet,free,lesser-known | Sunken beds between the museums.
 Grand Park | Gloria Molina Grand Park, Los Angeles | park | Downtown | 30 | outdoors,free | Pink chairs between the concert hall and City Hall.
-Grand Central Market | Grand Central Market, Broadway, Los Angeles | food | Downtown | 60 | food,classic | Every table wants something different. This solves it.
+Grand Central Market | Grand Central Market, Broadway, Los Angeles | food | Downtown | 60 | food,classic | Dozens of food counters under one roof downtown.
 Philippe the Original | Philippe The Original, Los Angeles | food | Chinatown | 45 | food,history | French dip sandwiches and sawdust on the floor.
 Langer's Delicatessen | Langer's, Alvarado Street, Los Angeles | food | Westlake | 60 | food,classic | Order the number 19.
 Bestia | Bestia, East 7th Place, Los Angeles | food | Arts District | 105 | food | Book well ahead for this one.
@@ -37,3 +37,11 @@ The Last Bookstore | The Last Bookstore, Spring Street, Los Angeles | shop | Dow
 Amoeba Music | Amoeba Music, Hollywood Boulevard, Los Angeles | shop | Hollywood | 45 | music | Records by the acre.
 Angel City Brewery | Angel City Brewery, Alameda Street, Los Angeles | bar | Arts District | 60 | nightlife | A big old warehouse with room for everyone.
 Angels Flight | Angels Flight, Los Angeles | sight | Downtown | 15 | history,lesser-known | A one-block railway from Hill Street to the top.
+# added 30 December 2026: evenings and shopping
+Hollywood Bowl | Hollywood Bowl, Los Angeles | show | Hollywood | 180 | music,outdoors,classic | Concerts under the shell. Check what is on first.
+Troubadour | Troubadour, West Hollywood | show | West Hollywood | 150 | music,classic | A small room for live music since the 1950s.
+The Comedy Store | The Comedy Store, West Hollywood | show | West Hollywood | 120 | comedy,classic | Stand-up in three rooms on Sunset.
+Tiki-Ti | Tiki-Ti, Los Angeles | bar | Los Feliz | 75 | drinks,lesser-known | A very small family-run tiki bar.
+The Original Farmers Market | way/132789281 | shop | Fairfax | 75 | food,classic | Old market stalls for lunch and groceries.
+Abbot Kinney Boulevard | Abbot Kinney Boulevard, Los Angeles | area | Venice | 75 | shopping,design,free | Small shops and coffee, a short walk from the canals.
+Skylight Books | Skylight Books, Los Angeles | shop | Los Feliz | 40 | books,lesser-known | An independent bookshop with a tree growing inside.

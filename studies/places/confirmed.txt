@@ -1,0 +1,8 @@
+# What a person confirmed by reading a page, for places whose site refuses the automatic check or is missing from the map data.
+# id | date read | page that says so | opening hours, only if that page states them | what the page says
+jaipur:laxmi-misthan-bhandar | 2026-12-30 | https://lmbsweets.com/ | | Own site, taking orders, lists Johari Bazar
+jaipur:bar-palladio | 2026-12-30 | https://www.bar-palladio.com/home | | Own site, taking table bookings
+jaipur:curious-life-coffee-roasters | 2026-12-30 | https://curiouslifecoffee.com/ | Mo-Su 10:00-21:00 | Own site: Cafe BLUE, P 25, Yudhister Marg, 10:00am to 9:00pm daily
+jaipur:johari-bazaar | 2026-12-30 | https://www.incredibleindia.gov.in/en/rajasthan/jaipur | | National tourism site lists it as a main shopping street
+new-york:economy-candy | 2026-12-30 | https://economycandy.com | | Own site, selling, gives 108 Rivington Street
+los-angeles:amoeba-music | 2026-12-30 | https://amoeba.com/customer-support | | Own site gives current shop hours, seen through web search

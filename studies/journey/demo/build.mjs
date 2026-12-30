@@ -7,11 +7,13 @@ import { lineOf } from '../../next/ways.js';
 import la_ from '../../../app/data/la.js';
 import { tripOf, told, parts, backAt, five, sure, ride, up, FOOD } from '../days.js';
 import { TRIPS } from './trips.js';
+/** The front page is approved: its trips keep the place lists of the day they were made, however much the city files grow. */
+const MADE = '2026-12-29';
 
 const at = (f) => new URL(f, import.meta.url), START = '2027-01-15', DAY = 1;
 export function build(key = 'la') {
   const T = TRIPS[key], la = key === 'la' ? la_ : null; // only Los Angeles has a timetable and station car parks
-  const router = !la ? null : createRouter(JSON.parse(fs.readFileSync(at('../../next/transit/la.json')))), list = JSON.parse(fs.readFileSync(at(`../../places/data/${T.city}.json`))).places.map((p) => ({ ...p, zone: T.zone })), S = T.state(START);
+  const router = !la ? null : createRouter(JSON.parse(fs.readFileSync(at('../../next/transit/la.json')))), list = JSON.parse(fs.readFileSync(at(`../../places/data/${T.city}.json`))).places.filter((p) => !p.added || p.added <= MADE).map((p) => ({ ...p, zone: T.zone, verified: p.verified > MADE ? '' : p.verified })), S = T.state(START);
   const get = (id) => list.find((p) => p.id === id) || S.own.find((p) => p.id === id), make = (s) => mealtimes(tripOf(s, get, T.name, T.hotel, START)), order = (p) => Object.fromEntries(p.days.filter((d) => d.stops.length).map((d) => [d.day, d.stops.map((s) => s.place.id)]));
   let trip = make(S), base = arrange(trip, la, router); S.hold = order(base); trip = make(S); base = arrange(trip, la, router); // as in the app: once a place has its day, that day's own hours count
   const tell = (t, p, d) => { const v = told(t, p, d); return { back: v.home.told, out: v.stops[0].legView.depart, stops: v.stops.map((s) => ({ id: s.place.id, name: s.place.name, a: s.told, b: s.toldEnd, booked: s.place.fixedTime != null, lat: s.place.lat, lng: s.place.lng })), parts: parts(v, true).map((x) => ({ k: x.k, a: Math.round(x.ta ?? x.a), b: Math.round(x.tb ?? x.b), mode: x.l?.chosen.mode, min: x.l ? (sure(x.l.chosen) ? Math.round(x.l.chosen.door ?? x.l.chosen.minutes) : five(x.l.chosen)) : undefined, sure: x.l ? sure(x.l.chosen) : undefined, there: x.there ? true : undefined })) }; };

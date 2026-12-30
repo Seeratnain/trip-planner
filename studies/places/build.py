@@ -1,9 +1,10 @@
-"""Builds one city's place file from a hand-written seed list and open sources. python3 -I build.py new-york
+"""Builds one city's place file from a hand-written seed list and open sources. python3 -I build.py new-york [cache folder] [--add]
+--add looks up only the seeds the file does not have yet and leaves every existing place exactly as it is.
 Position, hours, address, website and last check come from OpenStreetMap; closures, websites and pictures from Wikidata and Wikimedia Commons.
 Anything the sources do not say stays empty: it is never filled in by guessing. Seeds hold our own choices and words."""
 import json, re, sys, time, unicodedata, urllib.parse, urllib.request, datetime, pathlib, math
 HERE = pathlib.Path(__file__).resolve().parent; UA = {'User-Agent': 'trip-planner-prototype/0.1'}; TODAY = datetime.date.today().isoformat()
-CACHE = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else HERE / '.cache'; CACHE.mkdir(parents=True, exist_ok=True)
+ADD = '--add' in sys.argv; ARGS = [a for a in sys.argv[1:] if a != '--add']; CACHE = pathlib.Path(ARGS[1]) if len(ARGS) > 1 else HERE / '.cache'; CACHE.mkdir(parents=True, exist_ok=True)
 def get(url, key, gap=0):
     f = CACHE / (re.sub(r'\W+', '-', key)[:150] + '.json')
     if f.exists(): return json.loads(f.read_text())
@@ -56,6 +57,8 @@ def main(city):
         else: rows.append(c)
     name, words, country, zone = [head[0].replace('city ', '', 1), *head[1:4]]
     c = max(search(words), key=lambda x: x['importance']); centre = (float(c['lat']), float(c['lon'])); places, missing = [], []
+    before = json.loads((HERE / 'data' / f'{city}.json').read_text()) if ADD else None; had = {p['id'] for p in before['places']} if ADD else set()
+    if ADD: rows = [r for r in rows if f"{city}:{re.sub(' ', '-', plain(r[0]))}" not in had]
     for r in rows:
         label, words, kind, area, stay, tags, note = r[:7]
         hits = search(words, centre) or search(f'{label}, {name}', centre)
@@ -82,7 +85,10 @@ def main(city):
         for k in ('verified', 'verifiedBy', 'photo_'): 
             if kept.get(p['id'], {}).get(k): p[k] = kept[p['id']][k]
         p.setdefault('verified', ''); del p['_wd'], p['_gone']
-    old.write_text(json.dumps({'id': city, 'name': name, 'country': country, 'zone': zone, 'lat': centre[0], 'lng': centre[1], 'built': TODAY, 'places': out}, ensure_ascii=False, indent=1))
+    if ADD:
+        for p in out: p['added'] = TODAY
+        before['places'] += out; before['built'] = TODAY; old.write_text(json.dumps(before, ensure_ascii=False, indent=1))
+    else: old.write_text(json.dumps({'id': city, 'name': name, 'country': country, 'zone': zone, 'lat': centre[0], 'lng': centre[1], 'built': TODAY, 'places': out}, ensure_ascii=False, indent=1))
     print(f"{name}: {len(out)} of {len(rows)}. Not found: {missing}. Gone: {[p['name'] for p in places if p.get('_gone')]}")
     print('no hours:', [p['name'] for p in out if not p['hours'] and p['type'] not in ('area', 'park')]); print('no photo:', [p['name'] for p in out if not p['photo']])
-main(sys.argv[1])
+main(ARGS[0])
