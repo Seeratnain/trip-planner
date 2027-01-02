@@ -1,0 +1,35 @@
+/* Hallmark · scope: app · type only: same words, photographs, colours and layout as the Standing Strip
+   waive 26a 26b: focus and pressed states live in hybrid.css, loaded first · waive 24b: 5 and 18px line up cap heights with the chevron
+   critique: one interface face, one variable changed per version, so the cause of the crowding can be seen */
+:root { --ui: Figtree, "Helvetica Neue", Arial, sans-serif; }
+/* A, Quiet Names: weight. Sizes and gaps stay as they are. */
+[data-type="a"] { --head: 600 1.5rem/1.625rem var(--ui); --head-c: var(--ink); --head-ls: -0.01em; --name: 1.0625rem/1.375rem var(--ui); --name-w: 400; --must-w: 600; --act-w: 600; --rest-w: 400; --on-w: 600; }
+/* B, Room to Breathe: space and size. Names stay firm; the gaps do the grouping. */
+[data-type="b"] { --head: 600 0.875rem/1.25rem var(--ui); --head-c: var(--muted); --head-ls: 0; --name: 1.1875rem/1.5rem var(--ui); --name-w: 600; --must-w: 600; --act-w: 700; --rest-w: 500; --on-w: 700; --after: 20px; }
+/* C, One Loud Voice: contrast of face. Poster heads; everything else speaks softly. */
+[data-type="c"] { --head: 800 2rem/1.9375rem var(--face); --head-c: var(--ink); --head-ls: -0.01em; --name: 1rem/1.375rem var(--ui); --name-w: 400; --must-w: 600; --act-w: 600; --rest-w: 400; --on-w: 400; }
+/* D, Our pick: A's levels, B's grouping, names one step firmer. */
+[data-type="d"] { --head: 600 1.5rem/1.75rem var(--ui); --head-c: var(--ink); --head-ls: -0.01em; --name: 1.0625rem/1.5rem var(--ui); --name-w: 500; --must-w: 600; --act-w: 600; --rest-w: 400; --on-w: 600; --after: 16px; }
+
+:is([data-type="a"], [data-type="b"], [data-type="c"], [data-type="d"]) {
+  .day p { font-size: 1.0625rem; line-height: 1.5rem; } .sort > button { text-decoration-thickness: 1.5px; } .plan > .dock, .foot-bar:has(.band[hidden]) { box-shadow: 0 -8px var(--bg); }
+  body { font-family: var(--ui); } small, .line--quiet .text, .foot a { font-weight: 400; } h1, .clock, .cut--ink, .hours span { font-family: var(--face); }
+  :is(h2, .t2), .one-name b, .find-some > span:first-child { font: var(--head); letter-spacing: var(--head-ls); color: var(--head-c); font-stretch: 100%; } h2 small, h2 button { letter-spacing: 0; } h2 button { font: inherit; letter-spacing: inherit; }
+  h2 small { font: 400 0.875rem/1.25rem var(--ui); color: var(--muted); } b, .text, .row b, .start .slots p { font-weight: var(--name-w); } .row b { font: var(--name); font-weight: var(--name-w); } .row b.hi, .run b.hi { font-weight: var(--must-w); } .line b { font: var(--name); font-weight: var(--name-w); }
+  .btn, .band { font-weight: var(--act-w); } .nav a, .sort button { font-weight: var(--rest-w); } .nav [aria-current], .sort [data-by][aria-pressed="true"] { font-weight: var(--on-w); } .pair button { font-weight: var(--name-w); } .pair [aria-pressed="true"] { font-weight: var(--act-w); } .ticks, .day h2 small, .clock { font-variant-numeric: tabular-nums; }
+}
+[data-type="b"] { :is(.sheet h2, .sheet .t2, .none h2, .one-name b, .find-some > span:first-child, .day h2) { font: 600 1.5rem/1.75rem var(--ui); letter-spacing: -0.01em; color: var(--ink); } .row { min-height: 68px; } .row small { padding-top: 2px; } .g h2 button, .g h2 > span { min-height: 44px; padding: var(--s5) 0 0; } .g > h2 { padding-top: 0; } .near li, .facts li { min-height: 72px; } .day { padding-top: 36px; } .line b { font: 400 1.0625rem/1.5rem var(--ui); } }
+[data-type="c"] { :is(h2, .t2), .one-name b, .find-some > span:first-child { font-stretch: 62%; } h2 small { font-stretch: 100%; } .g h2 button, .g h2 > span { align-items: flex-start; min-height: 44px; padding: 18px 0 3px; } .g h2 .chev { margin-top: 6px; } }
+[data-type="d"] { .row { min-height: 60px; } .row small { padding-top: 2px; } .text, .bar b, .line b { font-weight: 400; } .g > h2 { padding-top: 0; } .g h2 button, .g h2 > span { min-height: 44px; padding: 22px 0 5px; } .list > .g:first-child h2 > :is(button, span) { padding-top: 12px; } }
+
+.g h2 > span { min-height: 56px; padding: var(--s2) 0 var(--s1); display: flex; align-items: center; }
+
+/* Fewer words: a separate switch, the same for every version */
+[data-less] { .bar [data-import], .sort > [data-map] { text-decoration: none; }  }
+[data-less][data-type="b"] .g h2 > span { min-height: 44px; padding: var(--s5) 0 0; }
+@media (hover: hover) { [data-less] :is(.bar [data-import], .sort > [data-map]):hover { text-decoration: underline; } }
+@media (min-width: 1000px) {
+  [data-type="b"] { --head: 600 0.9375rem/1.25rem var(--ui); --name: 1.0625rem/1.5rem var(--ui); --after: 24px; .row { min-height: 72px; } .g h2 button, .g h2 > span { padding-top: 32px; min-height: 52px; } .list .g:first-child h2 button, .list .g:first-child h2 > span { padding-top: var(--s5); min-height: 44px; } }
+  [data-type="c"] { --head: 800 2.5rem/2.375rem var(--face); --name: 1.0625rem/1.375rem var(--ui); .g h2 .chev { margin-top: 9px; } }
+  [data-type="d"] { --after: 20px; }
+}
